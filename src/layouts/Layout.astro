@@ -1,0 +1,30 @@
+---
+import '../styles/global.css';
+import Icon from '../components/Icon.astro';
+interface Props { title: string; description?: string; }
+const { title, description = 'A personal cookbook. A thoughtful place to keep recipes and make something good.' } = Astro.props;
+const base = import.meta.env.BASE_URL;
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content={description} />
+    <meta name="theme-color" content="#263b2b" />
+    <link rel="icon" type="image/svg+xml" href={`${base}favicon.svg`} />
+    <title>{title === 'Cookbook' ? "Alan’s Cookbook · Recipes worth keeping" : `${title} · Alan’s Cookbook`}</title>
+  </head>
+  <body>
+    <a href="#main-content" class="skip-link">Skip to content</a>
+    <header class="site-header">
+      <div class="page-width header-inner">
+        <a class="brand" href={base} aria-label="Alan’s Cookbook home"><span class="brand-mark"><Icon name="book" size={25} /></span><span>Alan’s <strong>Cookbook</strong></span></a>
+        <nav aria-label="Main navigation"><a href={`${base}#recipes`}>Recipes</a><a href={`${base}#collections`}>Collections</a><a class="nav-about" href={`${base}#about`}>About</a></nav>
+        <span class="header-note"><Icon name="leaf" size={17} /> A little kitchen inspiration</span>
+      </div>
+    </header>
+    <slot />
+    <footer class="site-footer"><div class="page-width footer-inner"><a class="brand footer-brand" href={base}><Icon name="book" size={22} /><span>Alan’s Cookbook</span></a><p>Keep the recipe. Make it your own.</p><span>A personal project by Alan Jenn</span></div></footer>
+  </body>
+</html>

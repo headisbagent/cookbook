@@ -1,0 +1,100 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import { assetUrl, formatDuration, getRecipes } from '../../lib/recipes';
+import { formatQuantity } from '../../lib/scaling';
+import type { Recipe } from '../../lib/types';
+import '../../styles/recipe.css';
+
+export function getStaticPaths() {
+  return getRecipes().map((recipe) => ({ params: { id: recipe.id }, props: { recipe } }));
+}
+
+interface Props { recipe: Recipe }
+const { recipe } = Astro.props;
+const steps = recipe.instructionGroups.flatMap((group) => group.steps);
+const photo = recipe.photos[0];
+let stepIndex = 0;
+---
+
+<Layout title={recipe.title} description={recipe.description}>
+  <main id="main-content" class="recipe-document" data-recipe-id={recipe.id} data-original-servings={recipe.servings}>
+    <div class="recipe-breadcrumb no-print">
+      <a href={assetUrl('')}>All recipes</a><span aria-hidden="true">/</span><span>{recipe.title}</span>
+    </div>
+
+    <div class="cooking-toolbar no-print" aria-label="Cooking mode controls">
+      <div><span class="eyebrow">Cooking mode</span><strong>{recipe.title}</strong></div>
+      <button class="recipe-button recipe-button-outline" id="exit-cooking" type="button">Exit cooking mode <span class="escape-hint">Esc</span></button>
+    </div>
+
+    <div class="no-print" role="status" aria-live="polite" aria-atomic="true">
+      <div id="timer-alert" class="timer-alert" hidden>
+        <p id="timer-alert-message"></p>
+        <button id="dismiss-timer-alert" class="recipe-button recipe-button-outline" type="button">Dismiss</button>
+      </div>
+    </div>
+
+    <header class="recipe-hero">
+      <div class="recipe-intro">
+        <div class="recipe-eyebrow"><span class="eyebrow">{recipe.cuisines.join(' · ')}</span>{recipe.isDemo && <span class="demo-label">Demonstration recipe</span>}</div>
+        <h1>{recipe.title}</h1>
+        <p class="recipe-description">{recipe.description}</p>
+        <div class="recipe-tags">{recipe.categories.concat(recipe.tags).map((tag) => <span>{tag}</span>)}</div>
+        <dl class="recipe-timing">
+          <div><dt>Prep</dt><dd>{formatDuration(recipe.timing.prepMinutes)}</dd></div>
+          <div><dt>Cook</dt><dd>{formatDuration(recipe.timing.cookMinutes)}</dd></div>
+          {recipe.timing.restMinutes > 0 && <div><dt>Rest</dt><dd>{formatDuration(recipe.timing.restMinutes)}</dd></div>}
+          <div><dt>Total</dt><dd>{formatDuration(recipe.timing.totalMinutes)}</dd></div>
+        </dl>
+        <div class="recipe-actions no-print">
+          <button class="recipe-button recipe-button-primary" id="enter-cooking" type="button"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 9h16v11H4zM8 9V5a4 4 0 0 1 8 0v4M2 13h2m16 0h2M8 13h8" /></svg>Start cooking</button>
+          <button class="recipe-button recipe-button-outline" id="print-recipe" type="button"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M6 9V3h12v6M6 17H3V9h18v8h-3M6 14h12v7H6zM17 11h1" /></svg>Print recipe</button>
+        </div>
+        <p class="recipe-status">{recipe.isDemo ? 'A sample to explore the cookbook. Not part of your personal collection.' : `Recipe status: ${recipe.status}.`}</p>
+      </div>
+      {photo && <figure class="recipe-photo"><img src={assetUrl(photo.src)} alt={photo.alt} width="1000" height="900" fetchpriority="high" /><figcaption>{recipe.isDemo ? `Illustrative demonstration photograph${photo.credit ? ` · ${photo.credit}` : ''}` : photo.credit || 'Recipe photograph'}{photo.sourceUrl && <> · <a href={photo.sourceUrl} target="_blank" rel="noreferrer">Image source</a></>}</figcaption></figure>}
+    </header>
+
+    {recipe.isDemo && <aside class="demo-recipe-note"><span aria-hidden="true">✳</span><p><strong>For demonstration.</strong> This sample shows how a recipe works here. Review and adapt before cooking; it has not been tested by Alan.</p></aside>}
+
+    <div class="recipe-grid">
+      <aside class="ingredients-panel" aria-labelledby="ingredients-title">
+        <div class="section-heading"><h2 id="ingredients-title">Ingredients</h2><span class="section-kicker">Get everything ready</span></div>
+        <div class="servings-control">
+          <label for="servings">Servings</label>
+          <div class="servings-stepper"><button id="servings-decrease" aria-label="Decrease servings" type="button">−</button><input id="servings" type="number" min="1" max="1000" step="1" value={recipe.servings} inputmode="numeric" /><button id="servings-increase" aria-label="Increase servings" type="button">+</button></div>
+        </div>
+        <p class="scaling-note" id="scaling-note">Original recipe serves {recipe.servings}. Times and temperatures stay the same.</p>
+        <div class="ingredient-groups">
+          {recipe.ingredientGroups.map((group) => <section class="ingredient-group"><h3>{group.title}</h3><ul>{group.ingredients.map((ingredient) => <li><label class="ingredient-row" for={`ingredient-${ingredient.id}`}><input id={`ingredient-${ingredient.id}`} type="checkbox" data-ingredient-id={ingredient.id} /><span class="ingredient-copy"><span class="ingredient-quantity" data-quantity={ingredient.quantity === undefined ? '' : JSON.stringify(ingredient.quantity)} data-scalable={ingredient.scalable !== false ? 'true' : 'false'}>{formatQuantity(ingredient.quantity)}</span>{ingredient.unit && <span class="ingredient-unit"> {ingredient.unit}</span>}{' '}<span class="ingredient-name">{ingredient.name}</span>{ingredient.preparation && <span class="ingredient-preparation">, {ingredient.preparation}</span>}{ingredient.optional && <span class="ingredient-optional">optional</span>}</span></label></li>)}</ul></section>)}
+        </div>
+        <button class="text-button no-print" id="reset-ingredients" type="button">Reset ingredient checks</button>
+        {recipe.equipment.length > 0 && <section class="equipment-list"><h3>Equipment</h3><ul>{recipe.equipment.map((item) => <li>{item}</li>)}</ul></section>}
+      </aside>
+
+      <section class="method-panel" aria-labelledby="method-title">
+        <div class="section-heading"><h2 id="method-title">Let’s make it</h2><span class="section-kicker">{steps.length} steps, one good meal</span></div>
+        <div class="cooking-progress no-print"><span id="cooking-progress-label">Step 1 of {steps.length}</span><progress id="cooking-progress" max={steps.length} value="1">1 of {steps.length}</progress></div>
+        {recipe.instructionGroups.map((group) => <section class="instruction-group"><h3>{group.title}</h3><ol>{group.steps.map((step) => { const index = stepIndex++; return <li class="instruction-step" data-step-index={index} tabindex="-1"><div class="step-number" aria-hidden="true">{String(index + 1).padStart(2, '0')}</div><div class="step-content"><span class="sr-only">Step {index + 1}. </span><p>{step.text}</p>{step.temperature && <span class="temperature-target"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M9 14.8V5a3 3 0 0 1 6 0v9.8a5 5 0 1 1-6 0ZM12 8v10" /></svg>{step.temperature.target.charAt(0).toUpperCase() + step.temperature.target.slice(1)}: {step.temperature.value}°{step.temperature.unit}</span>}{step.timer && <div class="step-timer no-print" data-timer-seconds={step.timer.seconds} data-timer-label={step.timer.label}><button class="timer-toggle" type="button" aria-label={`Start timer: ${step.timer.label}`}><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="14" r="8" /><path d="M9 2h6m-3 0v4m0 4v5l3 2m3-11 2 2" /></svg><span class="timer-action">Start timer</span><span aria-hidden="true">·</span><span class="timer-display">{`${Math.floor(step.timer.seconds / 60)}:${String(step.timer.seconds % 60).padStart(2, '0')}`}</span></button><button class="timer-reset" type="button" aria-label={`Reset timer: ${step.timer.label}`}>Reset</button><span class="timer-caption">{step.timer.label}</span></div>}</div></li>; })}</ol></section>)}
+        <nav class="step-navigation no-print" aria-label="Cooking steps"><button id="previous-step" class="recipe-button recipe-button-outline" type="button">Previous step</button><span id="step-count">1 / {steps.length}</span><button id="next-step" class="recipe-button recipe-button-primary" type="button">Next step</button></nav>
+        <p class="cooking-tip no-print">Keep ingredients checked as you go. Press Esc to leave cooking mode.</p>
+      </section>
+    </div>
+
+    <div class="recipe-extras">
+      {recipe.techniques.length > 0 && <section><span class="eyebrow">A little know-how</span><h2>Cooking techniques</h2>{recipe.techniques.map((technique) => <div class="recipe-extra-item"><h3>{technique.title}</h3><p>{technique.text}</p></div>)}</section>}
+      {recipe.substitutions.length > 0 && <section><span class="eyebrow">Make it work for you</span><h2>Substitutions</h2>{recipe.substitutions.map((item) => <div class="recipe-extra-item"><h3>{item.ingredient}</h3><p>{item.substitute}</p></div>)}</section>}
+      {recipe.makeAhead.length > 0 && <section><span class="eyebrow">Plan a little</span><h2>Make ahead</h2><ul>{recipe.makeAhead.map((note) => <li>{note}</li>)}</ul></section>}
+      {recipe.storage.length > 0 && <section><span class="eyebrow">Save for later</span><h2>Storage</h2><ul>{recipe.storage.map((note) => <li>{note}</li>)}</ul></section>}
+      {recipe.notes.length > 0 && <section class="personal-notes"><span class="eyebrow">From the kitchen</span><h2>Personal notes</h2><ul>{recipe.notes.map((note) => <li>{note}</li>)}</ul></section>}
+    </div>
+
+    <footer class="recipe-provenance">
+      <section><h2>Source & attribution</h2><p>{recipe.source.url ? <a href={recipe.source.url} target="_blank" rel="noreferrer">{recipe.source.name}</a> : recipe.source.name}{recipe.source.author && <> · {recipe.source.author}</>}</p><p>{recipe.isDemo ? 'Illustrative content, not a personal recipe or a record of personal cooking.' : `Status: ${recipe.status}`}</p></section>
+      <details><summary>Revision history</summary><ul>{recipe.revisions.map((revision) => <li><time datetime={revision.date}>{revision.date}</time><span>{revision.summary}</span></li>)}</ul></details>
+    </footer>
+    <p id="recipe-announcement" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></p>
+    <noscript><p class="noscript-note">The full recipe is available without JavaScript. Serving adjustment, timers, and cooking mode need JavaScript.</p></noscript>
+  </main>
+  <script src="../../scripts/recipe.ts"></script>
+</Layout>

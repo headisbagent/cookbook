@@ -1,0 +1,143 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://example.invalid/cookbook/recipe.schema.json",
+  "title": "Cookbook recipe, version 1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "id", "title", "description", "cuisines", "categories", "tags", "servings", "timing", "ingredientGroups", "instructionGroups", "equipment", "notes", "techniques", "substitutions", "makeAhead", "storage", "status", "isDemo", "source", "photos", "revisions"],
+  "properties": {
+    "schemaVersion": { "const": 1 },
+    "id": { "$ref": "#/definitions/id" },
+    "title": { "$ref": "#/definitions/text" },
+    "description": { "$ref": "#/definitions/text" },
+    "cuisines": { "$ref": "#/definitions/labels" },
+    "categories": { "$ref": "#/definitions/labels" },
+    "tags": { "$ref": "#/definitions/labels" },
+    "servings": { "type": "integer", "minimum": 1, "maximum": 1000 },
+    "timing": {
+      "type": "object", "additionalProperties": false,
+      "required": ["prepMinutes", "cookMinutes", "restMinutes", "totalMinutes"],
+      "properties": {
+        "prepMinutes": { "type": "number", "minimum": 0 },
+        "cookMinutes": { "type": "number", "minimum": 0 },
+        "restMinutes": { "type": "number", "minimum": 0 },
+        "totalMinutes": { "type": "number", "minimum": 0 }
+      }
+    },
+    "ingredientGroups": {
+      "type": "array", "minItems": 1,
+      "items": {
+        "type": "object", "additionalProperties": false, "required": ["title", "ingredients"],
+        "properties": {
+          "title": { "$ref": "#/definitions/text" },
+          "ingredients": { "type": "array", "minItems": 1, "items": { "$ref": "#/definitions/ingredient" } }
+        }
+      }
+    },
+    "instructionGroups": {
+      "type": "array", "minItems": 1,
+      "items": {
+        "type": "object", "additionalProperties": false, "required": ["title", "steps"],
+        "properties": {
+          "title": { "$ref": "#/definitions/text" },
+          "steps": { "type": "array", "minItems": 1, "items": { "$ref": "#/definitions/step" } }
+        }
+      }
+    },
+    "equipment": { "$ref": "#/definitions/labels" },
+    "notes": { "$ref": "#/definitions/texts" },
+    "techniques": {
+      "type": "array", "items": {
+        "type": "object", "additionalProperties": false, "required": ["title", "text"],
+        "properties": { "title": { "$ref": "#/definitions/text" }, "text": { "$ref": "#/definitions/text" } }
+      }
+    },
+    "substitutions": {
+      "type": "array", "items": {
+        "type": "object", "additionalProperties": false, "required": ["ingredient", "substitute"],
+        "properties": { "ingredient": { "$ref": "#/definitions/text" }, "substitute": { "$ref": "#/definitions/text" } }
+      }
+    },
+    "makeAhead": { "$ref": "#/definitions/texts" },
+    "storage": { "$ref": "#/definitions/texts" },
+    "status": { "enum": ["draft", "tested", "favorite", "archived"] },
+    "isDemo": { "type": "boolean" },
+    "source": {
+      "type": "object", "additionalProperties": false, "required": ["name", "type"],
+      "properties": {
+        "name": { "$ref": "#/definitions/text" },
+        "type": { "enum": ["original", "adapted", "conversation", "demonstration"] },
+        "url": { "type": "string", "pattern": "^https?://[^\\s]+$" },
+        "author": { "$ref": "#/definitions/text" }
+      }
+    },
+    "photos": {
+      "type": "array", "items": {
+        "type": "object", "additionalProperties": false, "required": ["src", "alt"],
+        "properties": {
+          "src": { "type": "string", "pattern": "^(/[^/]|https?://)[^\\s]*$" },
+          "alt": { "$ref": "#/definitions/text" },
+          "credit": { "$ref": "#/definitions/text" },
+          "sourceUrl": { "type": "string", "pattern": "^https?://[^\\s]+$" }
+        }
+      }
+    },
+    "revisions": {
+      "type": "array", "minItems": 1,
+      "items": {
+        "type": "object", "additionalProperties": false, "required": ["date", "summary"],
+        "properties": { "date": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" }, "summary": { "$ref": "#/definitions/text" } }
+      }
+    }
+  },
+  "definitions": {
+    "id": { "type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$", "maxLength": 100 },
+    "text": { "type": "string", "minLength": 1, "pattern": "\\S" },
+    "texts": { "type": "array", "items": { "$ref": "#/definitions/text" } },
+    "labels": { "type": "array", "uniqueItems": true, "items": { "$ref": "#/definitions/text" } },
+    "numericQuantity": {
+      "oneOf": [
+        { "type": "number", "exclusiveMinimum": 0 },
+        {
+          "type": "object", "additionalProperties": false, "required": ["numerator", "denominator"],
+          "properties": { "numerator": { "type": "integer", "minimum": 1 }, "denominator": { "type": "integer", "minimum": 1 } }
+        }
+      ]
+    },
+    "quantity": {
+      "oneOf": [
+        { "$ref": "#/definitions/numericQuantity" },
+        {
+          "type": "object", "additionalProperties": false, "required": ["min", "max"],
+          "properties": { "min": { "$ref": "#/definitions/numericQuantity" }, "max": { "$ref": "#/definitions/numericQuantity" } }
+        },
+        {
+          "type": "object", "additionalProperties": false, "required": ["text"],
+          "properties": { "text": { "$ref": "#/definitions/text" } }
+        }
+      ]
+    },
+    "ingredient": {
+      "type": "object", "additionalProperties": false, "required": ["id", "name"],
+      "properties": {
+        "id": { "$ref": "#/definitions/id" }, "name": { "$ref": "#/definitions/text" },
+        "quantity": { "$ref": "#/definitions/quantity" }, "unit": { "$ref": "#/definitions/text" },
+        "preparation": { "$ref": "#/definitions/text" }, "optional": { "type": "boolean" }, "scalable": { "type": "boolean" }
+      }
+    },
+    "step": {
+      "type": "object", "additionalProperties": false, "required": ["id", "text"],
+      "properties": {
+        "id": { "$ref": "#/definitions/id" }, "text": { "$ref": "#/definitions/text" },
+        "timer": {
+          "type": "object", "additionalProperties": false, "required": ["seconds", "label"],
+          "properties": { "seconds": { "type": "integer", "minimum": 1, "maximum": 604800 }, "label": { "$ref": "#/definitions/text" } }
+        },
+        "temperature": {
+          "type": "object", "additionalProperties": false, "required": ["value", "unit", "target"],
+          "properties": { "value": { "type": "number" }, "unit": { "enum": ["C", "F"] }, "target": { "enum": ["oven", "food", "pan"] } }
+        }
+      }
+    }
+  }
+}

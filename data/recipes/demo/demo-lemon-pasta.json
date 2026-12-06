@@ -1,0 +1,189 @@
+{
+  "schemaVersion": 1,
+  "id": "demo-lemon-pasta",
+  "title": "Lemony garlic pasta",
+  "description": "Silky spaghetti with fresh lemon, mellow garlic, and a little Parmesan. A bright, simple dinner built from pantry staples.",
+  "cuisines": [
+    "Italian"
+  ],
+  "categories": [
+    "Dinner"
+  ],
+  "tags": [
+    "Vegetarian",
+    "Quick",
+    "Weeknight"
+  ],
+  "servings": 2,
+  "timing": {
+    "prepMinutes": 10,
+    "cookMinutes": 15,
+    "restMinutes": 0,
+    "totalMinutes": 25
+  },
+  "ingredientGroups": [
+    {
+      "title": "For the pasta",
+      "ingredients": [
+        {
+          "id": "spaghetti",
+          "name": "spaghetti",
+          "quantity": 200,
+          "unit": "g"
+        },
+        {
+          "id": "olive-oil",
+          "name": "olive oil",
+          "quantity": 2,
+          "unit": "tbsp"
+        },
+        {
+          "id": "garlic",
+          "name": "garlic",
+          "quantity": 3,
+          "unit": "cloves",
+          "preparation": "thinly sliced"
+        },
+        {
+          "id": "lemon",
+          "name": "lemon",
+          "quantity": 1,
+          "preparation": "zested and juiced"
+        },
+        {
+          "id": "parmesan",
+          "name": "Parmesan",
+          "quantity": 40,
+          "unit": "g",
+          "preparation": "finely grated"
+        },
+        {
+          "id": "pasta-water",
+          "name": "reserved pasta water",
+          "quantity": {
+            "min": {
+              "numerator": 1,
+              "denominator": 2
+            },
+            "max": 1
+          },
+          "unit": "cup"
+        }
+      ]
+    },
+    {
+      "title": "To finish",
+      "ingredients": [
+        {
+          "id": "parsley",
+          "name": "flat-leaf parsley",
+          "quantity": 2,
+          "unit": "tbsp",
+          "preparation": "chopped",
+          "optional": true
+        },
+        {
+          "id": "salt",
+          "name": "salt and freshly ground black pepper",
+          "quantity": {
+            "text": "to taste"
+          },
+          "scalable": false
+        },
+        {
+          "id": "chilli",
+          "name": "chilli flakes",
+          "quantity": {
+            "numerator": 1,
+            "denominator": 4
+          },
+          "unit": "tsp",
+          "optional": true
+        }
+      ]
+    }
+  ],
+  "instructionGroups": [
+    {
+      "title": "Cook and combine",
+      "steps": [
+        {
+          "id": "boil-water",
+          "text": "Bring a large pot of salted water to a boil. Zest and juice the lemon, keeping the zest and juice separate."
+        },
+        {
+          "id": "cook-pasta",
+          "text": "Cook the spaghetti until just al dente, following the timing on the package. Reserve a cup of pasta water before draining."
+        },
+        {
+          "id": "warm-garlic",
+          "text": "While the pasta cooks, warm the olive oil and sliced garlic in a wide skillet over medium-low heat. Cook gently until fragrant and pale gold, about 2 minutes; lower the heat if the garlic colors quickly.",
+          "timer": {
+            "seconds": 120,
+            "label": "Warm the garlic"
+          }
+        },
+        {
+          "id": "toss-pasta",
+          "text": "Add the drained pasta, lemon zest, half the lemon juice, and half a cup of reserved pasta water to the skillet. Toss over low heat until glossy."
+        },
+        {
+          "id": "finish-pasta",
+          "text": "Remove from the heat. Add the Parmesan in small handfuls, tossing continuously. Add more pasta water as needed for a silky sauce. Taste and add the remaining lemon juice, salt, and pepper as desired."
+        },
+        {
+          "id": "serve-pasta",
+          "text": "Divide between warm bowls. Finish with parsley and chilli flakes, if using, and serve immediately."
+        }
+      ]
+    }
+  ],
+  "equipment": [
+    "Large pot",
+    "Skillet",
+    "Fine grater"
+  ],
+  "notes": [],
+  "techniques": [
+    {
+      "title": "Build a silky sauce",
+      "text": "Starchy pasta water helps the oil and cheese cling to the spaghetti. Add it a splash at a time while tossing."
+    }
+  ],
+  "substitutions": [
+    {
+      "ingredient": "Spaghetti",
+      "substitute": "Use linguine or another long pasta with the same dry weight."
+    },
+    {
+      "ingredient": "Parmesan",
+      "substitute": "Use a vegetarian hard cheese if avoiding animal rennet."
+    }
+  ],
+  "makeAhead": [
+    "Grate the cheese and zest the lemon ahead of time; cook the pasta just before serving."
+  ],
+  "storage": [
+    "Refrigerate leftovers in a covered container within 2 hours and use within 3 days. Reheat until steaming hot with a splash of water."
+  ],
+  "status": "draft",
+  "isDemo": true,
+  "source": {
+    "name": "Illustrative demonstration recipe; not a personal or tested recipe",
+    "type": "demonstration"
+  },
+  "photos": [
+    {
+      "src": "/images/lemon-pasta.jpg",
+      "alt": "Illustrative stock photograph of ribbon pasta with greens on a white plate.",
+      "credit": "Unsplash stock photograph",
+      "sourceUrl": "https://images.unsplash.com/photo-1473093226795-af9932fe5856"
+    }
+  ],
+  "revisions": [
+    {
+      "date": "2026-12-06",
+      "summary": "Created as clearly labeled demonstration data for the cookbook interface."
+    }
+  ]
+}

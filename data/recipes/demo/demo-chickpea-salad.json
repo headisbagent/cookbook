@@ -1,0 +1,205 @@
+{
+  "schemaVersion": 1,
+  "id": "demo-chickpea-salad",
+  "title": "Crispy chickpea & cucumber salad",
+  "description": "Roasted chickpeas, crisp cucumber, juicy tomatoes, and a lemon dressing. Fresh, colorful, and easy to make your own.",
+  "cuisines": [
+    "Mediterranean"
+  ],
+  "categories": [
+    "Lunch",
+    "Salad"
+  ],
+  "tags": [
+    "Vegetarian",
+    "Make ahead",
+    "Weeknight"
+  ],
+  "servings": 2,
+  "timing": {
+    "prepMinutes": 15,
+    "cookMinutes": 25,
+    "restMinutes": 0,
+    "totalMinutes": 40
+  },
+  "ingredientGroups": [
+    {
+      "title": "For the chickpeas",
+      "ingredients": [
+        {
+          "id": "chickpeas",
+          "name": "cooked chickpeas",
+          "quantity": 240,
+          "unit": "g",
+          "preparation": "drained, rinsed, and dried well"
+        },
+        {
+          "id": "roasting-oil",
+          "name": "olive oil",
+          "quantity": 1,
+          "unit": "tbsp"
+        },
+        {
+          "id": "paprika",
+          "name": "smoked paprika",
+          "quantity": {
+            "numerator": 1,
+            "denominator": 2
+          },
+          "unit": "tsp"
+        }
+      ]
+    },
+    {
+      "title": "For the salad and dressing",
+      "ingredients": [
+        {
+          "id": "cucumber",
+          "name": "cucumber",
+          "quantity": {
+            "numerator": 1,
+            "denominator": 2
+          },
+          "preparation": "diced"
+        },
+        {
+          "id": "tomatoes",
+          "name": "cherry tomatoes",
+          "quantity": 200,
+          "unit": "g",
+          "preparation": "halved"
+        },
+        {
+          "id": "parsley",
+          "name": "flat-leaf parsley",
+          "quantity": {
+            "numerator": 1,
+            "denominator": 4
+          },
+          "unit": "cup",
+          "preparation": "roughly chopped"
+        },
+        {
+          "id": "feta",
+          "name": "feta",
+          "quantity": 60,
+          "unit": "g",
+          "preparation": "crumbled",
+          "optional": true
+        },
+        {
+          "id": "dressing-oil",
+          "name": "olive oil",
+          "quantity": 2,
+          "unit": "tbsp"
+        },
+        {
+          "id": "lemon-juice",
+          "name": "lemon juice",
+          "quantity": {
+            "min": 1,
+            "max": 2
+          },
+          "unit": "tbsp"
+        },
+        {
+          "id": "salt",
+          "name": "salt and freshly ground black pepper",
+          "quantity": {
+            "text": "to taste"
+          },
+          "scalable": false
+        }
+      ]
+    }
+  ],
+  "instructionGroups": [
+    {
+      "title": "Roast the chickpeas",
+      "steps": [
+        {
+          "id": "preheat",
+          "text": "Heat the oven to 425°F (220°C). Spread the well-dried chickpeas on a rimmed baking sheet.",
+          "temperature": {
+            "value": 425,
+            "unit": "F",
+            "target": "oven"
+          }
+        },
+        {
+          "id": "roast",
+          "text": "Toss the chickpeas with the roasting oil, smoked paprika, and a little salt. Roast for 20–25 minutes, shaking the tray halfway through, until golden and crisp at the edges.",
+          "timer": {
+            "seconds": 1200,
+            "label": "Check the chickpeas"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Assemble the salad",
+      "steps": [
+        {
+          "id": "chop",
+          "text": "While the chickpeas roast, dice the cucumber, halve the tomatoes, and roughly chop the parsley. Place them in a large bowl."
+        },
+        {
+          "id": "dress",
+          "text": "Whisk the dressing oil with 1 tablespoon of lemon juice, salt, and pepper. Taste and add more lemon juice if desired."
+        },
+        {
+          "id": "combine",
+          "text": "Toss the vegetables with the dressing. Add the warm chickpeas and feta, if using, just before serving so the chickpeas keep some crunch."
+        }
+      ]
+    }
+  ],
+  "equipment": [
+    "Oven",
+    "Baking sheet",
+    "Mixing bowl"
+  ],
+  "notes": [],
+  "techniques": [
+    {
+      "title": "Dry before roasting",
+      "text": "Pat the chickpeas dry with a clean kitchen towel. Removing surface moisture helps them roast instead of steam."
+    }
+  ],
+  "substitutions": [
+    {
+      "ingredient": "Feta",
+      "substitute": "Omit it for a dairy-free salad, or use a suitable dairy-free alternative."
+    },
+    {
+      "ingredient": "Parsley",
+      "substitute": "Use fresh dill or mint for a different flavor."
+    }
+  ],
+  "makeAhead": [
+    "Chop the vegetables and mix the dressing a day ahead. Refrigerate them separately and roast the chickpeas close to serving."
+  ],
+  "storage": [
+    "Refrigerate leftovers within 2 hours and use within 3 days. The chickpeas will soften once mixed with the dressing."
+  ],
+  "status": "draft",
+  "isDemo": true,
+  "source": {
+    "name": "Illustrative demonstration recipe; not a personal or tested recipe",
+    "type": "demonstration"
+  },
+  "photos": [
+    {
+      "src": "/images/chickpea-salad.jpg",
+      "alt": "Illustrative stock photograph of a colorful vegetable and chickpea salad.",
+      "credit": "Unsplash stock photograph",
+      "sourceUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd"
+    }
+  ],
+  "revisions": [
+    {
+      "date": "2026-12-06",
+      "summary": "Created as clearly labeled demonstration data for the cookbook interface."
+    }
+  ]
+}

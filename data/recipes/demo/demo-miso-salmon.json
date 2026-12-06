@@ -1,0 +1,189 @@
+{
+  "schemaVersion": 1,
+  "id": "demo-miso-salmon",
+  "title": "Miso-glazed salmon",
+  "description": "Oven-roasted salmon with a savory miso glaze, sesame, and spring onion. Serve with rice and something green.",
+  "cuisines": [
+    "Japanese"
+  ],
+  "categories": [
+    "Dinner"
+  ],
+  "tags": [
+    "Quick",
+    "Weeknight",
+    "Seafood"
+  ],
+  "servings": 2,
+  "timing": {
+    "prepMinutes": 10,
+    "cookMinutes": 15,
+    "restMinutes": 0,
+    "totalMinutes": 25
+  },
+  "ingredientGroups": [
+    {
+      "title": "For the salmon",
+      "ingredients": [
+        {
+          "id": "salmon",
+          "name": "salmon fillets",
+          "quantity": 2,
+          "unit": "fillets",
+          "preparation": "about 150 g each, pin bones removed"
+        },
+        {
+          "id": "miso",
+          "name": "white miso",
+          "quantity": 1,
+          "unit": "tbsp"
+        },
+        {
+          "id": "soy",
+          "name": "soy sauce",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "id": "honey",
+          "name": "honey",
+          "quantity": 2,
+          "unit": "tsp"
+        },
+        {
+          "id": "rice-vinegar",
+          "name": "rice vinegar",
+          "quantity": 2,
+          "unit": "tsp"
+        },
+        {
+          "id": "sesame-oil",
+          "name": "toasted sesame oil",
+          "quantity": {
+            "numerator": 1,
+            "denominator": 2
+          },
+          "unit": "tsp"
+        }
+      ]
+    },
+    {
+      "title": "To serve",
+      "ingredients": [
+        {
+          "id": "rice",
+          "name": "cooked rice",
+          "quantity": 2,
+          "unit": "cups"
+        },
+        {
+          "id": "spring-onion",
+          "name": "spring onion",
+          "quantity": 1,
+          "preparation": "thinly sliced"
+        },
+        {
+          "id": "sesame",
+          "name": "sesame seeds",
+          "quantity": 1,
+          "unit": "tsp",
+          "optional": true
+        },
+        {
+          "id": "greens",
+          "name": "steamed greens",
+          "quantity": {
+            "text": "as desired"
+          },
+          "scalable": false,
+          "optional": true
+        }
+      ]
+    }
+  ],
+  "instructionGroups": [
+    {
+      "title": "Glaze and roast",
+      "steps": [
+        {
+          "id": "preheat",
+          "text": "Heat the oven to 400°F (200°C). Line a small rimmed baking sheet with parchment. Pat the salmon dry and place it skin-side down on the sheet.",
+          "temperature": {
+            "value": 400,
+            "unit": "F",
+            "target": "oven"
+          }
+        },
+        {
+          "id": "mix-glaze",
+          "text": "Whisk together the miso, soy sauce, honey, rice vinegar, and sesame oil until smooth. Brush the glaze over the top and sides of the salmon."
+        },
+        {
+          "id": "roast",
+          "text": "Roast for about 12–15 minutes, depending on the thickness of the fillets. Check that the thickest part reaches 145°F (63°C) with a food thermometer. Continue cooking if needed; the timer is only a reminder.",
+          "timer": {
+            "seconds": 720,
+            "label": "Check the salmon"
+          },
+          "temperature": {
+            "value": 145,
+            "unit": "F",
+            "target": "food"
+          }
+        },
+        {
+          "id": "serve",
+          "text": "Serve the salmon over cooked rice with spring onion, sesame seeds, and steamed greens if using."
+        }
+      ]
+    }
+  ],
+  "equipment": [
+    "Oven",
+    "Baking sheet",
+    "Food thermometer"
+  ],
+  "notes": [],
+  "techniques": [
+    {
+      "title": "Watch the glaze",
+      "text": "Miso and honey can brown quickly. If the top becomes dark before the fish is cooked, loosely cover it with foil."
+    }
+  ],
+  "substitutions": [
+    {
+      "ingredient": "Honey",
+      "substitute": "Use maple syrup in the same quantity."
+    },
+    {
+      "ingredient": "Soy sauce",
+      "substitute": "Use tamari; check both the tamari and miso labels if avoiding gluten."
+    }
+  ],
+  "makeAhead": [
+    "Mix the glaze up to a day ahead and refrigerate it separately from the raw fish."
+  ],
+  "storage": [
+    "Refrigerate cooked salmon in a covered container within 2 hours and use within 3 days. Reheat leftovers to 165°F (74°C)."
+  ],
+  "status": "draft",
+  "isDemo": true,
+  "source": {
+    "name": "Illustrative demonstration recipe; not a personal or tested recipe",
+    "type": "demonstration"
+  },
+  "photos": [
+    {
+      "src": "/images/miso-salmon.jpg",
+      "alt": "Illustrative stock photograph of a cooked salmon fillet with vegetables.",
+      "credit": "Unsplash stock photograph",
+      "sourceUrl": "https://images.unsplash.com/photo-1467003909585-2f8a72700288"
+    }
+  ],
+  "revisions": [
+    {
+      "date": "2026-12-06",
+      "summary": "Created as clearly labeled demonstration data for the cookbook interface."
+    }
+  ]
+}

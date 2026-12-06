@@ -1,0 +1,200 @@
+{
+  "schemaVersion": 1,
+  "id": "demo-sheet-pan-chicken",
+  "title": "Sheet-pan chicken & vegetables",
+  "description": "Golden chicken thighs with potatoes, peppers, and red onion, all roasted together with lemon and oregano.",
+  "cuisines": [
+    "Mediterranean"
+  ],
+  "categories": [
+    "Dinner"
+  ],
+  "tags": [
+    "One pan",
+    "Weeknight",
+    "Make ahead"
+  ],
+  "servings": 4,
+  "timing": {
+    "prepMinutes": 15,
+    "cookMinutes": 40,
+    "restMinutes": 5,
+    "totalMinutes": 60
+  },
+  "ingredientGroups": [
+    {
+      "title": "For the tray",
+      "ingredients": [
+        {
+          "id": "chicken",
+          "name": "bone-in, skin-on chicken thighs",
+          "quantity": 4,
+          "preparation": "about 800 g total"
+        },
+        {
+          "id": "potatoes",
+          "name": "small potatoes",
+          "quantity": 600,
+          "unit": "g",
+          "preparation": "cut into 2 cm pieces"
+        },
+        {
+          "id": "pepper",
+          "name": "bell peppers",
+          "quantity": 2,
+          "preparation": "cut into large pieces"
+        },
+        {
+          "id": "onion",
+          "name": "red onion",
+          "quantity": 1,
+          "preparation": "cut into wedges"
+        },
+        {
+          "id": "olive-oil",
+          "name": "olive oil",
+          "quantity": 3,
+          "unit": "tbsp"
+        },
+        {
+          "id": "lemon",
+          "name": "lemon",
+          "quantity": 1,
+          "preparation": "half juiced, half cut into wedges"
+        },
+        {
+          "id": "oregano",
+          "name": "dried oregano",
+          "quantity": 2,
+          "unit": "tsp"
+        },
+        {
+          "id": "garlic",
+          "name": "garlic",
+          "quantity": 3,
+          "unit": "cloves",
+          "preparation": "minced"
+        },
+        {
+          "id": "salt",
+          "name": "salt and freshly ground black pepper",
+          "quantity": {
+            "text": "to taste"
+          },
+          "scalable": false
+        }
+      ]
+    },
+    {
+      "title": "To finish",
+      "ingredients": [
+        {
+          "id": "parsley",
+          "name": "flat-leaf parsley",
+          "quantity": 2,
+          "unit": "tbsp",
+          "preparation": "chopped",
+          "optional": true
+        }
+      ]
+    }
+  ],
+  "instructionGroups": [
+    {
+      "title": "Prepare and roast",
+      "steps": [
+        {
+          "id": "preheat",
+          "text": "Heat the oven to 425°F (220°C). Set out a large rimmed baking sheet. Pat the chicken dry with paper towels.",
+          "temperature": {
+            "value": 425,
+            "unit": "F",
+            "target": "oven"
+          }
+        },
+        {
+          "id": "season",
+          "text": "Mix the oil, lemon juice, oregano, garlic, salt, and pepper in a large bowl. Toss the potatoes, peppers, and onion with about two-thirds of the mixture and spread them on the tray."
+        },
+        {
+          "id": "add-chicken",
+          "text": "Coat the chicken with the remaining seasoning mixture and nestle it skin-side up among the vegetables. Add the lemon wedges. Leave space between pieces; use a second tray if scaling up."
+        },
+        {
+          "id": "roast",
+          "text": "Roast for about 35–40 minutes, turning the vegetables halfway through. Check the thickest part of each thigh away from the bone reaches at least 165°F (74°C), and that the potatoes are tender. Continue cooking as needed.",
+          "timer": {
+            "seconds": 2100,
+            "label": "Check the chicken"
+          },
+          "temperature": {
+            "value": 165,
+            "unit": "F",
+            "target": "food"
+          }
+        },
+        {
+          "id": "rest",
+          "text": "Let the chicken rest for 5 minutes. If the potatoes need longer, return them to the oven while the chicken rests.",
+          "timer": {
+            "seconds": 300,
+            "label": "Rest the chicken"
+          }
+        },
+        {
+          "id": "serve",
+          "text": "Scatter with parsley if using. Serve the chicken and vegetables with the roasted lemon wedges."
+        }
+      ]
+    }
+  ],
+  "equipment": [
+    "Oven",
+    "Baking sheet",
+    "Food thermometer",
+    "Mixing bowl"
+  ],
+  "notes": [],
+  "techniques": [
+    {
+      "title": "Give the tray room",
+      "text": "A single layer with space between the ingredients encourages browning. Extra servings may require another baking sheet rather than a longer cooking time."
+    }
+  ],
+  "substitutions": [
+    {
+      "ingredient": "Bell peppers",
+      "substitute": "Use thick slices of zucchini, adding them after the first 15 minutes of roasting."
+    },
+    {
+      "ingredient": "Dried oregano",
+      "substitute": "Use dried thyme in the same quantity."
+    }
+  ],
+  "makeAhead": [
+    "Chop the peppers and onion a day ahead. Refrigerate prepared vegetables and raw chicken separately; season just before roasting."
+  ],
+  "storage": [
+    "Refrigerate leftovers in shallow covered containers within 2 hours and use within 3 days. Reheat chicken and vegetables to 165°F (74°C)."
+  ],
+  "status": "draft",
+  "isDemo": true,
+  "source": {
+    "name": "Illustrative demonstration recipe; not a personal or tested recipe",
+    "type": "demonstration"
+  },
+  "photos": [
+    {
+      "src": "/images/sheet-pan-chicken.jpg",
+      "alt": "Illustrative stock photograph of cooked chicken with vegetables and lemon.",
+      "credit": "Unsplash stock photograph",
+      "sourceUrl": "https://images.unsplash.com/photo-1532550907401-a500c9a57435"
+    }
+  ],
+  "revisions": [
+    {
+      "date": "2026-12-06",
+      "summary": "Created as clearly labeled demonstration data for the cookbook interface."
+    }
+  ]
+}

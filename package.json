@@ -1,0 +1,29 @@
+{
+  "name": "alan-jenn-cookbook",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.19.0" },
+  "scripts": {
+    "dev": "astro dev --host 127.0.0.1",
+    "build": "npm run validate && astro build",
+    "preview": "astro preview --host 127.0.0.1",
+    "check": "astro check",
+    "validate": "tsx scripts/validate-recipes.ts",
+    "import:recipe": "tsx scripts/import-recipe.ts",
+    "test": "tsx --test tests/*.test.ts",
+    "verify": "npm run validate && npm run check && npm test && npm run build"
+  },
+  "dependencies": {
+    "astro": "^5.16.0",
+    "ajv": "^8.17.1"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.5",
+    "@tailwindcss/vite": "^4.1.17",
+    "tailwindcss": "^4.1.17",
+    "typescript": "^5.9.3",
+    "tsx": "^4.20.6",
+    "@types/node": "^22.15.0"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "id": "demo-weeknight",
+  "title": "Weeknight favorites",
+  "description": "A demonstration collection showing how recipes can be grouped. These are illustrative recipes, not your personal favorites.",
+  "isDemo": true,
+  "recipeIds": ["demo-lemon-pasta", "demo-miso-salmon", "demo-chickpea-salad", "demo-sheet-pan-chicken"]
+}

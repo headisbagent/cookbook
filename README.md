@@ -1,0 +1,91 @@
+# Alan’s Cookbook
+
+A static personal cookbook built with Astro, TypeScript, and Tailwind CSS. Recipe JSON files are the database; no backend, account, API, or hosted database is required. The interface supports search, cuisine/category/tag/equipment filters, collections, serving adjustment, ingredient checklists, cooking mode with timers, and printing.
+
+The four initial recipes are **demonstrations**, isolated from personal recipes. They are drafts, have no personal cooking notes, and are not part of Alan’s permanent collection. Their local Unsplash photographs are illustrative stock photos, not photographs of tested recipes.
+
+## Run locally
+
+Install the latest Node.js 22 LTS or Node.js 24 LTS with npm. Node 22.19 or newer is required. From this directory:
+
+~~~sh
+npm ci
+npm run dev
+~~~
+
+Open the local URL printed by Astro, normally `http://127.0.0.1:4321`. Stop the server with Ctrl+C. On this Windows checkout, `./dev.ps1` is also available; it can use the project’s ignored portable runtime if Node is not on PATH. It starts the development server without installing Node globally.
+
+~~~sh
+npm run validate  # JSON Schema, semantic checks, IDs, collections, image files
+npm run check     # Astro and TypeScript diagnostics
+npm test          # Serving/scaling, validation, and safe-import tests
+npm run build     # Validate recipes and generate static files in dist/
+npm run preview   # Serve the production build locally
+npm run verify    # Run all verification steps
+~~~
+
+The browser uses JavaScript for search, filters, serving adjustment, saved checks, timers, and cooking mode. Recipe text remains readable and printable without JavaScript. Ingredient checks are stored only in this browser when local storage is available. Timers run while the recipe page is open; they do not provide background notifications after the page closes. Cooking mode requests a screen wake lock where supported.
+
+## Add your recipes
+
+1. Use the reusable [ChatGPT extraction prompt](docs/import-from-chatgpt.md) with the source conversation. Resolve missing recipe facts before importing.
+2. Save the resulting JSON outside `data/`, for example in a temporary folder. Do not put an unvalidated candidate among canonical recipe files.
+3. If the recipe has local photos, copy them into `public/images/` first. Use a path such as `/images/my-recipe.jpg` in the JSON, and retain attribution where applicable. `photos: []` is valid.
+4. Import from the project root:
+
+   ~~~sh
+   npm run import:recipe -- "path/to/my-recipe.json"
+   npm run validate
+   ~~~
+
+The importer validates the candidate and current repository before publishing a complete new file to `data/recipes/personal/<id>.json`. It refuses duplicate IDs, invalid paths, missing local photos, and overwrites. It never updates an existing recipe. For edits, change the authoritative JSON directly, preserve its ID, append a revision, and validate again. A demonstration import requires both `isDemo: true` and the explicit `--demo` flag.
+
+Collections are JSON files in `data/collections/personal/`. Their `recipeIds` reference existing recipe IDs; a recipe can belong to several collections. See [the data model](docs/data-model.md) and the [collection schema](schemas/collection.schema.json).
+
+To remove the starter content once you have personal recipes, remove the four files under `data/recipes/demo/` together with `data/collections/demo/demo-weeknight.json`. Remove their photos if no remaining recipe references them. Run validation and rebuild. You can also select **Personal recipes** in the interface while retaining the examples.
+
+## Project structure
+
+~~~text
+data/
+  recipes/demo/          Clearly labeled starter examples
+  recipes/personal/      Authoritative personal recipe JSON
+  collections/demo/     Demonstration-only collections
+  collections/personal/ Collections referencing personal recipe IDs
+schemas/                Versioned recipe and collection JSON Schema
+src/lib/                Data loading, validation, types, quantity scaling
+src/pages/              Static Astro routes
+src/components/         Presentation components
+src/layouts/            Shared page shell
+src/scripts/            Browser interactions
+src/styles/             Tailwind import and presentation styles
+scripts/                Validation and import commands
+tests/                  Automated tests
+public/images/          Local recipe photographs
+docs/                   Data model and reusable import prompt
+~~~
+
+Recipe data is independent of Astro components. Validation and scaling are reusable TypeScript modules. A static build generates one page per recipe. Adding or editing JSON requires a rebuild for a production site; the development server reloads changes locally.
+
+## Deployment and future Wix integration
+
+This repository has no deployment integration or external Git remote configured. Nothing is automatically published. When ready, any host that serves static files can serve the contents of `dist/` after `npm ci` and `npm run build`. Serve directory indexes such as `recipes/my-recipe/index.html`; no SPA rewrite or server process is needed. Rebuild after every data or source change.
+
+For a domain root, leave `BASE_PATH` unset or `/`. For a subdirectory, set a leading and trailing slash such as `/cookbook/` before building. `SITE_URL` can identify the eventual origin. These are **build-time environment variables**; setting them only on a running file server does not change an existing build.
+
+PowerShell example for a future subdirectory deployment:
+
+~~~powershell
+$env:SITE_URL = 'https://alanjenn.com'
+$env:BASE_PATH = '/cookbook/'
+npm run build
+npm run preview
+~~~
+
+Set the variables in the host’s build settings or shell. `.env.example` documents their names; the configuration reads process environment variables directly.
+
+Wix can remain the home of `alanjenn.com`. A separate static host on a subdomain such as `cookbook.alanjenn.com`, linked from Wix navigation, preserves this app’s independence. A same-domain `/cookbook/` deployment would require the domain’s serving layer to route that path to the static host. Do not assume that Wix can directly host this `dist/` folder or execute Astro. Choose hosting and domain routing when integration is requested; neither is configured here.
+
+## Development conventions
+
+Read [AGENTS.md](AGENTS.md) before changing code. The [recipe schema](schemas/recipe.schema.json) is the formal data contract, with additional cross-record and semantic checks in `src/lib/validation.ts`. Keep the schema, TypeScript types, import prompt, and tests aligned. Do not add backend infrastructure or vendor adapters for changes that can remain static.
