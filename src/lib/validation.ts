@@ -16,9 +16,11 @@ export function validateRecipe(value: unknown): string[] {
   for (const group of recipe.ingredientGroups) for (const ingredient of group.ingredients) {
     if (ingredientIds.has(ingredient.id)) errors.push(`Duplicate ingredient ID: ${ingredient.id}`);
     ingredientIds.add(ingredient.id);
-    const quantity = ingredient.quantity;
-    if (typeof quantity === 'object' && 'min' in quantity && numericValue(quantity.min) > numericValue(quantity.max)) {
-      errors.push(`Ingredient ${ingredient.id}: quantity minimum exceeds maximum.`);
+    const quantities = [ingredient.quantity, ...(ingredient.alternateQuantities ?? []).map(amount => amount.quantity)];
+    for (const quantity of quantities) {
+      if (typeof quantity === 'object' && 'min' in quantity && numericValue(quantity.min) > numericValue(quantity.max)) {
+        errors.push('Ingredient ' + ingredient.id + ': quantity minimum exceeds maximum.');
+      }
     }
   }
   const stepIds = new Set<string>();
@@ -27,8 +29,14 @@ export function validateRecipe(value: unknown): string[] {
     stepIds.add(step.id);
   }
   const timing = recipe.timing;
-  if (Math.abs(timing.totalMinutes - timing.prepMinutes - timing.cookMinutes - timing.restMinutes) > 0.00001) {
-    errors.push('Total time must equal prep + cook + rest time. Record overlapping work in one phase.');
+  const phases = [timing.prepMinutes, timing.cookMinutes, timing.restMinutes];
+  const knownTime = phases.reduce<number>((sum, minutes) => sum + (minutes ?? 0), 0);
+  if (timing.totalMinutes !== null) {
+    if (phases.every(minutes => minutes !== null) && Math.abs(timing.totalMinutes - knownTime) > 0.00001) {
+      errors.push('Total time must equal prep + cook + rest time. Record overlapping work in one phase.');
+    } else if (timing.totalMinutes < knownTime - 0.00001) {
+      errors.push('Total time cannot be shorter than the known timing phases.');
+    }
   }
   if (recipe.isDemo !== (recipe.source.type === 'demonstration')) errors.push('Demonstration marker and source type must agree.');
   if (recipe.isDemo && (!recipe.id.startsWith('demo-') || recipe.status !== 'draft' || recipe.notes.length > 0)) {

@@ -1,0 +1,298 @@
+{
+  "schemaVersion": 1,
+  "id": "lemon-pound-cake",
+  "title": "Lemon Pound Cake",
+  "description": "Lemon Pound Cake",
+  "cuisines": [],
+  "categories": [
+    "Dessert"
+  ],
+  "tags": [
+    "Cake",
+    "Lemon",
+    "Baking"
+  ],
+  "servings": 1,
+  "timing": {
+    "prepMinutes": null,
+    "cookMinutes": null,
+    "restMinutes": null,
+    "totalMinutes": null,
+    "note": "Bake 55–65 minutes at 325°F. Cool about 15 minutes in the pan, then on a rack until roughly room temperature before glazing. Preparation and full cooling times were not supplied."
+  },
+  "ingredientGroups": [
+    {
+      "title": "Cake",
+      "ingredients": [
+        {
+          "id": "butter",
+          "name": "unsalted butter",
+          "quantity": 1,
+          "unit": "cup",
+          "preparation": "softened",
+          "alternateQuantities": [
+            {
+              "quantity": 226,
+              "unit": "g"
+            }
+          ]
+        },
+        {
+          "id": "sugar",
+          "name": "sugar",
+          "quantity": {
+            "numerator": 5,
+            "denominator": 4
+          },
+          "unit": "cups",
+          "alternateQuantities": [
+            {
+              "quantity": 250,
+              "unit": "g"
+            }
+          ]
+        },
+        {
+          "id": "lemon-zest",
+          "name": "lemon zest",
+          "quantity": 2,
+          "unit": "lemons"
+        },
+        {
+          "id": "eggs",
+          "name": "large eggs",
+          "quantity": 3,
+          "preparation": "room temperature"
+        },
+        {
+          "id": "vanilla",
+          "name": "vanilla",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "id": "lemon-juice",
+          "name": "fresh lemon juice",
+          "quantity": 2,
+          "unit": "tbsp"
+        },
+        {
+          "id": "flour",
+          "name": "all-purpose flour",
+          "quantity": {
+            "numerator": 7,
+            "denominator": 4
+          },
+          "unit": "cups",
+          "alternateQuantities": [
+            {
+              "quantity": 220,
+              "unit": "g"
+            }
+          ]
+        },
+        {
+          "id": "baking-powder",
+          "name": "baking powder",
+          "quantity": {
+            "numerator": 1,
+            "denominator": 2
+          },
+          "unit": "tsp"
+        },
+        {
+          "id": "cake-salt",
+          "name": "salt",
+          "quantity": {
+            "numerator": 1,
+            "denominator": 2
+          },
+          "unit": "tsp"
+        },
+        {
+          "id": "sour-cream",
+          "name": "sour cream or full-fat Greek yogurt",
+          "quantity": {
+            "numerator": 1,
+            "denominator": 2
+          },
+          "unit": "cup",
+          "alternateQuantities": [
+            {
+              "quantity": 120,
+              "unit": "g"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Lemon glaze",
+      "ingredients": [
+        {
+          "id": "powdered-sugar",
+          "name": "powdered sugar",
+          "quantity": 1,
+          "unit": "cup",
+          "alternateQuantities": [
+            {
+              "quantity": 120,
+              "unit": "g"
+            }
+          ]
+        },
+        {
+          "id": "glaze-juice",
+          "name": "fresh lemon juice",
+          "quantity": {
+            "min": 2,
+            "max": 3
+          },
+          "unit": "tbsp"
+        },
+        {
+          "id": "glaze-zest",
+          "name": "lemon zest",
+          "quantity": {
+            "numerator": 1,
+            "denominator": 2
+          },
+          "unit": "tsp",
+          "preparation": "finely grated"
+        },
+        {
+          "id": "glaze-salt",
+          "name": "salt",
+          "quantity": {
+            "text": "tiny pinch"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Optional lemon syrup",
+      "ingredients": [
+        {
+          "id": "syrup-juice",
+          "name": "lemon juice",
+          "quantity": 2,
+          "unit": "tbsp",
+          "optional": true
+        },
+        {
+          "id": "syrup-sugar",
+          "name": "sugar",
+          "quantity": 2,
+          "unit": "tbsp",
+          "optional": true
+        }
+      ]
+    }
+  ],
+  "instructionGroups": [
+    {
+      "title": "Cake",
+      "steps": [
+        {
+          "id": "pan",
+          "text": "Heat the oven to 325°F. Grease a standard 9×5-inch loaf pan and line it with parchment.",
+          "temperature": {
+            "value": 325,
+            "unit": "F",
+            "target": "oven"
+          }
+        },
+        {
+          "id": "lemon-sugar",
+          "text": "Rub the lemon zest into the sugar with your fingers for 30–60 seconds. Cream the butter and lemon sugar for 3–4 minutes, until very light and fluffy.",
+          "timer": {
+            "seconds": 180,
+            "label": "Check creamed butter after 3 minutes"
+          }
+        },
+        {
+          "id": "wet",
+          "text": "Beat in the eggs one at a time, then add the vanilla and lemon juice."
+        },
+        {
+          "id": "dry",
+          "text": "Whisk the flour, baking powder, and salt separately. Add the dry ingredients in two additions, alternating with the sour cream or yogurt. Mix only until combined."
+        },
+        {
+          "id": "bake",
+          "text": "Bake for about 55–65 minutes, until a tester comes out with a few moist crumbs. If the top darkens too quickly, tent loosely with foil near the end.",
+          "timer": {
+            "seconds": 3300,
+            "label": "Check loaf after 55 minutes"
+          },
+          "temperature": {
+            "value": 325,
+            "unit": "F",
+            "target": "oven"
+          }
+        },
+        {
+          "id": "cool",
+          "text": "Cool in the pan for about 15 minutes, then turn out onto a wire rack.",
+          "timer": {
+            "seconds": 900,
+            "label": "Loaf cooling in pan"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Optional syrup and glaze",
+      "steps": [
+        {
+          "id": "syrup",
+          "text": "If using the optional syrup, simmer its lemon juice and sugar just until dissolved, then brush over the warm loaf."
+        },
+        {
+          "id": "glaze",
+          "text": "Whisk the glaze ingredients until thick but pourable. Once the cake has cooled to roughly room temperature, pour over it. Keep the glaze thick for an opaque white finish, or thin with another teaspoon or two of lemon juice for a more absorbent glaze."
+        }
+      ]
+    }
+  ],
+  "equipment": [
+    "9×5-inch loaf pan",
+    "Mixer",
+    "Mixing bowls",
+    "Parchment paper",
+    "Wire rack",
+    "Oven",
+    "Small saucepan for optional syrup"
+  ],
+  "notes": [],
+  "techniques": [
+    {
+      "title": "Optional lemon finish",
+      "text": "Optionally brush the warm cake with lemon syrup, then finish with a thin-to-medium lemon glaze."
+    }
+  ],
+  "substitutions": [
+    {
+      "ingredient": "Sour cream",
+      "substitute": "Full-fat Greek yogurt."
+    }
+  ],
+  "makeAhead": [],
+  "storage": [],
+  "status": "draft",
+  "isDemo": false,
+  "source": {
+    "name": "ChatGPT recipe supplied by Alan",
+    "author": "ChatGPT",
+    "type": "conversation"
+  },
+  "photos": [],
+  "revisions": [
+    {
+      "date": "2026-12-07",
+      "summary": "Imported the supplied ChatGPT recipe as a draft, retaining its quantities, method, and optional suggestions. No cooking date was inferred."
+    }
+  ],
+  "yieldUnit": "batch",
+  "yieldNote": "One standard 9×5-inch loaf"
+}

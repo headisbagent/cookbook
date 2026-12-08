@@ -1,0 +1,234 @@
+{
+  "schemaVersion": 1,
+  "id": "biscoff-salted-caramel-icebox-cake",
+  "title": "Biscoff and Salted Caramel Icebox Cake",
+  "description": "Biscoff and Salted Caramel Icebox Cake",
+  "cuisines": [],
+  "categories": [
+    "Dessert"
+  ],
+  "tags": [
+    "Icebox cake",
+    "Biscoff",
+    "Caramel"
+  ],
+  "servings": 1,
+  "timing": {
+    "prepMinutes": 40,
+    "cookMinutes": null,
+    "restMinutes": null,
+    "totalMinutes": null,
+    "note": "Chill for 18–24 hours. Caramel must cool completely before assembly; its cooling duration was not specified."
+  },
+  "ingredientGroups": [
+    {
+      "title": "Cake and mascarpone cream",
+      "ingredients": [
+        {
+          "id": "cookies",
+          "name": "Lotus Biscoff cookies",
+          "quantity": 2,
+          "unit": "packages",
+          "preparation": "reserve 4–5 cookies for topping",
+          "alternateQuantities": [
+            {
+              "quantity": 500,
+              "unit": "g"
+            }
+          ]
+        },
+        {
+          "id": "mascarpone",
+          "name": "mascarpone",
+          "quantity": 16,
+          "unit": "oz",
+          "preparation": "cold"
+        },
+        {
+          "id": "heavy-cream",
+          "name": "heavy whipping cream",
+          "quantity": 3,
+          "unit": "cups",
+          "preparation": "cold; divided"
+        },
+        {
+          "id": "powdered-sugar",
+          "name": "powdered sugar",
+          "quantity": {
+            "numerator": 1,
+            "denominator": 4
+          },
+          "unit": "cup"
+        },
+        {
+          "id": "vanilla",
+          "name": "vanilla extract",
+          "quantity": 2,
+          "unit": "tsp"
+        },
+        {
+          "id": "cream-salt",
+          "name": "fine sea salt",
+          "quantity": {
+            "numerator": 1,
+            "denominator": 4
+          },
+          "unit": "tsp"
+        }
+      ]
+    },
+    {
+      "title": "Homemade salted caramel",
+      "ingredients": [
+        {
+          "id": "caramel-sugar",
+          "name": "granulated sugar",
+          "quantity": 1,
+          "unit": "cup"
+        },
+        {
+          "id": "caramel-butter",
+          "name": "unsalted butter",
+          "quantity": 6,
+          "unit": "tbsp",
+          "preparation": "room temperature"
+        },
+        {
+          "id": "caramel-cream",
+          "name": "heavy cream",
+          "quantity": {
+            "numerator": 1,
+            "denominator": 2
+          },
+          "unit": "cup",
+          "preparation": "slightly warmed"
+        },
+        {
+          "id": "caramel-salt",
+          "name": "sea salt",
+          "quantity": {
+            "min": {
+              "numerator": 3,
+              "denominator": 4
+            },
+            "max": 1
+          },
+          "unit": "tsp"
+        }
+      ]
+    },
+    {
+      "title": "Topping",
+      "ingredients": [
+        {
+          "id": "pecans",
+          "name": "toasted pecans",
+          "quantity": {
+            "numerator": 1,
+            "denominator": 2
+          },
+          "unit": "cup",
+          "preparation": "chopped"
+        },
+        {
+          "id": "reserved-cookies",
+          "name": "Biscoff cookies",
+          "quantity": {
+            "min": 4,
+            "max": 5
+          },
+          "preparation": "crushed; reserved from the packages above, not additional cookies"
+        },
+        {
+          "id": "flaky-salt",
+          "name": "flaky sea salt",
+          "preparation": "small pinch for finishing"
+        },
+        {
+          "id": "reserved-caramel",
+          "name": "caramel sauce",
+          "preparation": "reserved from the homemade caramel above"
+        }
+      ]
+    }
+  ],
+  "instructionGroups": [
+    {
+      "title": "Caramel and cream",
+      "steps": [
+        {
+          "id": "caramel",
+          "text": "Melt the granulated sugar in a heavy-bottomed saucepan over medium heat, stirring until deep amber. Carefully whisk in the butter, then the warmed cream; the mixture will bubble vigorously. Simmer for 1 minute, remove from the heat, and add the caramel salt. Cool completely.",
+          "timer": {
+            "seconds": 60,
+            "label": "Caramel simmer"
+          }
+        },
+        {
+          "id": "cream",
+          "text": "Briefly beat the mascarpone, powdered sugar, vanilla, cream salt, and about ½ cup of the heavy cream for the original batch until smooth. Gradually add the remaining heavy cream and whip to medium-firm peaks. Avoid overwhipping."
+        }
+      ]
+    },
+    {
+      "title": "Assemble and chill",
+      "steps": [
+        {
+          "id": "line-pan",
+          "text": "Line the bottom of a 9-inch springform pan with parchment. Use an acetate cake collar around the sides if available."
+        },
+        {
+          "id": "layer",
+          "text": "Aim for 4–5 cookie layers. Arrange one cookie layer, breaking cookies to fill gaps, then spread with mascarpone cream. Add a thin caramel drizzle on alternating layers. Repeat and finish with cream. Reserve some caramel and the topping cookies."
+        },
+        {
+          "id": "chill",
+          "text": "Cover and refrigerate for 18–24 hours. Do not dip the cookies in milk or coffee; the cream will soften them.",
+          "timer": {
+            "seconds": 64800,
+            "label": "Check cake after 18 hours"
+          }
+        },
+        {
+          "id": "decorate",
+          "text": "Remove the springform ring and acetate. Drizzle with the reserved caramel, allowing some to run down the sides. Garnish with toasted pecans, the reserved crushed cookies, and a small pinch of flaky salt."
+        }
+      ]
+    }
+  ],
+  "equipment": [
+    "9-inch springform pan",
+    "Heavy-bottomed saucepan",
+    "Mixer",
+    "Parchment paper",
+    "Acetate cake collar (optional)"
+  ],
+  "notes": [],
+  "techniques": [
+    {
+      "title": "Optional flavor additions — original batch",
+      "text": "Suggested variations are 1–2 tablespoons dark rum or bourbon in the cream; 1–2 teaspoons espresso powder in the cream; orange zest; dark chocolate shavings; or Biscoff cookie butter. These are alternatives to consider, not required ingredients. Cookie butter adds sweetness; espresso or dark chocolate supplies bitterness."
+    }
+  ],
+  "substitutions": [],
+  "makeAhead": [
+    "Refrigerate the assembled cake for 18–24 hours before decorating and serving."
+  ],
+  "storage": [],
+  "status": "draft",
+  "isDemo": false,
+  "source": {
+    "name": "ChatGPT recipe supplied by Alan",
+    "author": "ChatGPT",
+    "type": "conversation"
+  },
+  "photos": [],
+  "revisions": [
+    {
+      "date": "2026-12-07",
+      "summary": "Imported the supplied ChatGPT recipe as a draft, retaining its quantities, method, and optional suggestions. No cooking date was inferred."
+    }
+  ],
+  "yieldUnit": "batch",
+  "yieldNote": "12–14 servings in a 9-inch springform pan"
+}

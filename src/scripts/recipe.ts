@@ -1,4 +1,6 @@
 import { formatQuantity } from '../lib/scaling';
+import { formatYield } from '../lib/formatting';
+import type { Recipe } from '../lib/types';
 import type { Quantity } from '../lib/types';
 
 const recipe = document.querySelector<HTMLElement>('.recipe-document');
@@ -8,6 +10,7 @@ if (recipe) {
   const originalServings = Number(recipe.dataset.originalServings);
   const servingsInput = find<HTMLInputElement>('#servings');
   let servings = originalServings;
+  const yieldUnit = (recipe.dataset.yieldUnit || 'serving') as Recipe['yieldUnit'];
 
   function updateServings(next: number) {
     if (!Number.isFinite(next) || !Number.isInteger(next)) next = servings;
@@ -20,7 +23,7 @@ if (recipe) {
     });
     find<HTMLButtonElement>('#servings-decrease').disabled = servings <= 1;
     find<HTMLButtonElement>('#servings-increase').disabled = servings >= 1000;
-    announce(`Ingredients adjusted for ${servings} servings. Cooking times and temperatures have not changed.`);
+    announce(`Ingredients adjusted for ${formatYield(servings, yieldUnit)}. Cooking times and temperatures have not changed.`);
   }
   find('#servings-decrease').addEventListener('click', () => updateServings(servings - 1));
   find('#servings-increase').addEventListener('click', () => updateServings(servings + 1));
@@ -82,7 +85,7 @@ if (recipe) {
   find('#previous-step').addEventListener('click', () => { if (currentStep > 0) { currentStep--; renderStep(); } });
   find('#next-step').addEventListener('click', () => {
     if (currentStep < steps.length - 1) { currentStep++; renderStep(); }
-    else { exitCooking(); announce('Cooking mode finished. Enjoy your meal.'); }
+    else { exitCooking(); announce('Cooking mode finished.'); }
   });
   document.addEventListener('keydown', (event) => { if (event.key === 'Escape' && cooking) exitCooking(); });
   document.addEventListener('visibilitychange', () => { void requestWakeLock(); });

@@ -7,6 +7,7 @@ export interface Ingredient {
   quantity?: Quantity;
   unit?: string;
   preparation?: string;
+  alternateQuantities?: { quantity: Quantity; unit?: string }[];
   optional?: boolean;
   scalable?: boolean;
 }
@@ -25,7 +26,9 @@ export interface Recipe {
   categories: string[];
   tags: string[];
   servings: number;
-  timing: { prepMinutes: number; cookMinutes: number; restMinutes: number; totalMinutes: number };
+  yieldUnit?: 'serving' | 'batch' | 'cup' | 'cookie';
+  yieldNote?: string;
+  timing: { prepMinutes: number | null; cookMinutes: number | null; restMinutes: number | null; totalMinutes: number | null; note?: string };
   ingredientGroups: { title: string; ingredients: Ingredient[] }[];
   instructionGroups: { title: string; steps: Instruction[] }[];
   equipment: string[];
@@ -36,7 +39,7 @@ export interface Recipe {
   storage: string[];
   status: 'draft' | 'tested' | 'favorite' | 'archived';
   isDemo: boolean;
-  source: { name: string; url?: string; author?: string; type: 'original' | 'adapted' | 'conversation' | 'demonstration' };
+  source: { name: string; url?: string; author?: string; type: 'original' | 'adapted' | 'conversation' | 'demonstration'; references?: { name: string; url: string; author?: string }[] };
   photos: { src: string; alt: string; credit?: string; sourceUrl?: string }[];
   revisions: { date: string; summary: string }[];
 }

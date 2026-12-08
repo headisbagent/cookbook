@@ -1,0 +1,254 @@
+{
+  "schemaVersion": 1,
+  "id": "beer-battered-halibut",
+  "title": "Beer-Battered Halibut",
+  "description": "Beer-Battered Halibut",
+  "cuisines": [],
+  "categories": [
+    "Dinner"
+  ],
+  "tags": [
+    "Fish",
+    "Fried",
+    "Beer batter"
+  ],
+  "servings": 1,
+  "timing": {
+    "prepMinutes": null,
+    "cookMinutes": null,
+    "restMinutes": 10,
+    "totalMinutes": null,
+    "note": "Fish rests about 10 minutes before frying. Fry 3–4 minutes per side; total frying time depends on the number of batches. Other preparation time was not supplied."
+  },
+  "ingredientGroups": [
+    {
+      "title": "Fish",
+      "ingredients": [
+        {
+          "id": "halibut",
+          "name": "halibut",
+          "quantity": {
+            "numerator": 5,
+            "denominator": 4
+          },
+          "unit": "lb",
+          "preparation": "4 fillets for the original batch"
+        },
+        {
+          "id": "fish-salt",
+          "name": "kosher salt",
+          "preparation": "for lightly seasoning the fish and finishing"
+        },
+        {
+          "id": "fish-pepper",
+          "name": "freshly ground black pepper",
+          "preparation": "for lightly seasoning the fish"
+        },
+        {
+          "id": "dredge-flour",
+          "name": "all-purpose flour",
+          "quantity": {
+            "numerator": 1,
+            "denominator": 2
+          },
+          "unit": "cup",
+          "preparation": "for dredging"
+        }
+      ]
+    },
+    {
+      "title": "Batter",
+      "ingredients": [
+        {
+          "id": "batter-flour",
+          "name": "all-purpose flour",
+          "quantity": 1,
+          "unit": "cup"
+        },
+        {
+          "id": "cornstarch",
+          "name": "cornstarch",
+          "quantity": 2,
+          "unit": "tbsp"
+        },
+        {
+          "id": "baking-powder",
+          "name": "baking powder",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "id": "batter-salt",
+          "name": "kosher salt",
+          "quantity": {
+            "numerator": 3,
+            "denominator": 4
+          },
+          "unit": "tsp"
+        },
+        {
+          "id": "batter-pepper",
+          "name": "white or black pepper",
+          "quantity": {
+            "numerator": 1,
+            "denominator": 4
+          },
+          "unit": "tsp"
+        },
+        {
+          "id": "paprika",
+          "name": "paprika or Old Bay",
+          "quantity": {
+            "numerator": 1,
+            "denominator": 2
+          },
+          "unit": "tsp",
+          "optional": true
+        },
+        {
+          "id": "beer",
+          "name": "lager or pilsner",
+          "quantity": 1,
+          "unit": "cup",
+          "preparation": "approximately; ice cold"
+        }
+      ]
+    },
+    {
+      "title": "Frying",
+      "ingredients": [
+        {
+          "id": "oil",
+          "name": "neutral oil",
+          "preparation": "canola, peanut, or sunflower; enough for 1½–2 inches depth"
+        }
+      ]
+    },
+    {
+      "title": "Optional serving accompaniments",
+      "ingredients": [
+        {
+          "id": "lemon",
+          "name": "lemon wedges",
+          "optional": true
+        },
+        {
+          "id": "vinegar",
+          "name": "malt vinegar",
+          "optional": true
+        },
+        {
+          "id": "sauce",
+          "name": "tartar sauce or lemon aioli",
+          "optional": true
+        }
+      ]
+    }
+  ],
+  "instructionGroups": [
+    {
+      "title": "Fish and batter",
+      "steps": [
+        {
+          "id": "fish",
+          "text": "Pat the fillets very dry. Season lightly with salt and pepper and let sit at room temperature for about 10 minutes.",
+          "timer": {
+            "seconds": 600,
+            "label": "Fish seasoning rest"
+          }
+        },
+        {
+          "id": "oil",
+          "text": "Heat the frying oil in a heavy pot or Dutch oven to 360–365°F.",
+          "temperature": {
+            "value": 360,
+            "unit": "F",
+            "target": "pan"
+          }
+        },
+        {
+          "id": "batter",
+          "text": "Put the dredging flour in a shallow dish. Whisk all the batter ingredients except the beer, then whisk in the cold beer just until smooth and thick like heavy cream. Do not overmix."
+        },
+        {
+          "id": "coat",
+          "text": "Lightly dredge each fillet in flour, shake off the excess, and dip into the batter."
+        }
+      ]
+    },
+    {
+      "title": "Fry and serve",
+      "steps": [
+        {
+          "id": "fry",
+          "text": "Fry 1–2 fillets at a time for about 3–4 minutes per side, turning once, until deep golden and crisp. For fully cooked fish, check 145°F in the thickest part using the linked FoodSafety.gov guidance; the lower temperature in the original ChatGPT text is retained below for provenance.",
+          "timer": {
+            "seconds": 180,
+            "label": "Check halibut first side after 3 minutes"
+          },
+          "temperature": {
+            "value": 145,
+            "unit": "F",
+            "target": "food"
+          }
+        },
+        {
+          "id": "drain",
+          "text": "Drain on a rack or paper towels and immediately sprinkle with a pinch of salt. Serve with the optional lemon, malt vinegar, or sauce."
+        }
+      ]
+    }
+  ],
+  "equipment": [
+    "Heavy pot or Dutch oven",
+    "Thermometer",
+    "Shallow dish",
+    "Mixing bowl",
+    "Whisk",
+    "Wire rack or paper towels"
+  ],
+  "notes": [],
+  "techniques": [
+    {
+      "title": "Original temperature note",
+      "text": "The supplied ChatGPT text gives about 130–135°F internally and says carryover heat finishes the fish. That is below the linked FoodSafety.gov 145°F recommendation for finfish; the recipe target uses the latter."
+    },
+    {
+      "title": "Beer amount",
+      "text": "The source lists a 12-ounce cold lager or pilsner, but specifies using about 1 cup in the batter. The ingredient quantity is the amount used, not the full bottle or can."
+    },
+    {
+      "title": "Thick fillets",
+      "text": "For thick fillets, the supplied method suggests oil closer to 350°F to limit exterior browning before the center cooks. Halibut is lean, so check doneness rather than extending frying unnecessarily."
+    },
+    {
+      "title": "Serving suggestions",
+      "text": "Serve with fries, coleslaw, or a simple green salad if desired."
+    }
+  ],
+  "substitutions": [],
+  "makeAhead": [],
+  "storage": [],
+  "status": "draft",
+  "isDemo": false,
+  "source": {
+    "name": "ChatGPT recipe supplied by Alan",
+    "author": "ChatGPT",
+    "type": "conversation",
+    "references": [
+      {
+        "name": "FoodSafety.gov — safe minimum internal temperatures",
+        "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures"
+      }
+    ]
+  },
+  "photos": [],
+  "revisions": [
+    {
+      "date": "2026-12-07",
+      "summary": "Imported the supplied ChatGPT recipe and original beer amount context. Retained its 130–135°F fish guidance in a provenance technique; the cooking target uses the linked FoodSafety.gov 145°F recommendation. No cooking result was inferred."
+    }
+  ],
+  "yieldUnit": "batch",
+  "yieldNote": "3–4 servings; 4 fillets from 1¼ lb halibut"
+}

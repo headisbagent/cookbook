@@ -1,66 +1,59 @@
 ---
 import Layout from '../layouts/Layout.astro';
-import Icon from '../components/Icon.astro';
 import { getRecipes, getCollections, formatDuration, assetUrl } from '../lib/recipes';
-const recipes = getRecipes().filter(recipe => recipe.status !== 'archived');
+import { catalogEntry } from '../lib/catalog';
+import { formatYield } from '../lib/formatting';
+const recipes = getRecipes().filter(recipe => recipe.status !== 'archived').sort((a, b) => a.title.localeCompare(b.title));
 const collections = getCollections();
 const facets = (key: 'cuisines' | 'categories' | 'tags' | 'equipment') => [...new Set(recipes.flatMap(recipe => recipe[key]))].sort();
-const featured = recipes.find(recipe => recipe.id === 'demo-lemon-pasta') || recipes[0];
 const demoCount = recipes.filter(recipe => recipe.isDemo).length;
 const personalCount = recipes.length - demoCount;
+const defaultType = personalCount > 0 ? 'personal' : '';
+const initialCount = defaultType ? personalCount : recipes.length;
+const catalog = { recipes: recipes.map(catalogEntry), collections: collections.map(({ id, title, recipeIds }) => ({ id, title, recipeIds })) };
 ---
-<Layout title="Cookbook">
-  <main id="main-content">
-    <section class="hero page-width" aria-labelledby="hero-title">
-      <div class="hero-copy">
-        <div class="eyebrow"><span class="tiny-rule"></span> A PERSONAL RECIPE COLLECTION</div>
-        <h1 id="hero-title">Good food.<br /><em>Worth keeping.</em></h1>
-        <p>A home for recipes to come back to.<br class="desktop-break" /> Find a little inspiration, pull up a chair,<br class="desktop-break" /> and make something good.</p>
-        <a href="#recipes" class="button button-dark"><Icon name="book" size={18} /> Open the cookbook</a>
-        <div class="hero-footnote"><span class="seed-icon">✳</span> Made for the counter, not just the screen.</div>
+<Layout title="Recipes">
+  <main id="main-content" class="catalog page-width">
+    <section id="recipes" aria-labelledby="library-title">
+      <div class="catalog-heading">
+        <h1 id="library-title">Recipes</h1>
+        <p class="catalog-summary">{recipes.length - demoCount} personal{demoCount > 0 && ` · ${demoCount} demonstration${demoCount === 1 ? '' : 's'}`}</p>
       </div>
-      {featured ? <a href={assetUrl(`recipes/${featured.id}/`)} class="hero-image-link" aria-label={`View ${featured.isDemo ? 'demonstration ' : ''}recipe: ${featured.title}`}>
-        {featured.photos[0] ? <img class="hero-image" src={assetUrl(featured.photos[0].src)} alt={featured.photos[0].alt} width="900" height="750" fetchpriority="high" /> : <div class="hero-empty"><Icon name="pot" size={70}/></div>}
-        <span class="hero-image-tag"><Icon name="sun" size={16} /> A LITTLE EVERYDAY INSPIRATION</span>
-        <span class="hero-caption"><span><span class="eyebrow">{featured.isDemo ? 'FROM THE DEMO KITCHEN' : 'FROM THE RECIPE BOX'}</span><strong>{featured.title}</strong></span><span class="hero-time"><Icon name="clock" size={17} /> {featured.timing.totalMinutes} min</span></span>
-      </a> : <div class="hero-empty"><Icon name="book" size={70} /><p>Your next favorite belongs here.</p></div>}
-    </section>
-
-    <div class="page-width"><aside class="demo-notice"><span class="notice-symbol"><Icon name="leaf" size={20} /></span><p><strong>{personalCount ? 'A little inspiration, thoughtfully kept.' : 'A fresh start for your recipe collection.'}</strong> {demoCount > 0 ? `${demoCount} clearly marked demonstration recipes are kept separate from your personal collection.` : 'Your recipes, your kitchen. A collection to come back to.'}</p><span class="demo-count">{personalCount} personal {personalCount === 1 ? 'recipe' : 'recipes'}</span></aside></div>
-
-    <section class="recipe-library page-width" id="recipes" aria-labelledby="library-title">
-      <div class="section-heading"><div><div class="eyebrow">SOMETHING GOOD STARTS HERE</div><h2 id="library-title">The recipe box<span class="heading-dot">.</span></h2></div><p>For everyday meals &amp; everything in between.</p></div>
-      <form id="recipe-filters" class="library-controls" role="search" aria-label="Search and filter recipes">
-        <div class="search-field"><Icon name="search" size={21} /><label for="search" class="sr-only">Search recipes, ingredients, cuisines, or tags</label><input id="search" name="q" type="search" placeholder="Find a recipe, ingredient, or a little inspiration…" autocomplete="off" /><kbd aria-hidden="true">/</kbd></div>
-        <div class="sort-field"><label for="sort">Sort by</label><select id="sort" name="sort"><option value="title">Recipe name</option><option value="time">Cooking time</option><option value="newest">Recently updated</option></select><Icon name="chevron" size={15} /></div>
-      </form>
-      <div class="library-layout">
-        <aside class="filter-sidebar" aria-labelledby="filter-title">
-          <div class="filter-heading"><h3 id="filter-title"><Icon name="filter" size={19} /> Narrow it down</h3><button type="button" id="clear-filters">Reset</button></div>
-          <div class="filter-fields">
-            {(['cuisines', 'categories', 'tags', 'equipment'] as const).map((key) => <div class="filter-group"><label for={`filter-${key}`}>{({ cuisines:'Cuisine', categories:'Category', tags:'Tag', equipment:'Equipment' })[key]}</label><div class="select-wrap"><select form="recipe-filters" id={`filter-${key}`} name={key}><option value="">All {key === 'equipment' ? 'equipment' : key}</option>{facets(key).map(value => <option value={value}>{value}</option>)}</select><Icon name="chevron" size={16} /></div></div>)}
-            <div class="filter-group"><label for="filter-type">Collection type</label><div class="select-wrap"><select form="recipe-filters" id="filter-type" name="type"><option value="">All recipes</option><option value="personal">Personal recipes</option><option value="demo">Demonstrations</option></select><Icon name="chevron" size={16} /></div></div>
-          </div>
-          <div class="sidebar-note"><Icon name="pot" size={27} /><p>A recipe is a starting point.<br />The kitchen is yours.</p></div>
-        </aside>
-        <div class="recipe-results">
-          <div class="results-topline"><p id="result-count" role="status" aria-live="polite">{recipes.length} recipes to explore</p><span><Icon name="grid" size={16} /> RECIPE VIEW</span></div>
-          <div class="recipe-grid" id="recipe-grid">
-            {recipes.map(recipe => <article class="recipe-card" data-recipe-id={recipe.id}>
-              <a href={assetUrl(`recipes/${recipe.id}/`)} class="card-link">
-                <div class="card-image-wrap">{recipe.photos[0] ? <img src={assetUrl(recipe.photos[0].src)} alt={recipe.photos[0].alt} width="640" height="440" loading="lazy" /> : <div class="card-photo-placeholder"><Icon name="pot" size={54}/></div>}<span class:list={['recipe-status', { 'is-personal':!recipe.isDemo }]}>{recipe.isDemo ? 'DEMO RECIPE' : recipe.status.toUpperCase()}</span></div>
-                <div class="card-copy"><div class="card-cuisine">{recipe.cuisines.join(' · ')}</div><h3>{recipe.title}</h3><p>{recipe.description}</p><div class="card-meta"><span><Icon name="clock" size={16}/>{formatDuration(recipe.timing.totalMinutes)}</span><span><Icon name="people" size={16}/>{recipe.servings} servings</span><span class="card-category">{recipe.categories[0]}</span></div></div>
-              </a>
-            </article>)}
-          </div>
-          <div id="empty-results" class="empty-results" hidden><Icon name="search" size={38}/><h3>No recipes here just yet.</h3><p id="empty-message">Try another ingredient or clear a filter to explore more recipes.</p><button type="button" id="empty-reset" class="button button-dark">Clear search &amp; filters</button></div>
-          <noscript><p class="noscript-note">All recipes are shown. Enable JavaScript to search, filter, and adjust servings.</p></noscript>
+      <form id="recipe-filters" role="search" aria-label="Search and filter recipes">
+        <div class="search-toolbar">
+          <div class="search-field"><label for="search" class="sr-only">Search recipes or ingredients</label><input id="search" name="q" type="search" placeholder="Search recipes or ingredients" autocomplete="off" /><kbd aria-hidden="true">/</kbd></div>
+          <div class="sort-field"><label for="sort">Sort</label><select id="sort" name="sort"><option value="title">Name</option><option value="time">Total time</option><option value="newest">Last updated</option></select></div>
         </div>
-      </div>
+        <details id="filter-panel" class="filter-panel" open>
+          <summary>Filters<span id="active-filter-count"></span></summary>
+        <div class="filter-fields">
+          {(['cuisines', 'categories', 'tags', 'equipment'] as const).map(key => <div class="filter-group"><label for={`filter-${key}`}>{({ cuisines: 'Cuisine', categories: 'Category', tags: 'Tag', equipment: 'Equipment' })[key]}</label><select id={`filter-${key}`} name={key}><option value="">All</option>{facets(key).map(value => <option value={value}>{value}</option>)}</select></div>)}
+          <div class="filter-group"><label for="filter-type">Type</label><select id="filter-type" name="type"><option value="">All</option><option value="personal" selected={defaultType === 'personal'}>Personal</option><option value="demo">Demonstration</option></select></div>
+          <div class="filter-group" id="collections"><label for="filter-collection">Collection</label><select id="filter-collection" name="collection"><option value="">All</option>{collections.map(collection => <option value={collection.id}>{collection.title}{collection.isDemo ? ' (demo)' : ''}</option>)}</select></div>
+          <button type="button" id="clear-filters">Reset</button>
+        </div>
+        </details>
+      </form>
+      <p id="result-count" class="result-count" role="status" aria-live="polite">{initialCount} {initialCount === 1 ? 'recipe' : 'recipes'}</p>
+      <table class="catalog-table">
+        <caption class="sr-only">Recipe catalog</caption>
+        <thead><tr><th scope="col">Recipe</th><th scope="col">Cuisine</th><th scope="col">Category</th><th scope="col">Tags</th><th scope="col" class="numeric">Time</th><th scope="col" class="numeric">Yield</th><th scope="col">Status</th></tr></thead>
+        <tbody id="recipe-grid">
+          {recipes.map(recipe => <tr class="recipe-row" data-recipe-id={recipe.id} hidden={defaultType === 'personal' && recipe.isDemo}>
+            <th scope="row" class="recipe-title-cell"><a href={assetUrl(`recipes/${recipe.id}/`)}>{recipe.title}</a>{recipe.isDemo && <span class="mobile-demo">Demo</span>}</th>
+            <td class="cuisine-cell">{recipe.cuisines.join(', ') || '—'}</td>
+            <td class="category-cell">{recipe.categories.join(', ') || '—'}</td>
+            <td class="tags-cell" title={recipe.tags.join(', ')}>{recipe.tags.join(', ') || '—'}</td>
+            <td class="time-cell numeric">{formatDuration(recipe.timing.totalMinutes)}</td>
+            <td class="servings-cell numeric">{recipe.yieldUnit && recipe.yieldUnit !== 'serving' ? formatYield(recipe.servings, recipe.yieldUnit) : recipe.servings}</td>
+            <td class="status-cell">{recipe.isDemo ? 'Demo · Draft' : recipe.status.charAt(0).toUpperCase() + recipe.status.slice(1)}</td>
+          </tr>)}
+        </tbody>
+      </table>
+      <div id="empty-results" class="empty-results" hidden><p id="empty-message">No matching recipes.</p><button type="button" id="empty-reset">Clear filters</button></div>
+      <noscript><p class="noscript-note">Search and filters require JavaScript.</p></noscript>
     </section>
-    <section class="collections-section page-width" id="collections" aria-labelledby="collections-title"><div class="collection-intro"><span class="eyebrow">A LITTLE CURATION</span><h2 id="collections-title">Better together.</h2><p>A few recipes, gathered around an idea.</p></div><div class="collection-list">{collections.map(collection => <button type="button" class="collection-card" data-collection-id={collection.id}><span class="collection-icon"><Icon name="book" size={27} /></span><span><small>{collection.isDemo ? 'DEMONSTRATION COLLECTION' : 'RECIPE COLLECTION'}</small><strong>{collection.title}</strong><span>{collection.description}</span><b>{collection.recipeIds.length} recipes</b></span></button>)}{collections.length === 0 && <p>Your collections will appear here.</p>}</div></section>
-    <section class="about-section page-width" id="about"><Icon name="leaf" size={31}/><h2>A small place for good food.</h2><p>This cookbook is a personal project by Alan Jenn: a place to gather recipes and make them easier to use in the kitchen. {demoCount > 0 && 'Demonstration recipes and their illustrative photos are labeled and kept separate from the personal collection.'}</p><span>Thoughtfully kept. Happily cooked.</span></section>
   </main>
-  <script id="library-data" type="application/json" set:html={JSON.stringify({ recipes, collections }).replace(/</g, '\\u003c')} />
+  <script id="library-data" type="application/json" set:html={JSON.stringify(catalog).replace(/</g, '\\u003c')} />
   <script>import '../scripts/library';</script>
 </Layout>

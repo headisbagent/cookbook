@@ -1,0 +1,201 @@
+{
+  "schemaVersion": 1,
+  "id": "vietnamese-caramelized-shrimp",
+  "title": "Vietnamese Caramelized Shrimp (Tôm Rim Mặn Ngọt)",
+  "description": "Vietnamese Caramelized Shrimp (Tôm Rim Mặn Ngọt)",
+  "cuisines": [
+    "Vietnamese"
+  ],
+  "categories": [
+    "Side dish"
+  ],
+  "tags": [
+    "Shrimp",
+    "Caramelized"
+  ],
+  "servings": 1,
+  "timing": {
+    "prepMinutes": 15,
+    "cookMinutes": 15,
+    "restMinutes": 0,
+    "totalMinutes": 30
+  },
+  "ingredientGroups": [
+    {
+      "title": "Shrimp and sauce",
+      "ingredients": [
+        {
+          "id": "shrimp",
+          "name": "large raw shrimp",
+          "quantity": {
+            "numerator": 3,
+            "denominator": 2
+          },
+          "unit": "lb"
+        },
+        {
+          "id": "garlic",
+          "name": "garlic",
+          "quantity": 4,
+          "unit": "cloves",
+          "preparation": "minced; divided"
+        },
+        {
+          "id": "shallots",
+          "name": "shallots",
+          "quantity": 2,
+          "preparation": "finely diced"
+        },
+        {
+          "id": "scallions",
+          "name": "scallions",
+          "quantity": 3,
+          "preparation": "sliced"
+        },
+        {
+          "id": "oil",
+          "name": "neutral oil",
+          "quantity": 2,
+          "unit": "tbsp"
+        },
+        {
+          "id": "sugar",
+          "name": "sugar",
+          "quantity": 3,
+          "unit": "tbsp",
+          "preparation": "divided"
+        },
+        {
+          "id": "fish-sauce",
+          "name": "fish sauce",
+          "quantity": {
+            "numerator": 5,
+            "denominator": 2
+          },
+          "unit": "tbsp",
+          "preparation": "divided"
+        },
+        {
+          "id": "coconut-water",
+          "name": "coconut water",
+          "quantity": {
+            "numerator": 1,
+            "denominator": 4
+          },
+          "unit": "cup",
+          "preparation": "unsweetened; or plain water"
+        },
+        {
+          "id": "black-pepper",
+          "name": "freshly ground black pepper",
+          "quantity": {
+            "numerator": 1,
+            "denominator": 2
+          },
+          "unit": "tsp",
+          "preparation": "plus a little more to finish"
+        },
+        {
+          "id": "msg",
+          "name": "MSG",
+          "quantity": {
+            "numerator": 1,
+            "denominator": 2
+          },
+          "unit": "tsp",
+          "optional": true
+        }
+      ]
+    }
+  ],
+  "instructionGroups": [
+    {
+      "title": "Marinate and caramelize",
+      "steps": [
+        {
+          "id": "marinate",
+          "text": "For the original batch, toss the shrimp with 1 tablespoon of the fish sauce, 1 teaspoon of the sugar, half the garlic, and the black pepper. Marinate for 15 minutes.",
+          "timer": {
+            "seconds": 900,
+            "label": "Shrimp marinade"
+          }
+        },
+        {
+          "id": "caramel",
+          "text": "Heat the oil and remaining sugar in a wide skillet over medium-low heat. Let the sugar melt and turn deep amber; do not burn it."
+        },
+        {
+          "id": "aromatics",
+          "text": "Add the shallots and remaining garlic. Stir for 30–60 seconds, until fragrant.",
+          "timer": {
+            "seconds": 30,
+            "label": "Check shrimp aromatics"
+          }
+        },
+        {
+          "id": "shrimp",
+          "text": "Increase the heat to medium-high. Add the marinated shrimp and toss for 1–2 minutes, until they begin changing color.",
+          "timer": {
+            "seconds": 60,
+            "label": "Check shrimp after 1 minute"
+          }
+        },
+        {
+          "id": "reduce",
+          "text": "Add the remaining fish sauce, coconut water, and optional MSG. Simmer uncovered, turning occasionally, until the sauce forms a thick glossy glaze. If the shrimp finish cooking before the sauce reduces, remove them temporarily, then return them to coat."
+        },
+        {
+          "id": "finish",
+          "text": "Toss with the sliced scallions and a little additional freshly ground black pepper."
+        }
+      ]
+    }
+  ],
+  "equipment": [
+    "Wide skillet",
+    "Mixing bowl"
+  ],
+  "notes": [],
+  "techniques": [
+    {
+      "title": "Shells",
+      "text": "Small shell-on shrimp are a traditional option. Large peeled, tail-on shrimp are a convenient serving option."
+    },
+    {
+      "title": "Coconut water",
+      "text": "Use unsweetened coconut water, not coconut milk. Plain water is the supplied alternative."
+    },
+    {
+      "title": "Caramel color",
+      "text": "Aim for deep amber rather than pale gold for a slightly bittersweet caramel."
+    },
+    {
+      "title": "Optional pork-belly variation",
+      "text": "Finely diced pork belly is a suggested variation, tôm rim thịt ba chỉ. No amount or separate cooking procedure was supplied."
+    }
+  ],
+  "substitutions": [
+    {
+      "ingredient": "Coconut water",
+      "substitute": "Plain water."
+    }
+  ],
+  "makeAhead": [],
+  "storage": [],
+  "status": "draft",
+  "isDemo": false,
+  "source": {
+    "name": "ChatGPT recipe supplied by Alan",
+    "author": "ChatGPT",
+    "type": "conversation"
+  },
+  "photos": [],
+  "revisions": [
+    {
+      "date": "2026-12-07",
+      "summary": "Imported the supplied ChatGPT recipe as a draft, retaining its quantities, method, and optional suggestions. No cooking date was inferred."
+    }
+  ],
+  "yieldUnit": "batch",
+  "yieldNote": "6–8 side-dish servings"
+}

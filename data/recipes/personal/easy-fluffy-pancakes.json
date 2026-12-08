@@ -1,0 +1,207 @@
+{
+  "schemaVersion": 1,
+  "id": "easy-fluffy-pancakes",
+  "title": "Easy Fluffy Pancakes",
+  "description": "Easy Fluffy Pancakes",
+  "cuisines": [],
+  "categories": [
+    "Breakfast"
+  ],
+  "tags": [
+    "Pancakes"
+  ],
+  "servings": 1,
+  "timing": {
+    "prepMinutes": 5,
+    "cookMinutes": 15,
+    "restMinutes": 5,
+    "totalMinutes": null,
+    "note": "Source headings give 5 minutes prep and 15 minutes cook. The method also has a 5-minute batter rest; whether that rest was included in the headings was not stated."
+  },
+  "ingredientGroups": [
+    {
+      "title": "Batter",
+      "ingredients": [
+        {
+          "id": "flour",
+          "name": "all-purpose flour",
+          "quantity": {
+            "numerator": 3,
+            "denominator": 2
+          },
+          "unit": "cups",
+          "alternateQuantities": [
+            {
+              "quantity": 190,
+              "unit": "g"
+            }
+          ]
+        },
+        {
+          "id": "sugar",
+          "name": "sugar",
+          "quantity": 2,
+          "unit": "tbsp"
+        },
+        {
+          "id": "baking-powder",
+          "name": "baking powder",
+          "quantity": 2,
+          "unit": "tsp"
+        },
+        {
+          "id": "salt",
+          "name": "salt",
+          "quantity": {
+            "numerator": 1,
+            "denominator": 4
+          },
+          "unit": "tsp"
+        },
+        {
+          "id": "egg",
+          "name": "large egg",
+          "quantity": 1
+        },
+        {
+          "id": "milk",
+          "name": "milk",
+          "quantity": {
+            "numerator": 5,
+            "denominator": 4
+          },
+          "unit": "cups",
+          "alternateQuantities": [
+            {
+              "quantity": 300,
+              "unit": "ml"
+            }
+          ]
+        },
+        {
+          "id": "butter",
+          "name": "unsalted butter",
+          "quantity": 3,
+          "unit": "tbsp",
+          "preparation": "melted",
+          "alternateQuantities": [
+            {
+              "quantity": 42,
+              "unit": "g"
+            }
+          ]
+        },
+        {
+          "id": "vanilla",
+          "name": "vanilla extract",
+          "quantity": 1,
+          "unit": "tsp",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "title": "For cooking",
+      "ingredients": [
+        {
+          "id": "pan-butter",
+          "name": "butter",
+          "preparation": "for lightly buttering the skillet and between batches"
+        }
+      ]
+    }
+  ],
+  "instructionGroups": [
+    {
+      "title": "Mix and rest",
+      "steps": [
+        {
+          "id": "dry",
+          "text": "Whisk the flour, sugar, baking powder, and salt in a large bowl."
+        },
+        {
+          "id": "wet",
+          "text": "Whisk the egg, milk, melted butter, and optional vanilla in a separate bowl."
+        },
+        {
+          "id": "combine",
+          "text": "Pour the wet ingredients into the dry ingredients. Stir gently until just combined. Small lumps are fine; do not overmix."
+        },
+        {
+          "id": "rest",
+          "text": "Let the batter rest for 5 minutes.",
+          "timer": {
+            "seconds": 300,
+            "label": "Pancake batter rest"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Cook",
+      "steps": [
+        {
+          "id": "heat",
+          "text": "Heat a lightly buttered nonstick skillet over medium heat."
+        },
+        {
+          "id": "first-side",
+          "text": "Pour approximately ¼ cup batter per pancake. Cook for about 2 minutes, until bubbles appear on the surface and the edges begin setting.",
+          "timer": {
+            "seconds": 120,
+            "label": "Check pancake first side"
+          }
+        },
+        {
+          "id": "flip",
+          "text": "Flip and cook for another 1–2 minutes, until golden. Keep the heat at medium or medium-low; reduce it if the outside browns before the center cooks.",
+          "timer": {
+            "seconds": 60,
+            "label": "Check pancake second side"
+          }
+        }
+      ]
+    }
+  ],
+  "equipment": [
+    "Mixing bowls",
+    "Whisk",
+    "Nonstick skillet",
+    "Spatula"
+  ],
+  "notes": [],
+  "techniques": [
+    {
+      "title": "Batter consistency",
+      "text": "The batter should be thick but pourable and spread slowly, rather than flattening immediately. For thinner pancakes, add milk 1 tablespoon at a time."
+    },
+    {
+      "title": "Tender texture and edges",
+      "text": "Leave small lumps, avoid overmixing, and do not press down after flipping. Add a little butter between batches for crisp buttery edges."
+    }
+  ],
+  "substitutions": [
+    {
+      "ingredient": "Milk",
+      "substitute": "For extra fluffiness, substitute buttermilk and add ¼ teaspoon baking soda for the original 1½-cup-flour batch."
+    }
+  ],
+  "makeAhead": [],
+  "storage": [],
+  "status": "draft",
+  "isDemo": false,
+  "source": {
+    "name": "ChatGPT recipe supplied by Alan",
+    "author": "ChatGPT",
+    "type": "conversation"
+  },
+  "photos": [],
+  "revisions": [
+    {
+      "date": "2026-12-07",
+      "summary": "Imported the complete ingredient list supplied in the user clarification, replacing the unusable serving-option text. Preserved the stated yield, quantities, method, and tips without guessing whether the batter rest overlaps the stated prep/cook times."
+    }
+  ],
+  "yieldUnit": "batch",
+  "yieldNote": "8–10 medium pancakes"
+}

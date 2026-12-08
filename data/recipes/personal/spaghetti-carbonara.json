@@ -1,0 +1,221 @@
+{
+  "schemaVersion": 1,
+  "id": "spaghetti-carbonara",
+  "title": "Spaghetti Carbonara",
+  "description": "Spaghetti Carbonara",
+  "cuisines": [
+    "Italian"
+  ],
+  "categories": [
+    "Dinner"
+  ],
+  "tags": [
+    "Pasta",
+    "Eggs",
+    "Pork"
+  ],
+  "servings": 4,
+  "timing": {
+    "prepMinutes": 5,
+    "cookMinutes": 25,
+    "restMinutes": 0,
+    "totalMinutes": 30
+  },
+  "ingredientGroups": [
+    {
+      "title": "Pasta and sauce",
+      "ingredients": [
+        {
+          "id": "salt",
+          "name": "kosher salt"
+        },
+        {
+          "id": "spaghetti",
+          "name": "dried spaghetti",
+          "quantity": 1,
+          "unit": "lb",
+          "alternateQuantities": [
+            {
+              "quantity": 450,
+              "unit": "g"
+            }
+          ]
+        },
+        {
+          "id": "guanciale",
+          "name": "guanciale",
+          "quantity": {
+            "numerator": 1,
+            "denominator": 2
+          },
+          "unit": "cup",
+          "preparation": "diced; or pancetta or bacon",
+          "alternateQuantities": [
+            {
+              "quantity": 3,
+              "unit": "oz"
+            },
+            {
+              "quantity": 85,
+              "unit": "g"
+            }
+          ]
+        },
+        {
+          "id": "olive-oil",
+          "name": "extra-virgin olive oil",
+          "quantity": 3,
+          "unit": "tbsp",
+          "preparation": "divided: two-thirds for the pork, one-third for tossing the pasta",
+          "alternateQuantities": [
+            {
+              "quantity": 45,
+              "unit": "ml"
+            }
+          ]
+        },
+        {
+          "id": "whole-eggs",
+          "name": "whole large eggs",
+          "quantity": 2
+        },
+        {
+          "id": "egg-yolks",
+          "name": "egg yolks",
+          "quantity": 6
+        },
+        {
+          "id": "pecorino",
+          "name": "Pecorino Romano",
+          "quantity": {
+            "numerator": 1,
+            "denominator": 4
+          },
+          "unit": "cup",
+          "preparation": "grated; plus more for serving",
+          "alternateQuantities": [
+            {
+              "quantity": 1,
+              "unit": "oz"
+            },
+            {
+              "quantity": 25,
+              "unit": "g"
+            }
+          ]
+        },
+        {
+          "id": "parmesan",
+          "name": "Parmigiano-Reggiano",
+          "quantity": {
+            "numerator": 1,
+            "denominator": 4
+          },
+          "unit": "cup",
+          "preparation": "grated; plus more for serving",
+          "alternateQuantities": [
+            {
+              "quantity": 1,
+              "unit": "oz"
+            },
+            {
+              "quantity": 25,
+              "unit": "g"
+            }
+          ]
+        },
+        {
+          "id": "black-pepper",
+          "name": "freshly ground black pepper",
+          "quantity": 1,
+          "unit": "tsp",
+          "preparation": "medium-coarse; plus more for serving"
+        }
+      ]
+    },
+    {
+      "title": "Reserved from cooking",
+      "ingredients": [
+        {
+          "id": "pasta-water",
+          "name": "pasta-cooking water",
+          "quantity": {
+            "numerator": 1,
+            "denominator": 2
+          },
+          "unit": "cup",
+          "preparation": "reserve the pot of boiling water for the double boiler",
+          "alternateQuantities": [
+            {
+              "quantity": 120,
+              "unit": "ml"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "instructionGroups": [
+    {
+      "title": "Cook and combine",
+      "steps": [
+        {
+          "id": "cook-pasta",
+          "text": "Bring a pot of salted water to a boil. Add the spaghetti and cook, stirring, until al dente."
+        },
+        {
+          "id": "crisp-pork",
+          "text": "Meanwhile, combine the guanciale, pancetta, or bacon with two-thirds of the olive oil in a large skillet. Cook over medium heat, stirring frequently, until the fat has rendered and the pork is crisp, about 7 minutes.",
+          "timer": {
+            "seconds": 420,
+            "label": "Check crisped pork"
+          }
+        },
+        {
+          "id": "mix-eggs",
+          "text": "In a large metal heatproof mixing bowl, whisk the whole eggs and yolks with the Pecorino Romano, Parmigiano-Reggiano, and black pepper."
+        },
+        {
+          "id": "combine",
+          "text": "With tongs or a strainer, transfer the cooked pasta to the skillet with the crisp pork and its fat. Keep the pot of boiling pasta water. Add the remaining olive oil, stir, and let cool slightly. Scrape the pasta, pork, and all the fat into the egg mixture. Measure the reserved pasta-cooking water listed in the ingredient group and stir it in."
+        },
+        {
+          "id": "double-boiler",
+          "text": "Set the mixing bowl over the pot of boiling pasta water without letting its bottom touch the water. Stir quickly with tongs until the sauce is creamy and silky and leaves trails as you stir. Remove from the heat, add salt if needed, and divide into bowls. Serve immediately with additional grated cheese and freshly ground pepper."
+        }
+      ]
+    }
+  ],
+  "equipment": [
+    "Pot",
+    "Large skillet",
+    "Large metal heatproof mixing bowl",
+    "Tongs",
+    "Strainer"
+  ],
+  "notes": [],
+  "techniques": [],
+  "substitutions": [
+    {
+      "ingredient": "Guanciale",
+      "substitute": "Pancetta or bacon."
+    }
+  ],
+  "makeAhead": [],
+  "storage": [],
+  "status": "draft",
+  "isDemo": false,
+  "source": {
+    "name": "Serious Eats — Spaghetti With Carbonara Sauce",
+    "url": "https://www.seriouseats.com/pasta-carbonara-sauce-recipe",
+    "author": "Daniel Gritzer",
+    "type": "adapted"
+  },
+  "photos": [],
+  "revisions": [
+    {
+      "date": "2026-12-07",
+      "summary": "Imported the supplied ingredients and double-boiler method. The source supplies the 4-serving yield and 5-minute prep / 25-minute cook timing. Preserved supplied customary/metric pairs, split whole eggs from yolks, and listed the pasta water already specified in the directions."
+    }
+  ]
+}

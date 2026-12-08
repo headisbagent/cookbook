@@ -1,0 +1,247 @@
+{
+  "schemaVersion": 1,
+  "id": "pla-rad-prik",
+  "title": "Pla Rad Prik",
+  "description": "Pla Rad Prik",
+  "cuisines": [
+    "Thai"
+  ],
+  "categories": [
+    "Dinner"
+  ],
+  "tags": [
+    "Fish",
+    "Fried",
+    "Three-flavor sauce"
+  ],
+  "servings": 1,
+  "timing": {
+    "prepMinutes": 20,
+    "cookMinutes": 20,
+    "restMinutes": 0,
+    "totalMinutes": 40
+  },
+  "ingredientGroups": [
+    {
+      "title": "Fish",
+      "ingredients": [
+        {
+          "id": "fish",
+          "name": "whole red snapper or sea bass",
+          "quantity": 1,
+          "preparation": "cleaned and scaled; 2–2½ lb per fish"
+        },
+        {
+          "id": "fish-salt",
+          "name": "salt",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "id": "fish-coating",
+          "name": "rice flour or cornstarch",
+          "quantity": {
+            "numerator": 1,
+            "denominator": 4
+          },
+          "unit": "cup"
+        },
+        {
+          "id": "frying-oil",
+          "name": "neutral oil",
+          "preparation": "enough for about 1 inch of oil in the frying pan"
+        },
+        {
+          "id": "cilantro",
+          "name": "cilantro",
+          "preparation": "for garnish"
+        },
+        {
+          "id": "garnish-chilies",
+          "name": "red chilies",
+          "preparation": "sliced; for garnish"
+        }
+      ]
+    },
+    {
+      "title": "Three-flavor sauce",
+      "ingredients": [
+        {
+          "id": "garlic",
+          "name": "garlic",
+          "quantity": 8,
+          "unit": "cloves"
+        },
+        {
+          "id": "shallots",
+          "name": "shallots",
+          "quantity": 2
+        },
+        {
+          "id": "long-chilies",
+          "name": "long red chilies or Fresno chilies",
+          "quantity": 2
+        },
+        {
+          "id": "bird-eye-chilies",
+          "name": "Thai bird's-eye chilies",
+          "quantity": {
+            "min": 2,
+            "max": 4
+          }
+        },
+        {
+          "id": "tamarind",
+          "name": "Thai-style ready-to-use tamarind concentrate",
+          "quantity": 3,
+          "unit": "tbsp"
+        },
+        {
+          "id": "sugar",
+          "name": "palm sugar or light brown sugar",
+          "quantity": 3,
+          "unit": "tbsp"
+        },
+        {
+          "id": "fish-sauce",
+          "name": "fish sauce",
+          "quantity": {
+            "numerator": 5,
+            "denominator": 2
+          },
+          "unit": "tbsp"
+        },
+        {
+          "id": "water",
+          "name": "water",
+          "quantity": {
+            "numerator": 1,
+            "denominator": 4
+          },
+          "unit": "cup"
+        },
+        {
+          "id": "sauce-oil",
+          "name": "neutral oil",
+          "quantity": 1,
+          "unit": "tbsp"
+        },
+        {
+          "id": "lime",
+          "name": "lime juice",
+          "quantity": 1,
+          "unit": "tbsp",
+          "optional": true
+        }
+      ]
+    }
+  ],
+  "instructionGroups": [
+    {
+      "title": "Prepare and sauce",
+      "steps": [
+        {
+          "id": "dry-fish",
+          "text": "Pat the fish thoroughly dry, including the cavity. Make three diagonal cuts on each side, season with the salt, and lightly dust with the rice flour or cornstarch."
+        },
+        {
+          "id": "mince",
+          "text": "Roughly pound or mince the garlic, shallots, and chilies together, retaining some texture rather than making a smooth paste."
+        },
+        {
+          "id": "fry-aromatics",
+          "text": "Heat the sauce oil in a small saucepan over medium heat. Fry the garlic, shallots, and chilies for 2–3 minutes, until fragrant.",
+          "timer": {
+            "seconds": 120,
+            "label": "Check sauce aromatics"
+          }
+        },
+        {
+          "id": "simmer-sauce",
+          "text": "Add the tamarind, sugar, fish sauce, and water. Simmer for 4–6 minutes, until slightly syrupy. Taste and adjust sweetness, acidity, and saltiness. Add the optional lime juice if needed.",
+          "timer": {
+            "seconds": 240,
+            "label": "Check sauce after 4 minutes"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Fry and finish",
+      "steps": [
+        {
+          "id": "heat-oil",
+          "text": "Heat about 1 inch of neutral oil in a large wok or deep skillet to 350°F.",
+          "temperature": {
+            "value": 350,
+            "unit": "F",
+            "target": "pan"
+          }
+        },
+        {
+          "id": "fry-fish",
+          "text": "Carefully lower the fish into the oil. Fry for approximately 7–10 minutes per side, depending on thickness, until golden and crisp and the thickest part reaches 145°F.",
+          "timer": {
+            "seconds": 420,
+            "label": "Check first side after 7 minutes"
+          },
+          "temperature": {
+            "value": 145,
+            "unit": "F",
+            "target": "food"
+          }
+        },
+        {
+          "id": "finish",
+          "text": "Drain on a wire rack, then transfer to a serving platter. Spoon the warm sauce over the fish immediately before serving. Garnish with cilantro and sliced chilies."
+        }
+      ]
+    }
+  ],
+  "equipment": [
+    "Wok or deep skillet",
+    "Small saucepan",
+    "Wire rack",
+    "Thermometer",
+    "Mortar and pestle or knife"
+  ],
+  "notes": [],
+  "techniques": [
+    {
+      "title": "Tamarind strength",
+      "text": "Ready-to-use Thai tamarind concentrate is the stated base. With a particularly dark, strong paste, start with 1 tablespoon for the original batch and increase to taste. The finished sauce should taste assertive before it is spooned over the fish."
+    }
+  ],
+  "substitutions": [
+    {
+      "ingredient": "Whole snapper or sea bass",
+      "substitute": "Skin-on snapper fillets for easier frying and serving."
+    },
+    {
+      "ingredient": "Palm sugar",
+      "substitute": "Light brown sugar."
+    },
+    {
+      "ingredient": "Rice flour",
+      "substitute": "Cornstarch."
+    }
+  ],
+  "makeAhead": [],
+  "storage": [],
+  "status": "draft",
+  "isDemo": false,
+  "source": {
+    "name": "ChatGPT recipe supplied by Alan",
+    "author": "ChatGPT",
+    "type": "conversation"
+  },
+  "photos": [],
+  "revisions": [
+    {
+      "date": "2026-12-07",
+      "summary": "Imported the supplied ChatGPT recipe as a draft, retaining its quantities, method, and optional suggestions. No cooking date was inferred."
+    }
+  ],
+  "yieldUnit": "batch",
+  "yieldNote": "1 whole fish, 2–2½ lb; serving count not supplied"
+}

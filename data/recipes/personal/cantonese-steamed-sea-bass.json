@@ -1,0 +1,154 @@
+{
+  "schemaVersion": 1,
+  "id": "cantonese-steamed-sea-bass",
+  "title": "Cantonese Sea Bass",
+  "description": "Cantonese Sea Bass",
+  "cuisines": [
+    "Chinese",
+    "Cantonese"
+  ],
+  "categories": [
+    "Dinner"
+  ],
+  "tags": [
+    "Fish",
+    "Steamed"
+  ],
+  "servings": 1,
+  "timing": {
+    "prepMinutes": null,
+    "cookMinutes": null,
+    "restMinutes": null,
+    "totalMinutes": null,
+    "note": "Steam after strong steam develops: 1 lb fish 8–10 minutes; 1½ lb 10–12 minutes; 2 lb 12–15 minutes. Actual fish weight and preparation time were not supplied."
+  },
+  "ingredientGroups": [
+    {
+      "title": "Fish and aromatics",
+      "ingredients": [
+        {
+          "id": "fish",
+          "name": "whole sea bass",
+          "quantity": 1,
+          "preparation": "weight was not supplied; use the timing guide for the actual fish"
+        },
+        {
+          "id": "steaming-ginger",
+          "name": "ginger",
+          "quantity": {
+            "text": "a few slices"
+          },
+          "preparation": "for the cavity and underneath the fish"
+        },
+        {
+          "id": "finishing-ginger",
+          "name": "fresh ginger",
+          "preparation": "for finishing; amount not supplied"
+        },
+        {
+          "id": "scallions",
+          "name": "scallions",
+          "preparation": "for finishing; amount not supplied"
+        },
+        {
+          "id": "oil",
+          "name": "oil",
+          "preparation": "for the hot-oil finish; amount not supplied"
+        }
+      ]
+    },
+    {
+      "title": "Soy sauce mixture",
+      "ingredients": [
+        {
+          "id": "light-soy",
+          "name": "light soy sauce",
+          "quantity": 3,
+          "unit": "tbsp"
+        },
+        {
+          "id": "water",
+          "name": "water",
+          "quantity": 2,
+          "unit": "tbsp"
+        },
+        {
+          "id": "sugar",
+          "name": "sugar",
+          "quantity": 1,
+          "unit": "tsp"
+        }
+      ]
+    }
+  ],
+  "instructionGroups": [
+    {
+      "title": "Steam and finish",
+      "steps": [
+        {
+          "id": "score",
+          "text": "Score the thickest part of the fish 2–3 times on each side. Put a few ginger slices in the cavity and underneath the fish on a steaming plate."
+        },
+        {
+          "id": "steam",
+          "text": "Start timing only when the steamer produces strong steam. Source timing guides are 8–10 minutes for a 1 lb fish, 10–12 minutes for 1½ lb, and 12–15 minutes for 2 lb; many market-sized whole striped bass take about 10–12 minutes. Check the thickest part for flaking and 145°F using the linked FoodSafety.gov recommendation. The original lower temperature guidance is retained below.",
+          "temperature": {
+            "value": 145,
+            "unit": "F",
+            "target": "food"
+          }
+        },
+        {
+          "id": "sauce",
+          "text": "Warm the light soy sauce, water, and sugar until the sugar dissolves."
+        },
+        {
+          "id": "drain",
+          "text": "Carefully pour off the liquid that collected on the steaming plate. Add fresh ginger and scallions to the fish and pour over the warmed soy sauce mixture."
+        },
+        {
+          "id": "finish",
+          "text": "Finish by carefully pouring very hot oil over the ginger and scallions."
+        }
+      ]
+    }
+  ],
+  "equipment": [
+    "Steamer",
+    "Steaming plate",
+    "Small saucepan",
+    "Thermometer"
+  ],
+  "notes": [],
+  "techniques": [
+    {
+      "title": "Original temperature note",
+      "text": "The supplied ChatGPT text recommends about 135–140°F (57–60°C) and relies on carryover cooking. This is below the linked FoodSafety.gov 145°F recommendation for finfish; the recipe target uses the latter."
+    }
+  ],
+  "substitutions": [],
+  "makeAhead": [],
+  "storage": [],
+  "status": "draft",
+  "isDemo": false,
+  "source": {
+    "name": "ChatGPT recipe supplied by Alan",
+    "author": "ChatGPT",
+    "type": "conversation",
+    "references": [
+      {
+        "name": "FoodSafety.gov — safe minimum internal temperatures",
+        "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures"
+      }
+    ]
+  },
+  "photos": [],
+  "revisions": [
+    {
+      "date": "2026-12-07",
+      "summary": "Imported the supplied whole-fish method, weight-based timing guide, and soy sauce formula. Left unprovided fish weight and finishing-aromatic/oil amounts unspecified. Preserved the original 135–140°F guidance in a provenance technique while using the linked 145°F recommendation as the cooking target."
+    }
+  ],
+  "yieldUnit": "batch",
+  "yieldNote": "1 whole fish; actual fish weight and serving count not supplied"
+}

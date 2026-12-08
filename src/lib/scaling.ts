@@ -23,6 +23,12 @@ export function scaleIngredient(ingredient: Ingredient, factor: number): Ingredi
     ...(ingredient.quantity !== undefined && ingredient.scalable !== false
       ? { quantity: scaleQuantity(ingredient.quantity, factor) }
       : {}),
+    ...(ingredient.alternateQuantities ? {
+      alternateQuantities: ingredient.alternateQuantities.map(amount => ({
+        ...amount,
+        quantity: ingredient.scalable === false ? amount.quantity : scaleQuantity(amount.quantity, factor),
+      })),
+    } : {}),
   };
 }
 

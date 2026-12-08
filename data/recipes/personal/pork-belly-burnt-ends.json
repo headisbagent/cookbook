@@ -1,0 +1,213 @@
+{
+  "schemaVersion": 1,
+  "id": "pork-belly-burnt-ends",
+  "title": "Pork Belly Burnt Ends",
+  "description": "Pork Belly Burnt Ends",
+  "cuisines": [],
+  "categories": [
+    "Dinner"
+  ],
+  "tags": [
+    "Pork",
+    "Smoked",
+    "BBQ"
+  ],
+  "servings": 1,
+  "timing": {
+    "prepMinutes": null,
+    "cookMinutes": null,
+    "restMinutes": null,
+    "totalMinutes": null,
+    "note": "Smoke 2½–3 hours; covered braise 1½–2 hours; uncovered glaze 20–40 minutes; rest 10–15 minutes. Optional pre-smoking refrigeration is 1–4 hours."
+  },
+  "ingredientGroups": [
+    {
+      "title": "Pork and seasoning",
+      "ingredients": [
+        {
+          "id": "pork",
+          "name": "skinless pork belly",
+          "quantity": {
+            "min": 3,
+            "max": 4
+          },
+          "unit": "lb"
+        },
+        {
+          "id": "binder",
+          "name": "yellow mustard or neutral oil",
+          "quantity": 2,
+          "unit": "tbsp",
+          "preparation": "binder",
+          "optional": true
+        },
+        {
+          "id": "rub",
+          "name": "BBQ rub",
+          "quantity": {
+            "min": 3,
+            "max": 4
+          },
+          "unit": "tbsp"
+        }
+      ]
+    },
+    {
+      "title": "Braise and glaze",
+      "ingredients": [
+        {
+          "id": "butter",
+          "name": "butter",
+          "quantity": 3,
+          "unit": "tbsp",
+          "preparation": "cut into pieces"
+        },
+        {
+          "id": "brown-sugar",
+          "name": "brown sugar",
+          "quantity": {
+            "numerator": 1,
+            "denominator": 3
+          },
+          "unit": "cup"
+        },
+        {
+          "id": "honey",
+          "name": "honey",
+          "quantity": 2,
+          "unit": "tbsp"
+        },
+        {
+          "id": "bbq-sauce",
+          "name": "BBQ sauce",
+          "quantity": {
+            "numerator": 1,
+            "denominator": 2
+          },
+          "unit": "cup"
+        },
+        {
+          "id": "apple-liquid",
+          "name": "apple juice or apple cider vinegar",
+          "quantity": 2,
+          "unit": "tbsp"
+        },
+        {
+          "id": "hot-sauce",
+          "name": "hot sauce",
+          "quantity": 1,
+          "unit": "tbsp",
+          "preparation": "or a little cayenne",
+          "optional": true
+        }
+      ]
+    }
+  ],
+  "instructionGroups": [
+    {
+      "title": "Season and smoke",
+      "steps": [
+        {
+          "id": "cube",
+          "text": "Cut the pork belly into 1½–2-inch cubes. Do not cut them too small; they shrink during cooking."
+        },
+        {
+          "id": "season",
+          "text": "Lightly coat with the optional mustard or oil binder, then season all sides generously with the rub. Cook immediately or refrigerate for 1–4 hours before smoking."
+        },
+        {
+          "id": "smoke",
+          "text": "Set the smoker to 250°F. Space the cubes directly on the grate. Smoke for about 2½–3 hours, until a dark reddish-brown bark has formed and much of the outer fat has rendered. The source gives roughly 165–180°F internally at this stage, with bark as the more useful indicator.",
+          "timer": {
+            "seconds": 9000,
+            "label": "Check bark after 2½ hours"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Braise and finish",
+      "steps": [
+        {
+          "id": "pan",
+          "text": "Transfer the pork to an aluminum pan. Add the butter, brown sugar, honey, BBQ sauce, and apple juice or cider vinegar. Add the optional hot sauce or cayenne if using and toss gently to coat."
+        },
+        {
+          "id": "braise",
+          "text": "Cover tightly with foil and return to the smoker at 250–275°F for 1½–2 hours. The source gives approximately 195–205°F internally, but a probe or toothpick sliding in with almost no resistance is the main doneness cue.",
+          "timer": {
+            "seconds": 5400,
+            "label": "Check covered pork after 1½ hours"
+          },
+          "temperature": {
+            "value": 195,
+            "unit": "F",
+            "target": "food"
+          }
+        },
+        {
+          "id": "glaze",
+          "text": "Remove the foil and gently toss the cubes in the pan liquid. Spoon off excess rendered fat if needed. Cook uncovered for 20–40 minutes, stirring once or twice, until the sauce is sticky and lacquered.",
+          "timer": {
+            "seconds": 1200,
+            "label": "Check uncovered glaze after 20 minutes"
+          }
+        },
+        {
+          "id": "rest",
+          "text": "Rest for 10–15 minutes before serving.",
+          "timer": {
+            "seconds": 600,
+            "label": "Check pork rest after 10 minutes"
+          }
+        }
+      ]
+    }
+  ],
+  "equipment": [
+    "Smoker",
+    "Aluminum pan",
+    "Foil",
+    "Probe thermometer"
+  ],
+  "notes": [],
+  "techniques": [
+    {
+      "title": "Wood",
+      "text": "The source suggests apple or cherry for fruitwood smoke, or hickory for a stronger smoke flavor."
+    },
+    {
+      "title": "Optional homemade rub",
+      "text": "Use roughly 2 parts brown sugar, 1 part paprika, 1 part kosher salt, and ½ part black pepper, with garlic powder, onion powder, and a little cayenne. No amounts were supplied for those last three seasonings."
+    },
+    {
+      "title": "Less-sweet glaze",
+      "text": "The supplied base uses ⅓ cup brown sugar plus honey. For the original batch, the suggested acidic glaze variation is ½ cup BBQ sauce, 2 tablespoons honey, 2 tablespoons cider vinegar, and 1 tablespoon hot sauce; add sweetness later if needed."
+    },
+    {
+      "title": "Gravity-smoker option",
+      "text": "For a Char-Griller Gravity smoker, the supplied option is 250°F for the initial smoke and 275°F during the covered stage."
+    }
+  ],
+  "substitutions": [],
+  "makeAhead": [
+    "Optionally refrigerate the seasoned cubes for 1–4 hours before smoking."
+  ],
+  "storage": [],
+  "status": "draft",
+  "isDemo": false,
+  "source": {
+    "name": "ChatGPT recipe supplied by Alan",
+    "author": "ChatGPT",
+    "type": "conversation"
+  },
+  "photos": [],
+  "revisions": [
+    {
+      "date": "2026-12-07",
+      "summary": "Imported the supplied ChatGPT recipe as a draft, retaining its quantities, method, and optional suggestions. No cooking date was inferred."
+    }
+  ],
+  "yieldUnit": "batch",
+  "yieldNote": "6–8 servings from 3–4 lb pork belly"
+}

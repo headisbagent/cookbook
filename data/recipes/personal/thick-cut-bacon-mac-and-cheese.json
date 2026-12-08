@@ -1,0 +1,303 @@
+{
+  "schemaVersion": 1,
+  "id": "thick-cut-bacon-mac-and-cheese",
+  "title": "Thick-Cut Bacon Mac & Cheese",
+  "description": "Thick-Cut Bacon Mac & Cheese",
+  "cuisines": [],
+  "categories": [
+    "Dinner"
+  ],
+  "tags": [
+    "Pasta",
+    "Bacon",
+    "Baked"
+  ],
+  "servings": 6,
+  "timing": {
+    "prepMinutes": null,
+    "cookMinutes": null,
+    "restMinutes": 5,
+    "totalMinutes": null,
+    "note": "The source gives 45–55 minutes overall, including a 15–20 minute bake and 5-minute rest; separate prep and cook totals were not supplied."
+  },
+  "ingredientGroups": [
+    {
+      "title": "Pasta and bacon",
+      "ingredients": [
+        {
+          "id": "pasta",
+          "name": "elbow macaroni, cavatappi, or shells",
+          "quantity": 1,
+          "unit": "lb"
+        },
+        {
+          "id": "bacon",
+          "name": "extra-thick bacon",
+          "quantity": {
+            "min": 8,
+            "max": 12
+          },
+          "unit": "oz",
+          "preparation": "cut into ½-inch cubes"
+        }
+      ]
+    },
+    {
+      "title": "Cheese sauce",
+      "ingredients": [
+        {
+          "id": "butter",
+          "name": "butter",
+          "quantity": 3,
+          "unit": "tbsp"
+        },
+        {
+          "id": "flour",
+          "name": "all-purpose flour",
+          "quantity": 3,
+          "unit": "tbsp"
+        },
+        {
+          "id": "milk",
+          "name": "whole milk",
+          "quantity": 3,
+          "unit": "cups"
+        },
+        {
+          "id": "half-and-half",
+          "name": "half-and-half",
+          "quantity": 1,
+          "unit": "cup",
+          "preparation": "or additional whole milk"
+        },
+        {
+          "id": "cheddar",
+          "name": "sharp cheddar",
+          "quantity": 8,
+          "unit": "oz",
+          "preparation": "freshly grated"
+        },
+        {
+          "id": "gruyere",
+          "name": "Gruyère",
+          "quantity": 4,
+          "unit": "oz",
+          "preparation": "freshly grated"
+        },
+        {
+          "id": "monterey-jack",
+          "name": "Monterey Jack",
+          "quantity": 4,
+          "unit": "oz",
+          "preparation": "freshly grated"
+        },
+        {
+          "id": "dijon",
+          "name": "Dijon mustard",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "id": "paprika",
+          "name": "smoked paprika",
+          "quantity": {
+            "numerator": 1,
+            "denominator": 2
+          },
+          "unit": "tsp"
+        },
+        {
+          "id": "garlic-powder",
+          "name": "garlic powder",
+          "quantity": {
+            "numerator": 1,
+            "denominator": 4
+          },
+          "unit": "tsp"
+        },
+        {
+          "id": "black-pepper",
+          "name": "black pepper",
+          "quantity": {
+            "text": "to taste"
+          }
+        },
+        {
+          "id": "salt",
+          "name": "salt",
+          "quantity": {
+            "text": "to taste"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Crispy topping",
+      "ingredients": [
+        {
+          "id": "panko",
+          "name": "panko breadcrumbs",
+          "quantity": {
+            "numerator": 3,
+            "denominator": 4
+          },
+          "unit": "cup"
+        },
+        {
+          "id": "topping-butter",
+          "name": "butter",
+          "quantity": 2,
+          "unit": "tbsp",
+          "preparation": "melted; or reserved bacon fat"
+        },
+        {
+          "id": "parmesan",
+          "name": "Parmesan",
+          "quantity": {
+            "numerator": 1,
+            "denominator": 4
+          },
+          "unit": "cup",
+          "preparation": "grated"
+        },
+        {
+          "id": "chives",
+          "name": "chives or scallions",
+          "preparation": "chopped",
+          "optional": true
+        }
+      ]
+    }
+  ],
+  "instructionGroups": [
+    {
+      "title": "Bacon and pasta",
+      "steps": [
+        {
+          "id": "bacon",
+          "text": "Cook the ½-inch bacon cubes over medium-low heat for 10–15 minutes, stirring occasionally, until deeply browned outside with slightly chewy centers. Drain on paper towels and reserve 1–2 tablespoons of fat for the original batch.",
+          "timer": {
+            "seconds": 600,
+            "label": "Check bacon after 10 minutes"
+          }
+        },
+        {
+          "id": "pasta",
+          "text": "Boil the pasta in salted water until 1–2 minutes short of al dente. Drain without rinsing; it will finish cooking in the oven."
+        }
+      ]
+    },
+    {
+      "title": "Sauce and assembly",
+      "steps": [
+        {
+          "id": "roux",
+          "text": "Melt the sauce butter in a saucepan over medium heat, optionally replacing 1 tablespoon with reserved bacon fat for the original batch. Whisk in the flour and cook for 1–2 minutes.",
+          "timer": {
+            "seconds": 60,
+            "label": "Check roux"
+          }
+        },
+        {
+          "id": "milk",
+          "text": "Gradually whisk in the milk and half-and-half. Simmer gently for 4–6 minutes, until thickened.",
+          "timer": {
+            "seconds": 240,
+            "label": "Check sauce thickness"
+          }
+        },
+        {
+          "id": "cheese",
+          "text": "Remove from the heat. Stir in the mustard, paprika, garlic powder, and cheeses in several batches until smooth. Season with pepper and a little salt."
+        },
+        {
+          "id": "assemble",
+          "text": "Fold the pasta and about three-quarters of the bacon into the sauce. Transfer to a greased 9×13-inch baking dish and scatter the remaining bacon on top."
+        }
+      ]
+    },
+    {
+      "title": "Bake",
+      "steps": [
+        {
+          "id": "top",
+          "text": "Mix the panko, topping butter or reserved bacon fat, and Parmesan. Sprinkle evenly over the pasta."
+        },
+        {
+          "id": "bake",
+          "text": "Bake at 375°F for 15–20 minutes, until bubbling around the edges and golden on top. Avoid overbaking; this stage crisps the topping rather than cooking the pasta.",
+          "timer": {
+            "seconds": 900,
+            "label": "Check baked mac and cheese"
+          },
+          "temperature": {
+            "value": 375,
+            "unit": "F",
+            "target": "oven"
+          }
+        },
+        {
+          "id": "rest",
+          "text": "Rest for 5 minutes before serving. Add the optional chopped chives or scallions.",
+          "timer": {
+            "seconds": 300,
+            "label": "Mac and cheese rest"
+          }
+        }
+      ]
+    }
+  ],
+  "equipment": [
+    "Skillet",
+    "Pasta pot",
+    "Saucepan",
+    "Whisk",
+    "9×13-inch baking dish",
+    "Oven"
+  ],
+  "notes": [],
+  "techniques": [
+    {
+      "title": "Bacon and cheese texture",
+      "text": "Use lardons rather than bacon bits. For bacon at least ¼ inch thick, ½-inch cubes retain meaty centers and crisp edges. Grate the cheese fresh; pre-shredded anti-caking agents can make the sauce grainy."
+    },
+    {
+      "title": "Optional acidity — original batch",
+      "text": "The source suggests ½–1 teaspoon hot sauce or a few dashes of Worcestershire to balance the rich sauce."
+    },
+    {
+      "title": "Cheese blend options",
+      "text": "The base blend is 50% sharp cheddar, 25% Gruyère, and 25% Monterey Jack. Alternatives: 50% aged cheddar / 25% Gruyère / 25% Fontina; 60% cheddar / 40% American; or 50% cheddar / 25% smoked Gouda / 25% Monterey Jack."
+    }
+  ],
+  "substitutions": [
+    {
+      "ingredient": "Half-and-half",
+      "substitute": "Additional whole milk."
+    },
+    {
+      "ingredient": "Topping butter",
+      "substitute": "Reserved bacon fat."
+    },
+    {
+      "ingredient": "Sauce butter",
+      "substitute": "For the original batch, optionally replace 1 tablespoon of the 3 tablespoons with reserved bacon fat."
+    }
+  ],
+  "makeAhead": [],
+  "storage": [],
+  "status": "draft",
+  "isDemo": false,
+  "source": {
+    "name": "ChatGPT recipe supplied by Alan",
+    "author": "ChatGPT",
+    "type": "conversation"
+  },
+  "photos": [],
+  "revisions": [
+    {
+      "date": "2026-12-07",
+      "summary": "Imported the supplied ChatGPT recipe as a draft, retaining its quantities, method, and optional suggestions. No cooking date was inferred."
+    }
+  ]
+}

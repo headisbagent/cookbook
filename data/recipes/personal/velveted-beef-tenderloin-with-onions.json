@@ -1,0 +1,285 @@
+{
+  "schemaVersion": 1,
+  "id": "velveted-beef-tenderloin-with-onions",
+  "title": "Velveted Beef Tenderloin with Onions",
+  "description": "Velveted Beef Tenderloin with Onions",
+  "cuisines": [
+    "Chinese"
+  ],
+  "categories": [
+    "Dinner"
+  ],
+  "tags": [
+    "Beef",
+    "Stir-fry",
+    "Velveting"
+  ],
+  "servings": 1,
+  "timing": {
+    "prepMinutes": 20,
+    "cookMinutes": 8,
+    "restMinutes": 0,
+    "totalMinutes": 28,
+    "note": "The supplied prep estimate is 20 minutes; the method gives a 15–30 minute marinade."
+  },
+  "ingredientGroups": [
+    {
+      "title": "Beef and marinade",
+      "ingredients": [
+        {
+          "id": "beef",
+          "name": "beef tenderloin",
+          "quantity": 1,
+          "unit": "lb",
+          "preparation": "sliced ¼ inch thick"
+        },
+        {
+          "id": "marinade-soy",
+          "name": "light soy sauce",
+          "quantity": 1,
+          "unit": "tbsp"
+        },
+        {
+          "id": "wine",
+          "name": "Shaoxing wine",
+          "quantity": 1,
+          "unit": "tbsp"
+        },
+        {
+          "id": "marinade-cornstarch",
+          "name": "cornstarch",
+          "quantity": 2,
+          "unit": "tsp"
+        },
+        {
+          "id": "marinade-water",
+          "name": "water",
+          "quantity": 1,
+          "unit": "tbsp"
+        },
+        {
+          "id": "marinade-oil",
+          "name": "neutral oil",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "id": "white-pepper",
+          "name": "white pepper",
+          "quantity": {
+            "numerator": 1,
+            "denominator": 4
+          },
+          "unit": "tsp"
+        }
+      ]
+    },
+    {
+      "title": "Stir-fry sauce",
+      "ingredients": [
+        {
+          "id": "oyster",
+          "name": "oyster sauce",
+          "quantity": {
+            "numerator": 3,
+            "denominator": 2
+          },
+          "unit": "tbsp"
+        },
+        {
+          "id": "sauce-soy",
+          "name": "light soy sauce",
+          "quantity": 1,
+          "unit": "tbsp"
+        },
+        {
+          "id": "dark-soy",
+          "name": "dark soy sauce",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "id": "sugar",
+          "name": "sugar",
+          "quantity": {
+            "numerator": 1,
+            "denominator": 2
+          },
+          "unit": "tsp"
+        },
+        {
+          "id": "sauce-water",
+          "name": "water or beef stock",
+          "quantity": 3,
+          "unit": "tbsp"
+        },
+        {
+          "id": "sauce-cornstarch",
+          "name": "cornstarch",
+          "quantity": {
+            "numerator": 1,
+            "denominator": 2
+          },
+          "unit": "tsp"
+        },
+        {
+          "id": "sesame",
+          "name": "sesame oil",
+          "quantity": {
+            "numerator": 1,
+            "denominator": 2
+          },
+          "unit": "tsp"
+        }
+      ]
+    },
+    {
+      "title": "Vegetables and aromatics",
+      "ingredients": [
+        {
+          "id": "onion",
+          "name": "large yellow onion",
+          "quantity": 1,
+          "preparation": "sliced into wedges"
+        },
+        {
+          "id": "garlic",
+          "name": "garlic",
+          "quantity": 3,
+          "unit": "cloves",
+          "preparation": "minced"
+        },
+        {
+          "id": "ginger",
+          "name": "ginger",
+          "quantity": 1,
+          "unit": "tsp",
+          "preparation": "minced"
+        },
+        {
+          "id": "cooking-oil",
+          "name": "neutral oil",
+          "quantity": 2,
+          "unit": "tbsp",
+          "preparation": "divided"
+        }
+      ]
+    },
+    {
+      "title": "Optional variations",
+      "ingredients": [
+        {
+          "id": "black-pepper",
+          "name": "coarsely ground black pepper",
+          "quantity": {
+            "min": {
+              "numerator": 1,
+              "denominator": 2
+            },
+            "max": 1
+          },
+          "unit": "tsp",
+          "preparation": "for the black-pepper sauce variation",
+          "optional": true
+        },
+        {
+          "id": "baking-soda",
+          "name": "baking soda",
+          "quantity": {
+            "numerator": 1,
+            "denominator": 8
+          },
+          "unit": "tsp",
+          "preparation": "for the optional marinade variation",
+          "optional": true
+        }
+      ]
+    }
+  ],
+  "instructionGroups": [
+    {
+      "title": "Marinade and sauce",
+      "steps": [
+        {
+          "id": "marinate",
+          "text": "Mix the sliced beef with the marinade soy sauce, Shaoxing wine, marinade water, and white pepper. Incorporate the marinade cornstarch, then mix in the marinade oil. Marinate for 15–30 minutes. If choosing the optional baking-soda variation, add it to the marinade.",
+          "timer": {
+            "seconds": 900,
+            "label": "Check beef marinade after 15 minutes"
+          }
+        },
+        {
+          "id": "sauce",
+          "text": "Combine the stir-fry sauce ingredients in a small bowl. Include the optional black pepper only if choosing that variation."
+        }
+      ]
+    },
+    {
+      "title": "Stir-fry",
+      "steps": [
+        {
+          "id": "beef",
+          "text": "Heat a wok or large skillet over high heat. Add half the cooking oil and arrange the beef in one layer. Sear for 45–60 seconds, toss, and cook another 30 seconds. Remove while still slightly underdone. Work in batches if needed.",
+          "timer": {
+            "seconds": 45,
+            "label": "Check first sear after 45 seconds"
+          }
+        },
+        {
+          "id": "onion",
+          "text": "Add the remaining cooking oil and stir-fry the onion for 2–3 minutes, keeping lightly browned edges and some crunch. Add the garlic and ginger and cook another 30 seconds.",
+          "timer": {
+            "seconds": 120,
+            "label": "Check onions after 2 minutes"
+          }
+        },
+        {
+          "id": "combine",
+          "text": "Return the beef to the pan. Stir the prepared sauce and pour it in. Toss over high heat for 30–60 seconds, until thickened and coating the beef and onion. Serve immediately over steamed jasmine rice.",
+          "timer": {
+            "seconds": 30,
+            "label": "Check final beef toss"
+          }
+        }
+      ]
+    }
+  ],
+  "equipment": [
+    "Wok or large skillet",
+    "Mixing bowls",
+    "Knife",
+    "Cutting board"
+  ],
+  "notes": [
+    "a bit salty, may want to modify"
+  ],
+  "techniques": [
+    {
+      "title": "Onion texture",
+      "text": "Cut relatively thick wedges so the onion retains texture and sweetness."
+    },
+    {
+      "title": "Tenderloin texture",
+      "text": "Avoid overcooking. The source suggests ⅛ teaspoon baking soda in the original batch for a stronger restaurant-style velveting effect, while noting it would usually be skipped for tenderloin."
+    }
+  ],
+  "substitutions": [],
+  "makeAhead": [],
+  "storage": [],
+  "status": "draft",
+  "isDemo": false,
+  "source": {
+    "name": "ChatGPT recipe supplied by Alan",
+    "author": "ChatGPT",
+    "type": "conversation"
+  },
+  "photos": [],
+  "revisions": [
+    {
+      "date": "2026-12-07",
+      "summary": "Imported the supplied ChatGPT recipe as a draft, retaining its quantities, method, and optional suggestions. No cooking date was inferred."
+    }
+  ],
+  "yieldUnit": "batch",
+  "yieldNote": "3–4 servings"
+}

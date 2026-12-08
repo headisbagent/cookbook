@@ -1,0 +1,154 @@
+{
+  "schemaVersion": 1,
+  "id": "ginger-scallion-sauce",
+  "title": "Ginger-Scallion Sauce",
+  "description": "Ginger-Scallion Sauce",
+  "cuisines": [
+    "Chinese",
+    "Hainanese"
+  ],
+  "categories": [
+    "Sauce"
+  ],
+  "tags": [
+    "Ginger",
+    "Scallions",
+    "Chicken sauce"
+  ],
+  "servings": 1,
+  "timing": {
+    "prepMinutes": null,
+    "cookMinutes": null,
+    "restMinutes": 0,
+    "totalMinutes": null,
+    "note": "An optional 10–15 minute rest produces a mellower sauce; no preparation or heating times were supplied."
+  },
+  "ingredientGroups": [
+    {
+      "title": "Sauce",
+      "ingredients": [
+        {
+          "id": "ginger",
+          "name": "ginger",
+          "quantity": 3,
+          "unit": "tbsp",
+          "preparation": "finely minced"
+        },
+        {
+          "id": "scallions",
+          "name": "scallions",
+          "quantity": {
+            "min": 3,
+            "max": 4
+          },
+          "preparation": "finely chopped; mostly green parts with some white"
+        },
+        {
+          "id": "salt",
+          "name": "kosher salt",
+          "quantity": {
+            "numerator": 1,
+            "denominator": 2
+          },
+          "unit": "tsp",
+          "preparation": "or to taste"
+        },
+        {
+          "id": "sugar",
+          "name": "sugar",
+          "quantity": {
+            "numerator": 1,
+            "denominator": 4
+          },
+          "unit": "tsp",
+          "optional": true
+        },
+        {
+          "id": "oil",
+          "name": "neutral oil",
+          "quantity": {
+            "numerator": 1,
+            "denominator": 3
+          },
+          "unit": "cup",
+          "preparation": "canola, grapeseed, or peanut oil"
+        },
+        {
+          "id": "chicken-fat",
+          "name": "chicken fat",
+          "quantity": {
+            "min": 1,
+            "max": 2
+          },
+          "unit": "tsp",
+          "optional": true
+        },
+        {
+          "id": "sesame",
+          "name": "sesame oil",
+          "quantity": 1,
+          "unit": "tsp",
+          "optional": true
+        }
+      ]
+    }
+  ],
+  "instructionGroups": [
+    {
+      "title": "Hot-oil sauce",
+      "steps": [
+        {
+          "id": "combine",
+          "text": "Combine the minced ginger, scallions, salt, and optional sugar in a heatproof bowl."
+        },
+        {
+          "id": "heat",
+          "text": "Heat the neutral oil and optional chicken fat until shimmering but not smoking."
+        },
+        {
+          "id": "pour",
+          "text": "Pour the hot oil over the ginger-scallion mixture; it should sizzle."
+        },
+        {
+          "id": "sesame",
+          "text": "Stir in the optional sesame oil."
+        },
+        {
+          "id": "adjust",
+          "text": "Taste and adjust salt."
+        }
+      ]
+    }
+  ],
+  "equipment": [
+    "Heatproof bowl",
+    "Small saucepan",
+    "Spoon"
+  ],
+  "notes": [],
+  "techniques": [
+    {
+      "title": "Ginger strength",
+      "text": "For a stronger sauce, leave the ginger raw and use slightly less hot oil. For a mellower sauce, let the hot oil bloom the ginger and rest 10–15 minutes before serving."
+    }
+  ],
+  "substitutions": [],
+  "makeAhead": [],
+  "storage": [],
+  "status": "draft",
+  "isDemo": false,
+  "source": {
+    "name": "ChatGPT recipe supplied by Alan",
+    "author": "ChatGPT",
+    "type": "conversation"
+  },
+  "photos": [],
+  "revisions": [
+    {
+      "date": "2026-12-07",
+      "summary": "Imported the supplied ChatGPT recipe as a draft, retaining its quantities, method, and optional suggestions. No cooking date was inferred."
+    }
+  ],
+  "yieldUnit": "batch",
+  "yieldNote": "1 batch; finished volume not supplied"
+}

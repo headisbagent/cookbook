@@ -1,0 +1,305 @@
+{
+  "schemaVersion": 1,
+  "id": "oyakodon",
+  "title": "Oyakodon",
+  "description": "Oyakodon",
+  "cuisines": [
+    "Japanese"
+  ],
+  "categories": [
+    "Lunch",
+    "Dinner"
+  ],
+  "tags": [
+    "Rice bowl",
+    "Chicken",
+    "Eggs"
+  ],
+  "servings": 2,
+  "timing": {
+    "prepMinutes": 15,
+    "cookMinutes": 10,
+    "restMinutes": 0,
+    "totalMinutes": 25,
+    "note": "Cooking time assumes cooked rice is ready; it does not include cooking the rice."
+  },
+  "ingredientGroups": [
+    {
+      "title": "Chicken and egg",
+      "ingredients": [
+        {
+          "id": "onion",
+          "name": "onion",
+          "quantity": {
+            "numerator": 1,
+            "denominator": 2
+          },
+          "preparation": "peeled; slice lengthwise ¼ inch (6 mm) wide",
+          "alternateQuantities": [
+            {
+              "quantity": 4,
+              "unit": "oz"
+            },
+            {
+              "quantity": 113,
+              "unit": "g"
+            }
+          ]
+        },
+        {
+          "id": "chicken",
+          "name": "boneless, skinless chicken thighs",
+          "quantity": 10,
+          "unit": "oz",
+          "preparation": "typically 1–2 thighs"
+        },
+        {
+          "id": "sake",
+          "name": "sake",
+          "quantity": 1,
+          "unit": "tbsp",
+          "preparation": "for marinating the chicken",
+          "optional": true
+        },
+        {
+          "id": "eggs",
+          "name": "large eggs",
+          "quantity": {
+            "min": 3,
+            "max": 4
+          },
+          "preparation": "50 g each without shell; at room temperature"
+        },
+        {
+          "id": "extra-yolk",
+          "name": "extra egg yolk",
+          "quantity": 1,
+          "preparation": "beaten; optional finishing addition",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "title": "Seasonings",
+      "ingredients": [
+        {
+          "id": "dashi",
+          "name": "dashi",
+          "quantity": {
+            "numerator": 1,
+            "denominator": 2
+          },
+          "unit": "cup",
+          "preparation": "Japanese soup stock: awase dashi, dashi packet, powder, or vegan dashi"
+        },
+        {
+          "id": "soy-sauce",
+          "name": "soy sauce",
+          "quantity": 2,
+          "unit": "tbsp"
+        },
+        {
+          "id": "mirin",
+          "name": "mirin",
+          "quantity": 2,
+          "unit": "tbsp"
+        },
+        {
+          "id": "sugar",
+          "name": "sugar",
+          "quantity": 2,
+          "unit": "tsp"
+        }
+      ]
+    },
+    {
+      "title": "Serving",
+      "ingredients": [
+        {
+          "id": "rice",
+          "name": "cooked Japanese short-grain rice",
+          "quantity": 2,
+          "unit": "servings",
+          "preparation": "1⅔ cups (250 g) per bowl",
+          "alternateQuantities": [
+            {
+              "quantity": {
+                "numerator": 10,
+                "denominator": 3
+              },
+              "unit": "cups"
+            },
+            {
+              "quantity": 500,
+              "unit": "g"
+            }
+          ]
+        },
+        {
+          "id": "mitsuba",
+          "name": "mitsuba",
+          "quantity": 4,
+          "unit": "sprigs",
+          "preparation": "Japanese parsley; chop ½ inch (1.3 cm) wide"
+        },
+        {
+          "id": "shichimi",
+          "name": "shichimi togarashi",
+          "preparation": "Japanese seven spice",
+          "optional": true
+        },
+        {
+          "id": "sansho",
+          "name": "Japanese sansho pepper",
+          "optional": true
+        }
+      ]
+    }
+  ],
+  "instructionGroups": [
+    {
+      "title": "Preparation",
+      "steps": [
+        {
+          "id": "rice",
+          "text": "Have the cooked Japanese short-grain rice ready before cooking the topping. The original two-serving batch needs 3⅓ cups (500 g) cooked rice; see the rice-yield technique below for the uncooked-rice reference."
+        },
+        {
+          "id": "seasonings",
+          "text": "Mix all the seasoning ingredients in a bowl or measuring cup until the sugar dissolves."
+        },
+        {
+          "id": "slice-onion",
+          "text": "Slice the onion lengthwise, about ¼ inch (6 mm) wide."
+        },
+        {
+          "id": "chop-mitsuba",
+          "text": "Chop the mitsuba into ½-inch (1.3 cm) pieces."
+        },
+        {
+          "id": "trim-chicken",
+          "text": "Trim excess fat and connective tissue from the chicken thighs."
+        },
+        {
+          "id": "cut-chicken",
+          "text": "Cut the chicken along the grain into strips ¾–1 inch (2–2.5 cm) wide. Angle the knife back, nearly parallel to the cutting board, and slice diagonally against the grain into pieces about ¾–1 inch square. Keep the pieces evenly thick."
+        },
+        {
+          "id": "marinate",
+          "text": "Transfer the chicken to a bowl or tray, sprinkle with the sake if using, and set aside for 5 minutes.",
+          "timer": {
+            "seconds": 300,
+            "label": "Chicken marinade"
+          }
+        },
+        {
+          "id": "cut-egg-whites",
+          "text": "Crack the eggs into a bowl. With chopsticks, lift and cut the whites 5–6 times into smaller clumps so they will not fall into the pan all at once. Do not whisk or beat the eggs together."
+        },
+        {
+          "id": "break-yolks",
+          "text": "Gently poke any unbroken yolks. Do not blend them with the whites; leave a marbled mixture."
+        }
+      ]
+    },
+    {
+      "title": "Cook in a medium pan",
+      "steps": [
+        {
+          "id": "arrange",
+          "text": "With the stove off, arrange the sliced onions in one layer in a medium frying pan. Add the seasoning mixture; it should just cover the onions. If it does not, use a smaller pan or increase the seasoning proportionally."
+        },
+        {
+          "id": "simmer",
+          "text": "Turn the heat to medium and bring to a simmer. Add the chicken over the onions."
+        },
+        {
+          "id": "cook-chicken",
+          "text": "Distribute the onions and chicken evenly. Once simmering again, reduce to medium-low and cook uncovered for about 5 minutes, until the chicken is cooked through and the onions are tender. Flip the chicken halfway through; evaporation will reduce and concentrate the sauce.",
+          "timer": {
+            "seconds": 300,
+            "label": "Check chicken and onions"
+          }
+        },
+        {
+          "id": "first-eggs",
+          "text": "Increase the heat to medium. With small bubbles around the edges of the simmering liquid, drizzle two-thirds of the egg mixture over the chicken and onions in a circular pattern, avoiding the edges. Add more whites at this stage because they take longer to cook than the yolks."
+        },
+        {
+          "id": "adjust-heat",
+          "text": "Reduce the heat if it is too strong. If the egg spreads toward the pan edges, gently gather it toward the center. Cover briefly if the whites are taking too long to set."
+        },
+        {
+          "id": "remaining-eggs",
+          "text": "When the first egg addition is just set but still runny, add the remaining one-third to the center and edges, favoring the yolks for a yellow top. Add the mitsuba or green onion and cook over medium-low heat until the eggs reach your preferred doneness. Optionally add the extra beaten yolk at the end."
+        },
+        {
+          "id": "serve",
+          "text": "Divide the cooked rice between serving bowls. Spoon the chicken and egg mixture over the rice and drizzle with the desired amount of pan sauce. Serve the optional shichimi togarashi and sansho pepper on the side."
+        }
+      ]
+    }
+  ],
+  "equipment": [
+    "Medium frying pan",
+    "Mixing bowls",
+    "Chopsticks",
+    "Knife",
+    "Cutting board",
+    "Rice cooker or pot"
+  ],
+  "notes": [],
+  "techniques": [
+    {
+      "title": "Rice yield — original two-serving batch",
+      "text": "1½ US cups (300 g, 2 rice-cooker cups) uncooked Japanese short-grain rice yields about 4⅓ cups (660 g) cooked rice. The original two-bowl recipe uses 3⅓ cups (500 g). Cook the rice with a rice cooker, stovetop pot, Instant Pot, or donabe."
+    },
+    {
+      "title": "Sogigiri cutting",
+      "text": "Slice the chicken diagonally against the grain with the knife nearly parallel to the board. Even thickness promotes even cooking, while the greater surface area improves absorption of the seasoning."
+    },
+    {
+      "title": "Alternative: small pan, one serving at a time",
+      "text": "For the original two-serving recipe, divide all topping ingredients in half. With the heat off, arrange one portion of onion in a single layer and add one portion of seasoning, just enough to cover it. Follow the same simmering, chicken, and two-stage egg method, serve over one bowl of rice, then repeat for the second serving. This replaces the medium-pan method; do not cook the topping twice."
+    }
+  ],
+  "substitutions": [
+    {
+      "ingredient": "Chicken thighs",
+      "substitute": "Plant-based chicken for a vegetarian version; replace the eggs and use vegan dashi as needed for a vegan version."
+    },
+    {
+      "ingredient": "Sake",
+      "substitute": "Chinese rice wine or dry sherry, or omit."
+    },
+    {
+      "ingredient": "Eggs",
+      "substitute": "An egg substitute such as JUST Egg."
+    },
+    {
+      "ingredient": "Dashi",
+      "substitute": "Vegan dashi when avoiding fish."
+    },
+    {
+      "ingredient": "Mitsuba",
+      "substitute": "Green onion or scallion."
+    }
+  ],
+  "makeAhead": [],
+  "storage": [],
+  "status": "draft",
+  "isDemo": false,
+  "source": {
+    "name": "Just One Cookbook — Oyakodon",
+    "url": "https://www.justonecookbook.com/oyakodon/",
+    "author": "Namiko Hirasawa Chen",
+    "type": "adapted"
+  },
+  "photos": [],
+  "revisions": [
+    {
+      "date": "2026-12-07",
+      "summary": "Imported the supplied ingredient list and method with the source citation. The source confirms 2 servings and 15-minute prep / 10-minute cook timing. Kept the one-serving-at-a-time pan variant as an alternative technique rather than a mandatory second cooking sequence."
+    }
+  ]
+}

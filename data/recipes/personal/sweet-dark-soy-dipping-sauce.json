@@ -1,0 +1,152 @@
+{
+  "schemaVersion": 1,
+  "id": "sweet-dark-soy-dipping-sauce",
+  "title": "Sweet Dark Soy Dipping Sauce",
+  "description": "Sweet Dark Soy Dipping Sauce",
+  "cuisines": [
+    "Chinese",
+    "Hainanese"
+  ],
+  "categories": [
+    "Sauce"
+  ],
+  "tags": [
+    "Soy sauce",
+    "Chicken sauce"
+  ],
+  "servings": 1,
+  "timing": {
+    "prepMinutes": null,
+    "cookMinutes": null,
+    "restMinutes": 0,
+    "totalMinutes": null
+  },
+  "ingredientGroups": [
+    {
+      "title": "Sauce",
+      "ingredients": [
+        {
+          "id": "light-soy",
+          "name": "light soy sauce",
+          "quantity": 3,
+          "unit": "tbsp"
+        },
+        {
+          "id": "dark-soy",
+          "name": "dark soy sauce",
+          "quantity": 1,
+          "unit": "tbsp"
+        },
+        {
+          "id": "broth",
+          "name": "chicken broth",
+          "quantity": {
+            "numerator": 3,
+            "denominator": 2
+          },
+          "unit": "tbsp"
+        },
+        {
+          "id": "sugar",
+          "name": "sugar",
+          "quantity": 1,
+          "unit": "tbsp",
+          "preparation": "or to taste"
+        },
+        {
+          "id": "chicken-fat",
+          "name": "rendered chicken fat",
+          "quantity": {
+            "min": 1,
+            "max": 2
+          },
+          "unit": "tsp",
+          "optional": true
+        },
+        {
+          "id": "sesame",
+          "name": "sesame oil",
+          "quantity": {
+            "numerator": 1,
+            "denominator": 2
+          },
+          "unit": "tsp"
+        },
+        {
+          "id": "ginger",
+          "name": "ginger",
+          "quantity": {
+            "min": 1,
+            "max": 2
+          },
+          "unit": "thin slices",
+          "optional": true
+        },
+        {
+          "id": "scallion",
+          "name": "scallion",
+          "quantity": 1,
+          "unit": "small piece",
+          "optional": true
+        }
+      ]
+    }
+  ],
+  "instructionGroups": [
+    {
+      "title": "Warm and finish",
+      "steps": [
+        {
+          "id": "combine",
+          "text": "Combine the light soy sauce, dark soy sauce, chicken broth, sugar, and optional ginger and scallion in a small saucepan."
+        },
+        {
+          "id": "warm",
+          "text": "Warm gently until the sugar dissolves."
+        },
+        {
+          "id": "strain",
+          "text": "Remove the ginger and scallion if used."
+        },
+        {
+          "id": "finish",
+          "text": "Stir in the optional chicken fat and the sesame oil."
+        },
+        {
+          "id": "adjust",
+          "text": "Taste and adjust with more sugar for sweetness, more broth for a lighter sauce, or more dark soy sauce for color. It should lightly coat the chicken."
+        }
+      ]
+    }
+  ],
+  "equipment": [
+    "Small saucepan",
+    "Spoon"
+  ],
+  "notes": [],
+  "techniques": [
+    {
+      "title": "Shortcut version — one batch",
+      "text": "Combine 2 tablespoons light soy sauce, 1 tablespoon dark soy sauce, 1 tablespoon chicken broth, 1 teaspoon sugar, and a few drops of sesame oil. This is an alternative formula, not an addition to the full ingredient list."
+    }
+  ],
+  "substitutions": [],
+  "makeAhead": [],
+  "storage": [],
+  "status": "draft",
+  "isDemo": false,
+  "source": {
+    "name": "ChatGPT recipe supplied by Alan",
+    "author": "ChatGPT",
+    "type": "conversation"
+  },
+  "photos": [],
+  "revisions": [
+    {
+      "date": "2026-12-07",
+      "summary": "Imported the supplied ChatGPT recipe as a draft, retaining its quantities, method, and optional suggestions. No cooking date was inferred."
+    }
+  ],
+  "yieldUnit": "batch",
+  "yieldNote": "1 batch; finished volume not supplied"
+}

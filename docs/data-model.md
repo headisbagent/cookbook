@@ -10,13 +10,13 @@ Every recipe has `schemaVersion: 1` and a unique, stable lowercase hyphenated `i
 
 ## Servings and timing
 
-`servings` records the original yield as an integer from 1 to 1000. `timing` contains `prepMinutes`, `cookMinutes`, `restMinutes`, and `totalMinutes`, all nonnegative minute counts. Total time must equal the sum of the three phases. Assign overlapping work to one phase rather than counting it twice. Do not invent missing timing facts during extraction.
+`servings` records the original yield as an integer from 1 to 1000. Optional `yieldUnit` is `serving` (default), `batch`, `cup`, or `cookie`. Use one batch when the recipe gives no count; do not invent a cookie yield. Controls and catalog labels reflect the unit. Optional yieldNote preserves the original batch yield, such as a serving range or one loaf; it is labeled Base yield and does not imply an invented exact serving count. `timing` contains `prepMinutes`, `cookMinutes`, `restMinutes`, and `totalMinutes`, nonnegative minute counts or null when unknown. A known total must equal the sum when all three phases are known, and cannot be smaller than the sum of the known phases. Assign overlapping work to one phase rather than counting it twice. Do not invent missing timing facts during extraction. Use optional `timing.note` for ranges, overnight chilling, or timing context; null appears as an em dash and sorts after known durations.
 
 Serving controls scale ingredient quantities from the original servings without modifying stored JSON. They do not change timing, temperature, or numbers embedded in prose. A doubled batch can still require different equipment or judgment.
 
 ## Ingredients
 
-Each entry belongs to an `ingredientGroups` item with `title` and `ingredients`. An ingredient has its own ID, unique within the entire recipe, and a `name`. Optional fields are `quantity`, `unit`, `preparation`, `optional`, and `scalable`. If no amount was provided, omit `quantity`; do not substitute zero. Units remain as supplied rather than being automatically converted.
+Each entry belongs to an `ingredientGroups` item with `title` and `ingredients`. An ingredient has its own ID, unique within the entire recipe, and a `name`. Optional fields are `quantity`, `unit`, `preparation`, `optional`, `scalable`, and `alternateQuantities`. The latter is an array of `{quantity, unit?}` measurements, for example a supplied gram weight alongside a cup quantity. Both measures scale together, including fixed-quantity semantics. Preserve supplied equivalents rather than silently correcting them. If no amount was provided, omit `quantity`; do not substitute zero. Units remain as supplied rather than being automatically converted.
 
 | Quantity | JSON representation | Example behavior at 2× |
 | --- | --- | --- |
@@ -44,7 +44,7 @@ Required supporting fields can be empty arrays:
 - `substitutions`: objects with `ingredient` and `substitute`.
 - `makeAhead` and `storage`: plain-text instruction arrays.
 
-`source` contains required `name` and `type` (`original`, `adapted`, `conversation`, or `demonstration`). `url` and `author` are optional. Attribute the actual source; do not invent a URL or imply authorship that the conversation does not establish.
+`source` contains required `name` and `type` (`original`, `adapted`, `conversation`, or `demonstration`). `url` and `author` are optional. Additional citations belong in optional `source.references`, an array of `{name, url, author?}` objects; all citations are displayed as links. Attribute the actual source; do not invent a URL or imply authorship that the conversation does not establish.
 
 `photos` can be empty. Each photo has `src` and `alt`, with optional `credit` and `sourceUrl`. Local source paths begin with `/` and refer to files under `public/`; for example `/images/pasta.jpg` maps to `public/images/pasta.jpg`. Use `https://` image URLs only when external fetching is acceptable. Local files keep the cookbook self-contained. Image credits describe images, independently of recipe sources.
 

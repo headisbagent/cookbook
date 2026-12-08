@@ -1,0 +1,246 @@
+{
+  "schemaVersion": 1,
+  "id": "cantonese-salt-and-pepper-tofu",
+  "title": "Cantonese Salt and Pepper Tofu",
+  "description": "Cantonese Salt and Pepper Tofu",
+  "cuisines": [
+    "Chinese",
+    "Cantonese"
+  ],
+  "categories": [
+    "Side dish"
+  ],
+  "tags": [
+    "Tofu",
+    "Fried",
+    "Salt and pepper"
+  ],
+  "servings": 1,
+  "timing": {
+    "prepMinutes": 20,
+    "cookMinutes": 15,
+    "restMinutes": 0,
+    "totalMinutes": 35
+  },
+  "ingredientGroups": [
+    {
+      "title": "Tofu",
+      "ingredients": [
+        {
+          "id": "tofu",
+          "name": "medium-firm or firm tofu",
+          "quantity": 2,
+          "unit": "blocks",
+          "preparation": "14–16 oz per block"
+        },
+        {
+          "id": "cornstarch",
+          "name": "cornstarch",
+          "quantity": {
+            "numerator": 1,
+            "denominator": 2
+          },
+          "unit": "cup"
+        },
+        {
+          "id": "rice-flour",
+          "name": "rice flour",
+          "quantity": {
+            "numerator": 1,
+            "denominator": 4
+          },
+          "unit": "cup"
+        },
+        {
+          "id": "frying-oil",
+          "name": "neutral oil",
+          "preparation": "for frying"
+        }
+      ]
+    },
+    {
+      "title": "Salt and pepper seasoning",
+      "ingredients": [
+        {
+          "id": "salt",
+          "name": "fine sea salt",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "id": "white-pepper",
+          "name": "ground white pepper",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "id": "black-pepper",
+          "name": "ground black pepper",
+          "quantity": {
+            "numerator": 1,
+            "denominator": 2
+          },
+          "unit": "tsp"
+        },
+        {
+          "id": "five-spice",
+          "name": "Chinese five-spice powder",
+          "quantity": {
+            "numerator": 1,
+            "denominator": 4
+          },
+          "unit": "tsp"
+        },
+        {
+          "id": "msg",
+          "name": "MSG",
+          "quantity": {
+            "numerator": 1,
+            "denominator": 4
+          },
+          "unit": "tsp",
+          "optional": true
+        },
+        {
+          "id": "sugar",
+          "name": "sugar",
+          "quantity": {
+            "numerator": 1,
+            "denominator": 4
+          },
+          "unit": "tsp"
+        }
+      ]
+    },
+    {
+      "title": "Aromatics",
+      "ingredients": [
+        {
+          "id": "garlic",
+          "name": "garlic",
+          "quantity": 6,
+          "unit": "cloves",
+          "preparation": "finely minced"
+        },
+        {
+          "id": "scallions",
+          "name": "scallions",
+          "quantity": 4,
+          "preparation": "sliced"
+        },
+        {
+          "id": "fresno",
+          "name": "red Fresno chili",
+          "quantity": 1,
+          "preparation": "finely diced"
+        },
+        {
+          "id": "jalapeno",
+          "name": "jalapeño",
+          "quantity": 1,
+          "preparation": "finely diced"
+        },
+        {
+          "id": "aromatic-oil",
+          "name": "neutral oil",
+          "quantity": 1,
+          "unit": "tbsp"
+        }
+      ]
+    }
+  ],
+  "instructionGroups": [
+    {
+      "title": "Press and coat",
+      "steps": [
+        {
+          "id": "press",
+          "text": "Drain the tofu and gently press between paper towels for 15–20 minutes. Cut into 1-inch cubes.",
+          "timer": {
+            "seconds": 900,
+            "label": "Check pressed tofu"
+          }
+        },
+        {
+          "id": "seasoning",
+          "text": "Combine all the salt and pepper seasoning ingredients, including MSG if using."
+        },
+        {
+          "id": "coat",
+          "text": "Mix the cornstarch and rice flour in a separate bowl. Gently toss the tofu in this mixture until evenly coated."
+        }
+      ]
+    },
+    {
+      "title": "Fry and toss",
+      "steps": [
+        {
+          "id": "fry",
+          "text": "Heat frying oil in a wok to 350–365°F. Fry the tofu in batches for 4–6 minutes, until lightly golden and crispy. Drain on a wire rack.",
+          "timer": {
+            "seconds": 240,
+            "label": "Check tofu batch after 4 minutes"
+          },
+          "temperature": {
+            "value": 350,
+            "unit": "F",
+            "target": "pan"
+          }
+        },
+        {
+          "id": "aromatics",
+          "text": "In a clean wok, heat the aromatic oil over medium heat. Add the garlic and chilies and fry until the garlic just begins turning golden."
+        },
+        {
+          "id": "combine",
+          "text": "Add the scallions, fried tofu, and roughly two-thirds of the seasoning mixture."
+        },
+        {
+          "id": "toss",
+          "text": "Toss over high heat for 30–60 seconds. Taste and add more seasoning as needed. Serve immediately.",
+          "timer": {
+            "seconds": 30,
+            "label": "Check final toss after 30 seconds"
+          }
+        }
+      ]
+    }
+  ],
+  "equipment": [
+    "Wok",
+    "Mixing bowls",
+    "Paper towels",
+    "Wire rack",
+    "Thermometer"
+  ],
+  "notes": [],
+  "techniques": [
+    {
+      "title": "Tofu texture",
+      "text": "Medium-firm tofu gives a soft center with a thin crisp shell; firm tofu is easier to handle."
+    },
+    {
+      "title": "Salt after frying",
+      "text": "Avoid salting the tofu well before frying, which draws out moisture. Apply most of the seasoning after frying."
+    }
+  ],
+  "substitutions": [],
+  "makeAhead": [],
+  "storage": [],
+  "status": "draft",
+  "isDemo": false,
+  "source": {
+    "name": "ChatGPT recipe supplied by Alan",
+    "author": "ChatGPT",
+    "type": "conversation"
+  },
+  "photos": [],
+  "revisions": [
+    {
+      "date": "2026-12-07",
+      "summary": "Imported the supplied ChatGPT recipe as a draft, retaining its quantities, method, and optional suggestions. No cooking date was inferred."
+    }
+  ],
+  "yieldUnit": "batch",
+  "yieldNote": "2 blocks of tofu, 14–16 oz each; serving count not supplied"
+}

@@ -1,0 +1,152 @@
+{
+  "schemaVersion": 1,
+  "id": "thai-dipping-sauce",
+  "title": "Thai Dipping Sauce",
+  "description": "Thai Dipping Sauce",
+  "cuisines": [
+    "Thai"
+  ],
+  "categories": [
+    "Sauce"
+  ],
+  "tags": [
+    "Nam jim",
+    "No-cook"
+  ],
+  "servings": 2,
+  "timing": {
+    "prepMinutes": 15,
+    "cookMinutes": 0,
+    "restMinutes": 60,
+    "totalMinutes": 75,
+    "note": "Rest for at least one hour; no heating."
+  },
+  "ingredientGroups": [
+    {
+      "title": "Sauce",
+      "ingredients": [
+        {
+          "id": "fish-sauce",
+          "name": "fish sauce",
+          "quantity": {
+            "numerator": 1,
+            "denominator": 4
+          },
+          "unit": "cup"
+        },
+        {
+          "id": "lime-juice",
+          "name": "fresh-squeezed lime juice",
+          "quantity": {
+            "numerator": 1,
+            "denominator": 4
+          },
+          "unit": "cup"
+        },
+        {
+          "id": "green-chilies",
+          "name": "green chilies",
+          "quantity": 2,
+          "preparation": "seeded and minced"
+        },
+        {
+          "id": "red-chili",
+          "name": "red chili",
+          "quantity": 1,
+          "preparation": "seeded and minced"
+        },
+        {
+          "id": "shallots",
+          "name": "shallots",
+          "quantity": {
+            "numerator": 1,
+            "denominator": 4
+          },
+          "unit": "cup",
+          "preparation": "minced"
+        },
+        {
+          "id": "garlic",
+          "name": "garlic",
+          "quantity": 1,
+          "unit": "large clove",
+          "preparation": "finely chopped"
+        },
+        {
+          "id": "cilantro",
+          "name": "cilantro",
+          "quantity": {
+            "numerator": 1,
+            "denominator": 4
+          },
+          "unit": "cup",
+          "preparation": "minced"
+        },
+        {
+          "id": "brown-sugar",
+          "name": "brown sugar",
+          "quantity": {
+            "numerator": 1,
+            "denominator": 4
+          },
+          "unit": "cup"
+        },
+        {
+          "id": "water",
+          "name": "water",
+          "quantity": {
+            "numerator": 1,
+            "denominator": 4
+          },
+          "unit": "cup"
+        }
+      ]
+    }
+  ],
+  "instructionGroups": [
+    {
+      "title": "Mix and rest",
+      "steps": [
+        {
+          "id": "combine",
+          "text": "Combine all the prepared ingredients in a bowl and stir."
+        },
+        {
+          "id": "rest",
+          "text": "Leave the mixed sauce for at least one hour before serving.",
+          "timer": {
+            "seconds": 3600,
+            "label": "Sauce resting time"
+          }
+        }
+      ]
+    }
+  ],
+  "equipment": [
+    "Mixing bowl",
+    "Spoon",
+    "Knife",
+    "Cutting board"
+  ],
+  "notes": [],
+  "techniques": [],
+  "substitutions": [],
+  "makeAhead": [],
+  "storage": [],
+  "status": "draft",
+  "isDemo": false,
+  "source": {
+    "name": "Glebe Kitchen — Thai dipping sauce",
+    "url": "https://glebekitchen.com/thai-dipping-sauce/",
+    "author": "Romain",
+    "type": "adapted"
+  },
+  "photos": [],
+  "revisions": [
+    {
+      "date": "2026-12-07",
+      "summary": "Imported the supplied ingredients. Added the missing combine-and-rest method, 2-cup yield, and 15-minute preparation / 60-minute rest timing from the linked source; its hour-long cook field describes resting, not heating."
+    }
+  ],
+  "yieldUnit": "cup"
+}

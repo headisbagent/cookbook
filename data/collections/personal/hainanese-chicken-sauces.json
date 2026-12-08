@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "hainanese-chicken-sauces",
+  "title": "Hainanese Chicken Sauces",
+  "description": "Hainanese Chicken Sauces",
+  "isDemo": false,
+  "recipeIds": [
+    "ginger-scallion-sauce",
+    "sweet-dark-soy-dipping-sauce"
+  ]
+}

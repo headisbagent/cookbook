@@ -9,6 +9,8 @@
 
 ## Architecture and data
 
+- Public source repository: https://github.com/headisbagent/cookbook. Keep it independent from the Wix personal website; read docs/website-integration.md for the integration contract and handoff.
+
 - Individual JSON files in `data/recipes/` are authoritative. Do not duplicate recipe facts in components or generated TypeScript lists.
 - Use `data/recipes/personal/<id>.json` and `data/collections/personal/<id>.json` for personal content. Keep examples under the corresponding `demo/` directories.
 - Preserve stable IDs when a recipe title changes. Collection references use IDs, not file paths or titles.
@@ -22,12 +24,15 @@
 
 ## Interface
 
-- Preserve the calm editorial design, readable text, responsive layouts, and touch-friendly controls used while cooking.
-- Use semantic HTML, visible focus styles, labels, useful image alternatives, accessible status messages, and reduced-motion support.
+- Treat the application as a reference database for recipes the user has cooked. Keep the interface extremely minimalist, informational, and picture-free, like a notebook or library catalog.
+- Use compact recipe tables, monochrome system typography, and restrained spacing to show many recipes at once. Preserve readable text, responsive layouts, and touch-friendly cooking controls.
+- Do not add slogans, mottos, promotional copy, decorative imagery, or visible recipe/collection descriptions. Preserve description and photo fields in authoritative JSON without rendering or fetching photographs in the interface.
+- Keep search, sorting, cuisine/category/tag/equipment filters, and collection filtering available in the compact catalog. Recipe pages should prioritize ingredients, instructions, quantities, times, and operational controls.
+- Use semantic HTML, visible focus styles, labels, accessible status messages, and reduced-motion support.
 - Keep recipe text available without JavaScript. Browser storage and screen wake locks are optional enhancements; failure must not break cooking.
 - Serving adjustment changes ingredient quantities, not instruction times or temperatures. Make this clear in the interface.
 - Verify print formatting and cooking mode when changing recipe structure. Printing must include every instruction, including when cooking mode is active.
-- Stock/demo photographs are illustrative. Do not imply that they depict Alan’s own cooking or the exact prepared recipe.
+- Photo metadata remains supported for possible future use. Stock/demo photographs are illustrative and must never imply that they depict Alan’s own cooking or the exact prepared recipe.
 
 ## Workflow and verification
 

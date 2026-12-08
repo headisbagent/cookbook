@@ -50,9 +50,9 @@ test('validates grouped IDs, timing, demonstration isolation, and required field
   recipe.instructionGroups[0].steps.push({ ...recipe.instructionGroups[0].steps[0] });
   assert.match(validateRecipe(recipe).join('\n'), /Duplicate step ID/);
   recipe.instructionGroups[0].steps.pop();
-  recipe.timing.totalMinutes += 1;
+  recipe.timing.totalMinutes = recipe.timing.totalMinutes! + 1;
   assert.match(validateRecipe(recipe).join('\n'), /Total time/);
-  recipe.timing.totalMinutes -= 1;
+  recipe.timing.totalMinutes = recipe.timing.totalMinutes! - 1;
   recipe.isDemo = true;
   assert.match(validateRecipe(recipe).join('\n'), /Demonstration marker/);
   const incomplete = { ...recipe } as Partial<Recipe>;
@@ -122,4 +122,34 @@ test('concurrent imports publish one complete file and clean up temporary files'
     assert.deepEqual(await readdir(directory), ['test-pasta.json']);
     assert.deepEqual(JSON.parse(await readFile(path.join(directory, 'test-pasta.json'), 'utf8')), recipe);
   } finally { await rm(root, { recursive: true, force: true }); }
+});
+
+test('accepts cited batch yields and unknown timing without treating unknown phases as zero', async () => {
+  const recipe = await example();
+  recipe.servings = 1;
+  recipe.yieldUnit = 'batch';
+  recipe.timing = { prepMinutes: null, cookMinutes: null, restMinutes: null, totalMinutes: null, note: 'Chill overnight.' };
+  recipe.source.references = [{ name: 'Additional source', url: 'https://example.com/recipe' }];
+  recipe.ingredientGroups[0].ingredients[0].alternateQuantities = [{ quantity: 112, unit: 'g' }];
+  assert.deepEqual(validateRecipe(recipe), []);
+  recipe.source.references[0].url = 'javascript:alert(1)';
+  assert.ok(validateRecipe(recipe).length);
+  recipe.source.references[0].url = 'https://example.com/recipe';
+  recipe.ingredientGroups[0].ingredients[0].alternateQuantities[0].quantity = { min: 2, max: 1 };
+  assert.match(validateRecipe(recipe).join('\n'), /minimum exceeds maximum/);
+  recipe.ingredientGroups[0].ingredients[0].alternateQuantities[0].quantity = { numerator: 1, denominator: 0 };
+  assert.ok(validateRecipe(recipe).length);
+  recipe.ingredientGroups[0].ingredients[0].alternateQuantities = undefined;
+  recipe.timing = { prepMinutes: 15, cookMinutes: null, restMinutes: 60, totalMinutes: 20 };
+  assert.match(validateRecipe(recipe).join('\n'), /shorter than/);
+});
+
+test('preserves ranged source yields without inventing an exact serving count', async () => {
+  const recipe = await example();
+  recipe.servings = 1;
+  recipe.yieldUnit = 'batch';
+  recipe.yieldNote = '6–8 side-dish servings';
+  assert.deepEqual(validateRecipe(recipe), []);
+  recipe.yieldNote = '   ';
+  assert.ok(validateRecipe(recipe).length);
 });

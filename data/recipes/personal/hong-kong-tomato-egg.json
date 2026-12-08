@@ -1,0 +1,214 @@
+{
+  "schemaVersion": 1,
+  "id": "hong-kong-tomato-egg",
+  "title": "Hong Kong Tomato Egg",
+  "description": "Hong Kong Tomato Egg",
+  "cuisines": [
+    "Chinese",
+    "Hong Kong"
+  ],
+  "categories": [
+    "Lunch",
+    "Dinner"
+  ],
+  "tags": [
+    "Eggs",
+    "Tomatoes",
+    "Stir-fry"
+  ],
+  "servings": 3,
+  "timing": {
+    "prepMinutes": 3,
+    "cookMinutes": 7,
+    "restMinutes": 0,
+    "totalMinutes": 10
+  },
+  "ingredientGroups": [
+    {
+      "title": "Stir-fry",
+      "ingredients": [
+        {
+          "id": "tomatoes",
+          "name": "ripe Roma tomatoes",
+          "quantity": 4,
+          "preparation": "sliced into quarters"
+        },
+        {
+          "id": "eggs",
+          "name": "eggs",
+          "quantity": 6
+        },
+        {
+          "id": "green-onion",
+          "name": "green onion",
+          "quantity": 1,
+          "preparation": "finely chopped"
+        },
+        {
+          "id": "water",
+          "name": "water",
+          "quantity": {
+            "numerator": 1,
+            "denominator": 4
+          },
+          "unit": "cup"
+        },
+        {
+          "id": "sesame-oil",
+          "name": "sesame oil",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "id": "vegetable-oil",
+          "name": "vegetable oil",
+          "quantity": 2,
+          "unit": "tsp",
+          "preparation": "divided; or another neutral-tasting oil"
+        }
+      ]
+    },
+    {
+      "title": "Sauce",
+      "ingredients": [
+        {
+          "id": "ketchup",
+          "name": "ketchup",
+          "quantity": 3,
+          "unit": "tbsp"
+        },
+        {
+          "id": "cornstarch",
+          "name": "cornstarch",
+          "quantity": {
+            "numerator": 1,
+            "denominator": 2
+          },
+          "unit": "tbsp"
+        },
+        {
+          "id": "sugar",
+          "name": "white granulated sugar",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "id": "ginger",
+          "name": "ginger",
+          "quantity": {
+            "numerator": 1,
+            "denominator": 2
+          },
+          "unit": "tsp",
+          "preparation": "thinly sliced"
+        },
+        {
+          "id": "sauce-salt",
+          "name": "salt",
+          "quantity": {
+            "numerator": 1,
+            "denominator": 2
+          },
+          "unit": "tsp"
+        },
+        {
+          "id": "sauce-water",
+          "name": "water",
+          "quantity": {
+            "numerator": 1,
+            "denominator": 2
+          },
+          "unit": "cup"
+        }
+      ]
+    },
+    {
+      "title": "Optional garnish",
+      "ingredients": [
+        {
+          "id": "garnish-onion",
+          "name": "green onion",
+          "quantity": 1,
+          "preparation": "finely chopped",
+          "optional": true
+        }
+      ]
+    }
+  ],
+  "instructionGroups": [
+    {
+      "title": "Stir-fry",
+      "steps": [
+        {
+          "id": "mix-sauce",
+          "text": "Mix the sauce ingredients in a bowl and set aside."
+        },
+        {
+          "id": "beat-eggs",
+          "text": "In a separate bowl, beat the eggs with the sesame oil for 20–30 seconds."
+        },
+        {
+          "id": "scramble",
+          "text": "Heat a nonstick skillet over medium heat. Add half of the vegetable oil. Once the oil is hot, add the egg mixture and scramble until the eggs take shape but remain glossy and moist. Do not overcook. Transfer the eggs out of the pan."
+        },
+        {
+          "id": "aromatics",
+          "text": "Add the remaining oil and the green onion to the pan. Cook for 5 seconds or until fragrant."
+        },
+        {
+          "id": "soften-tomatoes",
+          "text": "Add the tomatoes and the stir-fry water. Cook for 2–3 minutes, until softened and the skins begin to peel.",
+          "timer": {
+            "seconds": 120,
+            "label": "Check tomatoes after 2 minutes"
+          }
+        },
+        {
+          "id": "thicken",
+          "text": "Pour the sauce over the tomatoes. Simmer for about 2 minutes, until slightly thickened.",
+          "timer": {
+            "seconds": 120,
+            "label": "Sauce thickening"
+          }
+        },
+        {
+          "id": "finish",
+          "text": "Gently fold the cooked eggs into the sauce and tomatoes. Remove from the heat and serve. Garnish with the optional additional green onion."
+        }
+      ]
+    }
+  ],
+  "equipment": [
+    "Nonstick skillet",
+    "Mixing bowls"
+  ],
+  "notes": [],
+  "techniques": [],
+  "substitutions": [
+    {
+      "ingredient": "4 Roma tomatoes",
+      "substitute": "2 large tomatoes."
+    },
+    {
+      "ingredient": "Vegetable oil",
+      "substitute": "Another neutral-tasting oil."
+    }
+  ],
+  "makeAhead": [],
+  "storage": [],
+  "status": "draft",
+  "isDemo": false,
+  "source": {
+    "name": "Christie at Home — Chinese Tomato Egg Stir-Fry",
+    "url": "https://christieathome.com/blog/chinese-tomato-egg-stir-fry/",
+    "author": "Christie Lai",
+    "type": "adapted"
+  },
+  "photos": [],
+  "revisions": [
+    {
+      "date": "2026-12-07",
+      "summary": "Imported the user-supplied version, retaining 2 tsp vegetable oil, 1 tsp sugar, ½ tsp salt, and no Shaoxing wine despite later changes on the source page. The source supplies the 3-serving yield and 3-minute prep / 7-minute cook timing."
+    }
+  ]
+}

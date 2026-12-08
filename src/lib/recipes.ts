@@ -11,12 +11,7 @@ if (errors.length) throw new Error(`Recipe data validation failed:\n${errors.joi
 export function getRecipes(): Recipe[] { return [...recipes]; }
 export function getCollections(): Collection[] { return [...collections]; }
 
-export function formatDuration(minutes: number): string {
-  if (minutes < 60) return `${minutes} min`;
-  const hours = Math.floor(minutes / 60);
-  const remainder = minutes % 60;
-  return `${hours} hr${remainder ? ` ${remainder} min` : ''}`;
-}
+export { formatDuration } from './formatting';
 
 /** Local paths respect a future subdirectory deployment; external image URLs remain untouched. */
 export function assetUrl(path: string): string {

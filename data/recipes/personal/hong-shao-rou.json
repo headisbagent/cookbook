@@ -1,0 +1,157 @@
+{
+  "schemaVersion": 1,
+  "id": "hong-shao-rou",
+  "title": "Hong Shao Rou",
+  "description": "Hong Shao Rou",
+  "cuisines": [
+    "Chinese",
+    "Shanghai"
+  ],
+  "categories": [
+    "Dinner"
+  ],
+  "tags": [
+    "Pork",
+    "Braised"
+  ],
+  "servings": 8,
+  "timing": {
+    "prepMinutes": 15,
+    "cookMinutes": 60,
+    "restMinutes": 0,
+    "totalMinutes": 75
+  },
+  "ingredientGroups": [
+    {
+      "title": "Braise",
+      "ingredients": [
+        {
+          "id": "pork-belly",
+          "name": "lean, skin-on pork belly",
+          "quantity": {
+            "numerator": 3,
+            "denominator": 2
+          },
+          "unit": "lb"
+        },
+        {
+          "id": "oil",
+          "name": "neutral oil",
+          "quantity": 2,
+          "unit": "tbsp"
+        },
+        {
+          "id": "sugar",
+          "name": "rock sugar",
+          "quantity": 2,
+          "unit": "tbsp"
+        },
+        {
+          "id": "wine",
+          "name": "Shaoxing wine",
+          "quantity": {
+            "numerator": 1,
+            "denominator": 3
+          },
+          "unit": "cup"
+        },
+        {
+          "id": "soy-sauce",
+          "name": "soy sauce",
+          "quantity": 2,
+          "unit": "tbsp"
+        },
+        {
+          "id": "dark-soy-sauce",
+          "name": "dark soy sauce",
+          "quantity": 1,
+          "unit": "tbsp"
+        },
+        {
+          "id": "water",
+          "name": "water",
+          "quantity": 3,
+          "unit": "cups",
+          "preparation": "plus more if the braise becomes dry"
+        }
+      ]
+    }
+  ],
+  "instructionGroups": [
+    {
+      "title": "Blanch",
+      "steps": [
+        {
+          "id": "blanch",
+          "text": "Bring a pot of water to a boil. Cut the pork belly into ¾-inch-thick pieces. Blanch in the boiling water for 2 minutes. Remove the pork, rinse, and set aside. Discard the blanching water.",
+          "timer": {
+            "seconds": 120,
+            "label": "Blanch pork"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Braise",
+      "steps": [
+        {
+          "id": "brown",
+          "text": "Over low heat, add the oil and sugar to a wok. Melt the sugar, then add the pork. Increase the heat to medium and cook until the pork is lightly browned."
+        },
+        {
+          "id": "add-liquids",
+          "text": "Reduce the heat to low. Add the Shaoxing wine, soy sauce, dark soy sauce, and water."
+        },
+        {
+          "id": "simmer",
+          "text": "Cover and simmer over medium heat for 45–60 minutes, until the pork is fork tender. Every 5–10 minutes, stir to prevent burning and add more water if it gets too dry.",
+          "timer": {
+            "seconds": 2700,
+            "label": "Check pork tenderness after 45 minutes"
+          }
+        },
+        {
+          "id": "reduce",
+          "text": "Once the pork is fork tender, if a lot of liquid remains, uncover, increase the heat, and stir continuously until the sauce reduces to a glistening coating."
+        }
+      ]
+    }
+  ],
+  "equipment": [
+    "Pot",
+    "Wok with lid"
+  ],
+  "notes": [],
+  "techniques": [],
+  "substitutions": [
+    {
+      "ingredient": "Neutral oil",
+      "substitute": "Canola, vegetable, or avocado oil."
+    },
+    {
+      "ingredient": "Rock sugar",
+      "substitute": "Granulated sugar."
+    },
+    {
+      "ingredient": "Shaoxing wine",
+      "substitute": "Dry cooking sherry."
+    }
+  ],
+  "makeAhead": [],
+  "storage": [],
+  "status": "draft",
+  "isDemo": false,
+  "source": {
+    "name": "The Woks of Life — Shanghai-Style Braised Pork Belly",
+    "url": "https://thewoksoflife.com/shanghai-style-braised-pork-belly/",
+    "author": "Judy",
+    "type": "adapted"
+  },
+  "photos": [],
+  "revisions": [
+    {
+      "date": "2026-12-07",
+      "summary": "Imported the supplied ingredients and method, retaining 3 cups water. The source supplies the 8-serving yield and 15-minute prep / 60-minute cook timing."
+    }
+  ]
+}

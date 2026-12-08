@@ -31,3 +31,13 @@ test('rejects invalid serving factors and quantities', () => {
   assert.throws(() => numericValue({ numerator: 1, denominator: 0 }), RangeError);
   assert.throws(() => scaleIngredient({ id: 'oil', name: 'oil' }, 0), RangeError);
 });
+
+test('scales alternate measurements together and preserves fixed ingredient equivalents', () => {
+  const ingredient = { id: 'sugar', name: 'sugar', quantity: { numerator: 1, denominator: 2 }, unit: 'cup', alternateQuantities: [{ quantity: 112, unit: 'g' }] };
+  const scaled = scaleIngredient(ingredient, 2);
+  assert.equal(scaled.quantity, 1);
+  assert.equal(scaled.alternateQuantities?.[0].quantity, 224);
+  assert.equal(ingredient.alternateQuantities[0].quantity, 112);
+  const fixed = { ...ingredient, scalable: false };
+  assert.deepEqual(scaleIngredient(fixed, 3), fixed);
+});

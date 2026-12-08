@@ -1,8 +1,10 @@
 # Alan’s Cookbook
 
-A static personal cookbook built with Astro, TypeScript, and Tailwind CSS. Recipe JSON files are the database; no backend, account, API, or hosted database is required. The interface supports search, cuisine/category/tag/equipment filters, collections, serving adjustment, ingredient checklists, cooking mode with timers, and printing.
+A static personal recipe reference built with Astro, TypeScript, and Tailwind CSS. Recipe JSON files are the database; no backend, account, API, or hosted database is required. The compact catalog supports search, sorting, cuisine/category/tag/equipment and collection filters. Recipe pages provide serving adjustment, ingredient checklists, cooking mode with timers, and printing.
 
-The four initial recipes are **demonstrations**, isolated from personal recipes. They are drafts, have no personal cooking notes, and are not part of Alan’s permanent collection. Their local Unsplash photographs are illustrative stock photos, not photographs of tested recipes.
+The interface is informational and picture-free, with monochrome system typography and dense recipe listings. Recipe and collection descriptions, photographs, slogans, and promotional copy are not displayed. Description and photo metadata remain supported in the data model without loading images in the interface.
+
+Personal recipes retain the supplied source attribution, including ChatGPT conversation provenance when no external citation was supplied. Imports remain drafts for review; personal notes are recorded only when explicitly supplied. Personal recipes are shown by default. The four initial recipes remain **demonstrations**, isolated from personal recipes and accessible through the Type filter. They are drafts, have no personal cooking notes, and are not part of Alan’s permanent collection or evidence of recipes he has cooked. Their retained Unsplash photographs are illustrative stock assets and are not displayed.
 
 ## Run locally
 
@@ -30,7 +32,7 @@ The browser uses JavaScript for search, filters, serving adjustment, saved check
 
 1. Use the reusable [ChatGPT extraction prompt](docs/import-from-chatgpt.md) with the source conversation. Resolve missing recipe facts before importing.
 2. Save the resulting JSON outside `data/`, for example in a temporary folder. Do not put an unvalidated candidate among canonical recipe files.
-3. If the recipe has local photos, copy them into `public/images/` first. Use a path such as `/images/my-recipe.jpg` in the JSON, and retain attribution where applicable. `photos: []` is valid.
+3. Use `photos: []` when no photos are needed. If preserving local photo metadata for future use, copy the files into `public/images/` first, use paths such as `/images/my-recipe.jpg`, and retain attribution where applicable. These images are validated but not displayed by the current interface.
 4. Import from the project root:
 
    ~~~sh
@@ -69,7 +71,7 @@ Recipe data is independent of Astro components. Validation and scaling are reusa
 
 ## Deployment and future Wix integration
 
-This repository has no deployment integration or external Git remote configured. Nothing is automatically published. When ready, any host that serves static files can serve the contents of `dist/` after `npm ci` and `npm run build`. Serve directory indexes such as `recipes/my-recipe/index.html`; no SPA rewrite or server process is needed. Rebuild after every data or source change.
+Source is published in the public [headisbagent/cookbook repository](https://github.com/headisbagent/cookbook). Website hosting is a separate step: this repository has no deployment workflow or configured live cookbook URL. When ready, any host that serves static files can serve the contents of `dist/` after `npm ci` and `npm run build`. Serve directory indexes such as `recipes/my-recipe/index.html`; no SPA rewrite or server process is needed. Rebuild after every data or source change.
 
 For a domain root, leave `BASE_PATH` unset or `/`. For a subdirectory, set a leading and trailing slash such as `/cookbook/` before building. `SITE_URL` can identify the eventual origin. These are **build-time environment variables**; setting them only on a running file server does not change an existing build.
 
@@ -84,7 +86,7 @@ npm run preview
 
 Set the variables in the host’s build settings or shell. `.env.example` documents their names; the configuration reads process environment variables directly.
 
-Wix can remain the home of `alanjenn.com`. A separate static host on a subdomain such as `cookbook.alanjenn.com`, linked from Wix navigation, preserves this app’s independence. A same-domain `/cookbook/` deployment would require the domain’s serving layer to route that path to the static host. Do not assume that Wix can directly host this `dist/` folder or execute Astro. Choose hosting and domain routing when integration is requested; neither is configured here.
+Wix can remain the home of `alanjenn.com`. A separate static host on a subdomain such as `cookbook.alanjenn.com`, linked from Wix navigation, preserves this app’s independence. A same-domain `/cookbook/` deployment would require the domain’s serving layer to route that path to the static host. Do not assume that Wix can directly host this `dist/` folder or execute Astro. The recommended integration and a ready-to-copy request for the personal website project are in [website-integration.md](docs/website-integration.md). Hosting and domain routing are not configured here.
 
 ## Development conventions
 

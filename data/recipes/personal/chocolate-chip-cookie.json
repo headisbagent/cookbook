@@ -1,0 +1,252 @@
+{
+  "schemaVersion": 1,
+  "id": "chocolate-chip-cookie",
+  "title": "Chocolate Chip Cookie",
+  "description": "Chocolate Chip Cookie",
+  "cuisines": [
+    "American"
+  ],
+  "categories": [
+    "Dessert"
+  ],
+  "tags": [
+    "Cookies",
+    "Baking",
+    "Chocolate"
+  ],
+  "servings": 1,
+  "timing": {
+    "prepMinutes": null,
+    "cookMinutes": null,
+    "restMinutes": null,
+    "totalMinutes": null,
+    "note": "Chill overnight. Bake at 350°F: 10–12 minutes for a big scoop or 8–10 minutes for a medium scoop. Drop the pan at 6 and 8 minutes elapsed."
+  },
+  "ingredientGroups": [
+    {
+      "title": "Dough",
+      "ingredients": [
+        {
+          "id": "white-sugar",
+          "name": "white sugar",
+          "quantity": {
+            "numerator": 1,
+            "denominator": 2
+          },
+          "unit": "cup",
+          "alternateQuantities": [
+            {
+              "quantity": 112,
+              "unit": "g"
+            }
+          ]
+        },
+        {
+          "id": "brown-sugar",
+          "name": "brown sugar",
+          "quantity": {
+            "numerator": 7,
+            "denominator": 8
+          },
+          "unit": "cup",
+          "preparation": "packed; dark brown sugar",
+          "alternateQuantities": [
+            {
+              "quantity": 200,
+              "unit": "g"
+            }
+          ]
+        },
+        {
+          "id": "butter",
+          "name": "unsalted butter",
+          "quantity": {
+            "numerator": 1,
+            "denominator": 2
+          },
+          "unit": "cup",
+          "preparation": "melted, then browned",
+          "alternateQuantities": [
+            {
+              "quantity": 112,
+              "unit": "g"
+            }
+          ]
+        },
+        {
+          "id": "salt",
+          "name": "kosher salt",
+          "quantity": {
+            "numerator": 1,
+            "denominator": 2
+          },
+          "unit": "tsp",
+          "alternateQuantities": [
+            {
+              "quantity": 3,
+              "unit": "g"
+            }
+          ]
+        },
+        {
+          "id": "egg",
+          "name": "whole egg",
+          "quantity": 1
+        },
+        {
+          "id": "egg-yolk",
+          "name": "egg yolk",
+          "quantity": 1
+        },
+        {
+          "id": "vanilla",
+          "name": "vanilla extract",
+          "quantity": 2,
+          "unit": "tsp",
+          "alternateQuantities": [
+            {
+              "quantity": 6,
+              "unit": "g"
+            }
+          ]
+        },
+        {
+          "id": "flour",
+          "name": "all-purpose flour",
+          "quantity": {
+            "numerator": 3,
+            "denominator": 2
+          },
+          "unit": "cups",
+          "alternateQuantities": [
+            {
+              "quantity": 200,
+              "unit": "g"
+            }
+          ]
+        },
+        {
+          "id": "baking-soda",
+          "name": "baking soda",
+          "quantity": {
+            "numerator": 1,
+            "denominator": 2
+          },
+          "unit": "tsp",
+          "alternateQuantities": [
+            {
+              "quantity": 4,
+              "unit": "g"
+            }
+          ]
+        },
+        {
+          "id": "chocolate",
+          "name": "dark chocolate",
+          "quantity": 7,
+          "unit": "oz",
+          "preparation": "60–70% cacao; cut into chunks"
+        }
+      ]
+    }
+  ],
+  "instructionGroups": [
+    {
+      "title": "Mix and chill",
+      "steps": [
+        {
+          "id": "combine-dry",
+          "text": "Combine the flour, salt, and baking soda."
+        },
+        {
+          "id": "brown-butter",
+          "text": "Brown the butter."
+        },
+        {
+          "id": "combine-sugars",
+          "text": "Put the brown and white sugars into the stand mixer."
+        },
+        {
+          "id": "mix-wet",
+          "text": "Add the butter, whole egg, egg yolk, and vanilla to the stand mixer and mix."
+        },
+        {
+          "id": "add-dry",
+          "text": "Add the flour mixture to the stand mixer."
+        },
+        {
+          "id": "fold-chocolate",
+          "text": "Fold in the chocolate chunks."
+        },
+        {
+          "id": "chill",
+          "text": "Chill the dough overnight."
+        }
+      ]
+    },
+    {
+      "title": "Bake",
+      "steps": [
+        {
+          "id": "bake",
+          "text": "Scoop the chilled dough onto a baking sheet. Bake at 350°F for 10–12 minutes for a big scoop, or 8–10 minutes for a medium scoop. The first pan drop is at 6 minutes elapsed.",
+          "timer": {
+            "seconds": 360,
+            "label": "First pan drop — 6 minutes elapsed"
+          },
+          "temperature": {
+            "value": 350,
+            "unit": "F",
+            "target": "oven"
+          }
+        },
+        {
+          "id": "pan-drop",
+          "text": "Drop the pan at 6 minutes and again 2 minutes later, at 8 minutes elapsed. Finish baking for the time appropriate to the scoop size.",
+          "timer": {
+            "seconds": 120,
+            "label": "Second pan drop — 8 minutes elapsed"
+          }
+        }
+      ]
+    }
+  ],
+  "equipment": [
+    "Stand mixer",
+    "Mixing bowl",
+    "Saucepan",
+    "Baking sheet",
+    "Cookie scoop",
+    "Oven"
+  ],
+  "notes": [],
+  "techniques": [],
+  "substitutions": [],
+  "makeAhead": [
+    "Chill the dough overnight before baking."
+  ],
+  "storage": [],
+  "status": "draft",
+  "isDemo": false,
+  "source": {
+    "name": "Chocolate chip cookie video",
+    "author": "Joshua Weissman",
+    "url": "https://www.youtube.com/watch?v=wyuec0PPz68",
+    "type": "adapted",
+    "references": [
+      {
+        "name": "Recipe ingredient transcription",
+        "author": "u/Yelnuts71",
+        "url": "https://www.reddit.com/r/recipes/comments/ai31j4/joshua_weissmans_ideal_chocolate_chip_cookie/"
+      }
+    ]
+  },
+  "photos": [],
+  "revisions": [
+    {
+      "date": "2026-12-07",
+      "summary": "Imported the supplied ingredients and method with both supplied source links. Preserved the supplied weight/volume pairs without reconciling them. Recorded one batch, not an assumed cookie count; preparation time, overnight duration, and total time were not supplied. The original brown-sugar measure, ¾ cup plus 2 tablespoons, is represented as ⅞ cup."
+    }
+  ],
+  "yieldUnit": "batch"
+}
