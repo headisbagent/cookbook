@@ -75,18 +75,20 @@ Source is published in the public [headisbagent/cookbook repository](https://git
 
 For a domain root, leave `BASE_PATH` unset or `/`. For a subdirectory, set a leading and trailing slash such as `/cookbook/` before building. `SITE_URL` can identify the eventual origin. These are **build-time environment variables**; setting them only on a running file server does not change an existing build.
 
-PowerShell example for a future subdirectory deployment:
+The preferred integration with the existing Wix site is a Wix page at https://www.alanjenn.com/cookbook that embeds the separately hosted cookbook. The proposed standalone host is GitHub Pages at https://headisbagent.github.io/cookbook/; it has not been deployed or verified. The Wix page and embedded app have different hosting addresses.
+
+PowerShell example for the proposed standalone GitHub Pages build:
 
 ~~~powershell
-$env:SITE_URL = 'https://alanjenn.com'
+$env:SITE_URL = 'https://headisbagent.github.io'
 $env:BASE_PATH = '/cookbook/'
-npm run build
+npm run verify
 npm run preview
 ~~~
 
-Set the variables in the host’s build settings or shell. `.env.example` documents their names; the configuration reads process environment variables directly.
+Set these variables in the host's build settings or shell before building. The configuration reads process environment variables directly. BASE_PATH configures the app on its actual host; it does not create the Wix page.
 
-Wix can remain the home of `alanjenn.com`. A separate static host on a subdomain such as `cookbook.alanjenn.com`, linked from Wix navigation, preserves this app’s independence. A same-domain `/cookbook/` deployment would require the domain’s serving layer to route that path to the static host. Do not assume that Wix can directly host this `dist/` folder or execute Astro. The recommended integration and a ready-to-copy request for the personal website project are in [website-integration.md](docs/website-integration.md). Hosting and domain routing are not configured here.
+The [Wix handoff](docs/website-integration.md) contains the implementation steps, embed acceptance checks, and a ready-to-copy request for the Codex session updating the personal website. It includes an Open cookbook separately link for direct recipe access and browser features restricted inside frames. This plan keeps the main website on Wix and requires no custom subdomain or DNS change. Hosting and Wix publication are still pending.
 
 ## Development conventions
 
