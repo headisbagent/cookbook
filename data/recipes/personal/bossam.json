@@ -1,0 +1,654 @@
+{
+  "schemaVersion": 1,
+  "id": "bossam",
+  "title": "Bossam (보쌈)",
+  "description": "Korean pork belly wraps with salted napa cabbage, spicy radish, seasoned shrimp, ssamjang and fresh kimchi.",
+  "cuisines": [
+    "Korean"
+  ],
+  "categories": [
+    "Dinner"
+  ],
+  "tags": [
+    "Pork",
+    "Pork belly",
+    "Cabbage",
+    "Kimchi",
+    "Wraps"
+  ],
+  "servings": 5,
+  "yieldNote": "Serves 4–6",
+  "timing": {
+    "prepMinutes": 40,
+    "cookMinutes": 75,
+    "restMinutes": null,
+    "totalMinutes": 180,
+    "note": "Brining overlaps with cooking. Start three hours before dinner."
+  },
+  "ingredientGroups": [
+    {
+      "title": "Salted napa cabbage · 절인 배추",
+      "ingredients": [
+        {
+          "id": "group-1-item-1",
+          "name": "large napa cabbage",
+          "quantity": 1
+        },
+        {
+          "id": "group-1-item-2",
+          "name": "water",
+          "quantity": 6,
+          "unit": "cups"
+        },
+        {
+          "id": "group-1-item-3",
+          "name": "coarse sea salt",
+          "quantity": 90,
+          "unit": "g"
+        }
+      ]
+    },
+    {
+      "title": "Spicy radish · 무생채",
+      "ingredients": [
+        {
+          "id": "group-2-item-1",
+          "name": "Korean radish, peeled",
+          "quantity": {
+            "numerator": 3,
+            "denominator": 2
+          },
+          "unit": "lb"
+        },
+        {
+          "id": "group-2-item-2",
+          "name": "coarse sea salt",
+          "quantity": 1,
+          "unit": "tbsp"
+        },
+        {
+          "id": "group-2-item-3",
+          "name": "sugar",
+          "quantity": 2,
+          "unit": "tbsp"
+        },
+        {
+          "id": "group-2-item-4",
+          "name": "rice syrup or corn syrup",
+          "quantity": 2,
+          "unit": "tbsp"
+        },
+        {
+          "id": "group-2-item-5",
+          "name": "gochugaru",
+          "quantity": 4,
+          "unit": "tbsp"
+        },
+        {
+          "id": "group-2-item-6",
+          "name": "anchovy fish sauce",
+          "quantity": {
+            "numerator": 3,
+            "denominator": 2
+          },
+          "unit": "tbsp"
+        },
+        {
+          "id": "group-2-item-7",
+          "name": "minced garlic",
+          "quantity": 1,
+          "unit": "tbsp"
+        },
+        {
+          "id": "group-2-item-8",
+          "name": "grated ginger",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "id": "group-2-item-9",
+          "name": "green plum syrup or honey",
+          "quantity": 1,
+          "unit": "tbsp"
+        },
+        {
+          "id": "group-2-item-10",
+          "name": "Asian pear, grated",
+          "quantity": {
+            "numerator": 1,
+            "denominator": 4
+          }
+        },
+        {
+          "id": "group-2-item-11",
+          "name": "scallions, cut into 1½-inch lengths",
+          "quantity": 3
+        },
+        {
+          "id": "group-2-item-12",
+          "name": "garlic chives, cut into 1½-inch lengths",
+          "quantity": {
+            "numerator": 1,
+            "denominator": 4
+          },
+          "unit": "cup",
+          "optional": true
+        },
+        {
+          "id": "group-2-item-13",
+          "name": "toasted sesame seeds",
+          "quantity": 1,
+          "unit": "tbsp"
+        },
+        {
+          "id": "group-2-item-14",
+          "name": "rice vinegar",
+          "quantity": 1,
+          "unit": "tsp",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "title": "Seasoned shrimp · 새우젓 양념",
+      "ingredients": [
+        {
+          "id": "group-3-item-1",
+          "name": "saeujeot (salted fermented shrimp) with brine",
+          "quantity": 2,
+          "unit": "tbsp"
+        },
+        {
+          "id": "group-3-item-2",
+          "name": "water",
+          "quantity": 1,
+          "unit": "tbsp"
+        },
+        {
+          "id": "group-3-item-3",
+          "name": "gochugaru",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "id": "group-3-item-4",
+          "name": "minced garlic",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "id": "group-3-item-5",
+          "name": "finely chopped scallion",
+          "quantity": 1,
+          "unit": "tbsp"
+        },
+        {
+          "id": "group-3-item-6",
+          "name": "toasted sesame oil",
+          "quantity": {
+            "numerator": 1,
+            "denominator": 2
+          },
+          "unit": "tsp"
+        },
+        {
+          "id": "group-3-item-7",
+          "name": "toasted sesame seeds",
+          "quantity": {
+            "numerator": 1,
+            "denominator": 2
+          },
+          "unit": "tsp"
+        },
+        {
+          "id": "group-3-item-8",
+          "name": "Korean green chili, minced",
+          "quantity": {
+            "numerator": 1,
+            "denominator": 2
+          }
+        }
+      ]
+    },
+    {
+      "title": "Ssamjang · 쌈장",
+      "ingredients": [
+        {
+          "id": "group-4-item-1",
+          "name": "doenjang",
+          "quantity": 3,
+          "unit": "tbsp"
+        },
+        {
+          "id": "group-4-item-2",
+          "name": "gochujang",
+          "quantity": {
+            "numerator": 3,
+            "denominator": 2
+          },
+          "unit": "tbsp"
+        },
+        {
+          "id": "group-4-item-3",
+          "name": "toasted sesame oil",
+          "quantity": 1,
+          "unit": "tbsp"
+        },
+        {
+          "id": "group-4-item-4",
+          "name": "honey or rice syrup",
+          "quantity": 1,
+          "unit": "tbsp"
+        },
+        {
+          "id": "group-4-item-5",
+          "name": "garlic, minced",
+          "quantity": 2,
+          "unit": "cloves"
+        },
+        {
+          "id": "group-4-item-6",
+          "name": "minced onion",
+          "quantity": 2,
+          "unit": "tbsp"
+        },
+        {
+          "id": "group-4-item-7",
+          "name": "scallion, chopped",
+          "quantity": 1
+        },
+        {
+          "id": "group-4-item-8",
+          "name": "toasted sesame seeds",
+          "quantity": 1,
+          "unit": "tbsp"
+        },
+        {
+          "id": "group-4-item-9",
+          "name": "water, as needed",
+          "quantity": {
+            "min": 1,
+            "max": 2
+          },
+          "unit": "tsp"
+        }
+      ]
+    },
+    {
+      "title": "Pork belly · 수육",
+      "ingredients": [
+        {
+          "id": "group-5-item-1",
+          "name": "skinless pork belly in a slab",
+          "quantity": 3,
+          "unit": "lb"
+        },
+        {
+          "id": "group-5-item-2",
+          "name": "water, enough to cover",
+          "quantity": {
+            "min": 8,
+            "max": 10
+          },
+          "unit": "cups"
+        },
+        {
+          "id": "group-5-item-3",
+          "name": "doenjang (fermented soybean paste)",
+          "quantity": 3,
+          "unit": "tbsp"
+        },
+        {
+          "id": "group-5-item-4",
+          "name": "soju or sake",
+          "quantity": {
+            "numerator": 1,
+            "denominator": 2
+          },
+          "unit": "cup"
+        },
+        {
+          "id": "group-5-item-5",
+          "name": "yellow onion, quartered",
+          "quantity": 1
+        },
+        {
+          "id": "group-5-item-6",
+          "name": "garlic, crushed",
+          "quantity": 10,
+          "unit": "cloves"
+        },
+        {
+          "id": "group-5-item-7",
+          "name": "ginger, sliced",
+          "quantity": 2,
+          "unit": "inches"
+        },
+        {
+          "id": "group-5-item-8",
+          "name": "scallions, cut into large pieces",
+          "quantity": 3
+        },
+        {
+          "id": "group-5-item-9",
+          "name": "black peppercorns",
+          "quantity": 1,
+          "unit": "tbsp"
+        },
+        {
+          "id": "group-5-item-10",
+          "name": "bay leaves",
+          "quantity": 2
+        },
+        {
+          "id": "group-5-item-11",
+          "name": "brown sugar",
+          "quantity": 1,
+          "unit": "tbsp"
+        },
+        {
+          "id": "group-5-item-12",
+          "name": "plain instant coffee",
+          "quantity": 1,
+          "unit": "tsp",
+          "optional": true
+        },
+        {
+          "id": "group-5-item-13",
+          "name": "salt",
+          "quantity": 1,
+          "unit": "tsp"
+        }
+      ]
+    },
+    {
+      "title": "Fresh kimchi · 배추겉절이",
+      "ingredients": [
+        {
+          "id": "group-6-item-1",
+          "name": "outer leaves reserved from the napa cabbage",
+          "quantity": 1,
+          "unit": "lb"
+        },
+        {
+          "id": "group-6-item-2",
+          "name": "coarse sea salt",
+          "quantity": {
+            "numerator": 3,
+            "denominator": 2
+          },
+          "unit": "tbsp"
+        },
+        {
+          "id": "group-6-item-3",
+          "name": "gochugaru",
+          "quantity": {
+            "numerator": 1,
+            "denominator": 4
+          },
+          "unit": "cup"
+        },
+        {
+          "id": "group-6-item-4",
+          "name": "fish sauce",
+          "quantity": 2,
+          "unit": "tbsp"
+        },
+        {
+          "id": "group-6-item-5",
+          "name": "minced garlic",
+          "quantity": 1,
+          "unit": "tbsp"
+        },
+        {
+          "id": "group-6-item-6",
+          "name": "grated ginger",
+          "quantity": {
+            "numerator": 1,
+            "denominator": 2
+          },
+          "unit": "tsp"
+        },
+        {
+          "id": "group-6-item-7",
+          "name": "sugar",
+          "quantity": 1,
+          "unit": "tbsp"
+        },
+        {
+          "id": "group-6-item-8",
+          "name": "green plum syrup or honey",
+          "quantity": 1,
+          "unit": "tbsp"
+        },
+        {
+          "id": "group-6-item-9",
+          "name": "scallions, sliced",
+          "quantity": 2
+        },
+        {
+          "id": "group-6-item-10",
+          "name": "toasted sesame oil",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "id": "group-6-item-11",
+          "name": "toasted sesame seeds",
+          "quantity": 1,
+          "unit": "tbsp"
+        }
+      ]
+    },
+    {
+      "title": "For the table",
+      "ingredients": [
+        {
+          "id": "group-7-item-1",
+          "name": "perilla leaves",
+          "quantity": {
+            "min": 15,
+            "max": 20
+          }
+        },
+        {
+          "id": "group-7-item-2",
+          "name": "red leaf lettuce",
+          "quantity": 1,
+          "unit": "head"
+        },
+        {
+          "id": "group-7-item-3",
+          "name": "garlic, thinly sliced",
+          "quantity": {
+            "min": 6,
+            "max": 8
+          },
+          "unit": "cloves"
+        },
+        {
+          "id": "group-7-item-4",
+          "name": "Korean green chilies, sliced diagonally",
+          "quantity": 3
+        },
+        {
+          "id": "group-7-item-5",
+          "name": "cucumber, cut into spears",
+          "quantity": 1
+        },
+        {
+          "id": "group-7-item-6",
+          "name": "steamed short-grain rice",
+          "optional": true
+        }
+      ]
+    }
+  ],
+  "instructionGroups": [
+    {
+      "title": "Three hours before dinner",
+      "steps": [
+        {
+          "id": "step-1-1",
+          "text": "Reserve the outer cabbage leaves for kimchi. Dissolve the brining salt in water. Submerge the inner leaves under a plate for 2–3 hours, turning occasionally. Continue with the radish while they soak.",
+          "timer": {
+            "seconds": 7200,
+            "label": "Check cabbage stems"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Two and a half hours before dinner",
+      "steps": [
+        {
+          "id": "step-2-1",
+          "text": "Cut radish into ¼-inch matchsticks, 2–3 inches long. Toss with salt, sugar and rice syrup. Leave for 60–90 minutes, tossing every 20 minutes.",
+          "timer": {
+            "seconds": 3600,
+            "label": "Check radish"
+          }
+        },
+        {
+          "id": "step-2-2",
+          "text": "Chop the fermented shrimp and stir together with the other shrimp sauce ingredients. In a separate bowl, mix the ssamjang, adding water gradually to make a spreadable paste. Chill both for at least 15 minutes."
+        }
+      ]
+    },
+    {
+      "title": "Start the pork about 1 hour 45 minutes before dinner",
+      "steps": [
+        {
+          "id": "step-3-1",
+          "text": "Cut pork into 3-inch-wide slabs, leaving the thickness intact. Boil the remaining pork ingredients together for 10 minutes.",
+          "timer": {
+            "seconds": 600,
+            "label": "Infuse broth"
+          }
+        },
+        {
+          "id": "step-3-2",
+          "text": "Lower the pork into the pot. Return to a boil, skim foam and cook at a moderate boil for 10 minutes.",
+          "timer": {
+            "seconds": 600,
+            "label": "Reduce heat"
+          }
+        },
+        {
+          "id": "step-3-3",
+          "text": "Partially cover and simmer gently for 45–60 minutes. Turn halfway through. Prepare the vegetables while the pork cooks.",
+          "timer": {
+            "seconds": 2700,
+            "label": "Check pork tenderness"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Finish the sides while the pork simmers",
+      "steps": [
+        {
+          "id": "step-4-1",
+          "text": "Drain and firmly squeeze the radish. If too salty, rinse briefly and squeeze again. Toss with gochugaru and wait 5 minutes. Mix in the remaining radish seasonings and chill for at least 30 minutes.",
+          "timer": {
+            "seconds": 300,
+            "label": "Season radish"
+          }
+        },
+        {
+          "id": "step-4-2",
+          "text": "Slice the reserved cabbage diagonally into bite-size pieces. Toss with the kimchi salt and let stand for 30–45 minutes, turning halfway through.",
+          "timer": {
+            "seconds": 1800,
+            "label": "Rinse kimchi cabbage"
+          }
+        },
+        {
+          "id": "step-4-3",
+          "text": "When the brined inner stems bend without breaking, rinse well, drain for 20 minutes and chill. Start rice if serving. Wash and arrange the fresh garnishes."
+        },
+        {
+          "id": "step-4-4",
+          "text": "Rinse and drain the chopped outer leaves. Combine the remaining kimchi ingredients and gently massage into the leaves just before serving."
+        }
+      ]
+    },
+    {
+      "title": "Rest, slice and wrap",
+      "steps": [
+        {
+          "id": "step-5-1",
+          "text": "When a skewer slides in with slight resistance and the fat is soft, turn off the heat. Aim for 185–195°F in the center for tender, sliceable pork. Rest in the broth for 10–15 minutes.",
+          "timer": {
+            "seconds": 600,
+            "label": "Slice pork"
+          }
+        },
+        {
+          "id": "step-5-2",
+          "text": "Slice across the grain ¼ inch thick and arrange in overlapping rows. Serve warm with the cold sides."
+        },
+        {
+          "id": "step-5-3",
+          "text": "Layer a salted cabbage leaf with perilla, pork and spicy radish. Add a dab of saeujeot or ssamjang, garlic and chili. Fold into a bite-size wrap."
+        }
+      ]
+    }
+  ],
+  "equipment": [
+    "Heavy pot or Dutch oven",
+    "Mixing bowls",
+    "Knife",
+    "Cutting board",
+    "Strainer",
+    "Tongs",
+    "Probe thermometer"
+  ],
+  "notes": [
+    "Use a large cabbage so you have enough outer leaves for kimchi.",
+    "The optional coffee gives the pork a deeper brown color.",
+    "Fresh oysters are a traditional optional accompaniment."
+  ],
+  "techniques": [],
+  "substitutions": [
+    {
+      "ingredient": "Korean green chilies",
+      "substitute": "Jalapeños"
+    },
+    {
+      "ingredient": "Fresh cabbage kimchi",
+      "substitute": "Prepared napa cabbage kimchi"
+    },
+    {
+      "ingredient": "Pork belly",
+      "substitute": "Replace up to a third with boneless pork shoulder. Check each piece separately for tenderness."
+    }
+  ],
+  "makeAhead": [
+    "Prepare both sauces while the radish drains. Keep them chilled until dinner."
+  ],
+  "storage": [],
+  "status": "draft",
+  "isDemo": false,
+  "source": {
+    "type": "conversation",
+    "name": "ChatGPT",
+    "references": [
+      {
+        "name": "Korean Bapsang · Bossam",
+        "url": "https://www.koreanbapsang.com/bossam-boiled-pork-wraps/"
+      },
+      {
+        "name": "Maangchi · Bo-ssam",
+        "url": "https://www.maangchi.com/recipe/bo-ssam"
+      }
+    ]
+  },
+  "photos": [],
+  "revisions": [
+    {
+      "date": "2026-12-31",
+      "summary": "Added pork belly wraps with traditional sides and a serving timeline."
+    }
+  ]
+}
